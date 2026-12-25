@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large raw datasets & local model weights (place locally per README)
+data/
+datasets/
+*.gguf
+*.zip
+
+# LaTeX build artifacts
+build-course-report/
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.fls
+*.fdb_latexmk

@@ -1,0 +1,144 @@
+{
+  "task": {
+    "question_id": "FQA-702165-03",
+    "company_cik": "702165",
+    "question": "What was the overall trend in the company's freight volumes and operating revenue in the most recent year?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:53:20.189+00:00",
+      "input": {
+        "company": "NORFOLK SOUTHERN CORP",
+        "cik": "702165",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20231231",
+          "20241231"
+        ],
+        "question": "What was the overall trend in the company's freight volumes and operating revenue in the most recent year?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "2024 railway operating revenues volume freight"
+          },
+          "call_id": "call_28ffd713b4c74d7bb347b71710e3c633",
+          "result": [
+            {
+              "ref": "2024:189",
+              "file": "702165/nsc-20241231.htm",
+              "page": 27,
+              "section": "Item 7",
+              "text": "In 2023, on a non-GAAP basis excluding the impact of direct costs resulting from the Incident, income from railway operations decreased due to lower railway operating revenues and higher railway operating expenses. Railway operating revenues declined due to decreased fuel surcharge revenue, decreased intermodal storage revenues, and lower volume, partially offset by increased pricing and favorable mix compared to the prior year. Railway operating expenses increased due to inflationary pressures, investments in operational resiliency, and higher service-related costs, partially offset by lower fuel prices."
+            },
+            {
+              "ref": "2024:31",
+              "file": "702165/nsc-20241231.htm",
+              "page": 5,
+              "section": "Item 1",
+              "text": "RAILWAY OPERATING REVENUES – Total railway operating revenues were $12.1 billion in 2024. Following is an overview of our three commodity groups. See the discussion of merchandise revenues by major commodity group, intermodal revenues, and coal revenues and tonnage in Item 7 “Management’s Discussion and Analysis of Financial Condition and Results of Operations.”"
+            },
+            {
+              "ref": "2024:36",
+              "file": "702165/nsc-20241231.htm",
+              "page": 6,
+              "section": "Item 1",
+              "text": "In 2024, we handled 2.3 million merchandise carloads, which accounted for 62% of our total railway operating revenues.\nINTERMODAL – Our intermodal commodity group consists of shipments moving in domestic and international containers and trailers. These shipments are handled on behalf of intermodal marketing companies, international steamship lines, premium customers, and asset-owning companies. In 2024, we handled 4.1 million intermodal units, which accounted for 25% of our total railway operating revenues."
+            },
+            {
+              "ref": "2024:180",
+              "file": "702165/nsc-20241231.htm",
+              "page": 25,
+              "section": "Item 7",
+              "text": "Income from railway operations, net income and diluted earnings per share increased in 2024 compared to 2023, primarily as a result of lower railway operating expenses. The reduction in our operating expenses includes lower net expenses related to the Eastern Ohio Incident and $433 million of gains on the sale of railway lines. Railway operating revenues were slightly lower as decreased fuel surcharge revenue, an adverse mix of traffic, and decreased pricing were nearly offset by increased volumes. Our railway operating ratio improved to 66.4 percent."
+            },
+            {
+              "ref": "2024:179",
+              "file": "702165/nsc-20241231.htm",
+              "page": 25,
+              "section": "Item 7",
+              "text": "SUMMARIZED RESULTS OF OPERATIONS\n2024 | 2023\n2024 | 2023 | 2022 | vs. 2023 | vs. 2022\n($ in millions, except per share amounts) | (% change)\nRailway operating revenues | $12,123 | $12,156 | $12,745 | —% | (5%)\nRailway operating expenses | $8,052 | $9,305 | $7,936 | (13%) | 17%\nIncome from railway operations | $4,071 | $2,851 | $4,809 | 43% | (41%)\nNet income | $2,622 | $1,827 | $3,270 | 44% | (44%)\nDiluted earnings per share | $11.57 | $8.02 | $13.88 | 44% | (42%)\nRailway operating ratio (percent) | 66.4 | 76.5 | 62.3 | (13%) | 23%"
+            }
+          ],
+          "ok": true,
+          "ms": 12.09
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "2024 2023 total volume units merchandise intermodal coal revenue change",
+            "limit": 5
+          },
+          "call_id": "call_8a6be44cd77d48b19d3e0faf50fa5851",
+          "result": [
+            {
+              "ref": "2024:195",
+              "file": "702165/nsc-20241231.htm",
+              "page": 29,
+              "section": "Item 7",
+              "text": "The table below reflects the components of the revenue change by major commodity group.\n2024 vs. 2023 | 2023 vs. 2022\nIncrease (Decrease) | Increase (Decrease)\n($ in millions)\nMerchandise | Intermodal | Coal | Merchandise | Intermodal | Coal\nVolume | $64 | $231 | $19 | $26 | $(85) | $(19)\nFuel surcharge\nrevenue | (131) | (101) | (29) | (119) | (208) | (23)\nRate, mix and\nother | 184 | (178) | (92) | 115 | (298) | 22\nTotal | $117 | $(48) | $(102) | $22 | $(591) | $(20)"
+            },
+            {
+              "ref": "2024:192",
+              "file": "702165/nsc-20241231.htm",
+              "page": 28,
+              "section": "Item 7",
+              "text": "Units | 2024 | 2023\n2024 | 2023 | 2022 | vs. 2023 | vs. 2022\n(in thousands) | (% change)\nMerchandise:\nAgriculture, forest and consumer products | 741.7 | 734.3 | 723.0 | 1% | 2%\nChemicals | 518.3 | 515.0 | 540.1 | 1% | (5%)\nMetals and construction | 641.6 | 634.1 | 634.6 | 1% | —%\nAutomotive | 362.7 | 361.5 | 339.1 | —% | 7%\nMerchandise | 2,264.3 | 2,244.9 | 2,236.8 | 1% | —%\nIntermodal | 4,107.7 | 3,822.4 | 3,913.1 | 7% | (2%)\nCoal | 684.8 | 677.1 | 684.6 | 1% | (1%)\nTotal | 7,056.8 | 6,744.4 | 6,834.5 | 5% | (1%)"
+            },
+            {
+              "ref": "2024:193",
+              "file": "702165/nsc-20241231.htm",
+              "page": 28,
+              "section": "Item 7",
+              "text": "Revenue per Unit | 2024 | 2023\n2024 | 2023 | 2022 | vs. 2023 | vs. 2022\n($ per unit) | (% change)\nMerchandise:\nAgriculture, forest and consumer products | $3,399 | $3,445 | $3,448 | (1%) | —%\nChemicals | 4,096 | 3,989 | 3,978 | 3% | —%\nMetals and construction | 2,621 | 2,577 | 2,604 | 2% | (1%)\nAutomotive | 3,155 | 3,140 | 3,059 | —% | 3%\nMerchandise | 3,299 | 3,275 | 3,277 | 1% | —%\nIntermodal | 740 | 808 | 941 | (8%) | (14%)\nCoal | 2,352 | 2,530 | 2,532 | (7%) | —%\nTotal | 1,718 | 1,802 | 1,865 | (5%) | (3%)"
+            },
+            {
+              "ref": "2024:191",
+              "file": "702165/nsc-20241231.htm",
+              "page": 28,
+              "section": "Item 7",
+              "text": "Revenues | 2024 | 2023\n2024 | 2023 | 2022 | vs. 2023 | vs. 2022\n($ in millions) | (% change)\nMerchandise:\nAgriculture, forest and consumer products | $2,521 | $2,530 | $2,493 | —% | 1%\nChemicals | 2,123 | 2,054 | 2,148 | 3% | (4%)\nMetals and construction | 1,682 | 1,634 | 1,652 | 3% | (1%)\nAutomotive | 1,144 | 1,135 | 1,038 | 1% | 9%\nMerchandise | 7,470 | 7,353 | 7,331 | 2% | —%\nIntermodal | 3,042 | 3,090 | 3,681 | (2%) | (16%)\nCoal | 1,611 | 1,713 | 1,733 | (6%) | (1%)\nTotal | $12,123 | $12,156 | $12,745 | —% | (5%)"
+            },
+            {
+              "ref": "2024:36",
+              "file": "702165/nsc-20241231.htm",
+              "page": 6,
+              "section": "Item 1",
+              "text": "In 2024, we handled 2.3 million merchandise carloads, which accounted for 62% of our total railway operating revenues.\nINTERMODAL – Our intermodal commodity group consists of shipments moving in domestic and international containers and trailers. These shipments are handled on behalf of intermodal marketing companies, international steamship lines, premium customers, and asset-owning companies. In 2024, we handled 4.1 million intermodal units, which accounted for 25% of our total railway operating revenues."
+            }
+          ],
+          "ok": true,
+          "ms": 15.623
+        }
+      ],
+      "usage": {
+        "totalTokens": 5288,
+        "inputTokens": 5139,
+        "cachedInputTokens": 1554,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 149,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a288-bf51-7d00-bdac-8f385844036e",
+      "isolated": true,
+      "turn_ms": 8091,
+      "response": {
+        "answer": "In 2024, freight volumes rose 5% to 7.06 million units, driven primarily by 7% intermodal growth. However, railway operating revenue slipped slightly to $12.123 billion from $12.156 billion in 2023, as lower fuel surcharges, weaker traffic mix and reduced pricing offset higher volumes.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:53:28.841+00:00",
+      "seconds": 8.652
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-702165-03",
+    "answer": "In 2024, freight volumes rose 5% to 7.06 million units, driven primarily by 7% intermodal growth. However, railway operating revenue slipped slightly to $12.123 billion from $12.156 billion in 2023, as lower fuel surcharges, weaker traffic mix and reduced pricing offset higher volumes."
+  }
+}

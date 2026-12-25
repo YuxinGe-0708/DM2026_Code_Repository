@@ -1,0 +1,143 @@
+{
+  "task": {
+    "question_id": "FQA-1682852-07",
+    "company_cik": "1682852",
+    "question": "What are the company's primary revenue sources and how are they changing recently?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:56:01.874+00:00",
+      "input": {
+        "company": "Moderna, Inc.",
+        "cik": "1682852",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20231231",
+          "20241231"
+        ],
+        "question": "What are the company's primary revenue sources and how are they changing recently?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "net product sales collaboration revenue 2024 2023"
+          },
+          "call_id": "call_2c89d423de534980b0af65a38337b167",
+          "result": [
+            {
+              "ref": "2024:1125",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 125,
+              "section": "Item 8",
+              "text": "Deferred Revenue\nThe following table summarizes the activities in deferred revenue during the year ended December 31, 2024 (in millions):\nDecember 31, 2023 | Additions | Deductions | December 31, 2024\nNet product sales | $613 | $225 | $(650) | $188\nGrant revenue | 4 | 7 | (2) | 9\nCollaboration revenue | 34 | 12 | (40) | 6\nLicensing and royalty revenue | — | 20 | (12) | 8\nTotal deferred revenue | $651 | $264 | $(704) | $211"
+            },
+            {
+              "ref": "2024:864",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 86,
+              "section": "Item 7",
+              "text": "Financial Operations Overview\nRevenue\nNet product sales\nNet product sales by customer geographic location were as follows for the periods presented (in millions):\nYears Ended December 31,\n2024 | 2023 | 2022\nUnited States | $1,726 | $1,720 | $4,405\nEurope | 573 | 1,353 | 6,732\nRest of world | 810 | 3,598 | 7,298\nTotal | $3,109 | $6,671 | $18,435"
+            },
+            {
+              "ref": "2024:905",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 90,
+              "section": "Item 7",
+              "text": "The following table summarizes our consolidated statements of operations for the periods presented (in millions):\nYears Ended December 31, | Change 2024 vs. 2023\n2024 | 2023 | Change%\nRevenue:\nNet product sales | $3,109 | $6,671 | $(3,562) | (53)%\nOther revenue | 127 | 177 | (50) | (28)%\nTotal revenue | 3,236 | 6,848 | (3,612) | (53)%\nOperating expenses:\nCost of sales | 1,464 | 4,693 | (3,229) | (69)%\nResearch and development | 4,543 | 4,845 | (302) | (6)%\nSelling, general and administrative | 1,174 | 1,549 | (375) | (24)%\nTotal operating expenses | 7,181 | 11,087 | (3,906) | (35)%\nLoss from operations | (3,945) | (4,239) | 294 | (7)%\nInterest income | 425 | 421 | 4 | 1%\nOther expense, net | (87) | (124) | 37 | (30)%\nLoss before income taxes | (3,607) | (3,942) | 335 | (8)%\n(Benefit from) provision for income taxes | (46) | 772 | (818) | (106)%\nNet loss | $(3,561) | $(4,714) | $1,153 | (24)%"
+            },
+            {
+              "ref": "2024:906",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 90,
+              "section": "Item 7",
+              "text": "Revenue\nTotal revenue decreased by $3.6 billion, or 53%, in 2024, primarily attributable to a significant reduction in net product sales of our COVID vaccine. Net product sales decreased by $3.6 billion, or 53%, in 2024, mainly due to lower sales volumes in Europe and the rest of the world. This decline reflects the transition to a seasonal commercial market for COVID vaccine, as revenue from these regions was previously generated largely through advance purchase agreements with foreign governments and international organizations during the pandemic. In the United States, sales remained relatively consistent compared to 2023. However, 2024 sales include an approximately $216 million benefit related to a reversal of prior-year sales provisions. Excluding this adjustment, product sales volume in the United States declined compared to 2023, primarily due to lower vaccination rates and increased market"
+            },
+            {
+              "ref": "2024:1068",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 115,
+              "section": "Item 8",
+              "text": "As of December 31, 2024 and 2023, we had deferred revenue of $188 million and $613 million, respectively, related to customer deposits. We expect $130 million of our deferred revenue related to customer deposits as of December 31, 2024 to be realized in less than one year. Timing of product delivery and manufacturing, and receipt of marketing approval for the applicable COVID vaccine will determine the period in which net product sales are recognized."
+            }
+          ],
+          "ok": true,
+          "ms": 40.059
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "2024 2023 other revenue grant collaboration licensing royalty revenue decreased"
+          },
+          "call_id": "call_9a30b44744024ea9b0767f3075f82c47",
+          "result": [
+            {
+              "ref": "2024:873",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 87,
+              "section": "Item 7",
+              "text": "The following table summarizes other revenue for the periods presented (in millions):\nYears Ended December 31,\n2024 | 2023 | 2022\nGrant revenue | $37 | $94 | $388\nCollaboration revenue | 48 | 83 | 440\nLicensing and royalty revenue | 42 | — | —\nTotal other revenue | $127 | $177 | $828"
+            },
+            {
+              "ref": "2024:1075",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 116,
+              "section": "Item 8",
+              "text": "Years Ended December 31,\n2024 | 2023 | 2022\nGrant revenue | $37 | $94 | $388\nCollaboration revenue (Note 5) | 48 | 83 | 440\nLicensing and royalty revenue | 42 | — | —\nTotal other revenue | $127 | $177 | $828"
+            },
+            {
+              "ref": "2024:907",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 91,
+              "section": "Item 7",
+              "text": "competition. Although we commenced sales of our RSV vaccine in the third quarter of 2024, these sales did not have a significant impact on our overall product sales for the year. Other revenue decreased by $50 million, or 28%, in 2024, primarily due to lower grant and collaboration revenue, partially offset by license and royalty revenue related to the licensing agreement for mRNA COVID-related intellectual property in Japan, executed in 2024."
+            },
+            {
+              "ref": "2024:871",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 86,
+              "section": "Item 7",
+              "text": "Other revenue\nOther revenue comprises grant revenue, collaboration revenue, and licensing and royalty revenue. Grant and collaboration revenues have been primarily derived from government-sponsored and private organizations including the Biomedical Advanced Research and"
+            },
+            {
+              "ref": "2024:1125",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 125,
+              "section": "Item 8",
+              "text": "Deferred Revenue\nThe following table summarizes the activities in deferred revenue during the year ended December 31, 2024 (in millions):\nDecember 31, 2023 | Additions | Deductions | December 31, 2024\nNet product sales | $613 | $225 | $(650) | $188\nGrant revenue | 4 | 7 | (2) | 9\nCollaboration revenue | 34 | 12 | (40) | 6\nLicensing and royalty revenue | — | 20 | (12) | 8\nTotal deferred revenue | $651 | $264 | $(704) | $211"
+            }
+          ],
+          "ok": true,
+          "ms": 39.002
+        }
+      ],
+      "usage": {
+        "totalTokens": 6572,
+        "inputTokens": 6373,
+        "cachedInputTokens": 3443,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 199,
+        "reasoningOutputTokens": 8
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28b-371c-7662-9d6e-6e2f475f63ac",
+      "isolated": true,
+      "turn_ms": 8458,
+      "response": {
+        "answer": "Moderna primarily earns revenue from COVID-19 vaccine sales. In 2024, net product sales fell 53% to $3.11 billion from $6.67 billion in 2023, mainly due to lower demand in Europe and other international markets as COVID vaccination shifted to a seasonal commercial market. RSV vaccine sales began in Q3 2024 but were not significant. Other revenue fell from $177 million to $127 million, comprising $37 million in grants, $48 million in collaborations and $42 million in licensing and royalties.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:56:10.987+00:00",
+      "seconds": 9.113
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1682852-07",
+    "answer": "Moderna primarily earns revenue from COVID-19 vaccine sales. In 2024, net product sales fell 53% to $3.11 billion from $6.67 billion in 2023, mainly due to lower demand in Europe and other international markets as COVID vaccination shifted to a seasonal commercial market. RSV vaccine sales began in Q3 2024 but were not significant. Other revenue fell from $177 million to $127 million, comprising $37 million in grants, $48 million in collaborations and $42 million in licensing and royalties."
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "task": {
+    "question_id": "FQA-1640147-02",
+    "company_cik": "1640147",
+    "question": "How is the company's geographic and cloud footprint changing?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:52:27.146+00:00",
+      "input": {
+        "company": "Snowflake Inc.",
+        "cik": "1640147",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20240131",
+          "20250131"
+        ],
+        "question": "How is the company's geographic and cloud footprint changing?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "geographic revenue United States international cloud providers",
+            "year": 2025
+          },
+          "call_id": "call_4711ca40bf4f4f44be4ea3d360b8b6ab",
+          "result": [
+            {
+              "ref": "2025:303",
+              "file": "1640147/snow-20250131.htm",
+              "page": 34,
+              "section": "Item 1A",
+              "text": "Our current operations are international in scope, and we plan further geographic expansion, creating a variety of operational challenges.\nA component of our growth strategy involves the further expansion of our operations and customer base internationally. Customer accounts outside the United States generated 24% of our revenue for the fiscal year ended January 31, 2025. We are continuing to adapt to and develop strategies to address international markets, but there is no guarantee that such efforts will have the desired effect. For example, we anticipate that we will need to establish relationships with new partners in order to expand or continue our expansion into certain countries, including China, and if we fail to identify, establish, and maintain such relationships, we may be unable to execute on our expansion plans."
+            },
+            {
+              "ref": "2025:273",
+              "file": "1640147/snow-20250131.htm",
+              "page": 30,
+              "section": "Item 1A",
+              "text": "Our results of operations may vary based on the impact of changes in our industry or the global economy on us or our customers and potential customers. Negative conditions or volatility in the general economy both in the United States and abroad, including conditions resulting from changes in gross domestic product growth, financial and credit market fluctuations, bank failures, international trade relations, inflation, tariffs, and interest rate fluctuations, or the existence of epidemics, pandemics or other public health crises, political turmoil and geopolitical conflicts, natural catastrophes, warfare, or terrorist attacks on the United States, Europe, the Asia-Pacific region, Japan, or elsewhere, could cause a decrease in business investments, including spending on cloud technologies, and negatively affect the growth of our business."
+            },
+            {
+              "ref": "2025:810",
+              "file": "1640147/snow-20250131.htm",
+              "page": 100,
+              "section": "Item 8",
+              "text": "Revenue by geographic area, based on the location of the Company’s customers (or end-customers under reseller arrangements), was as follows (in thousands):\nFiscal Year Ended January 31,\n2025 | 2024 | 2023\nAmericas:\nUnited States | $2,761,664 | $2,166,448 | $1,633,843\nOther Americas(1) | 101,943 | 72,784 | 46,577\nEMEA(1)(2) | 574,748 | 432,634 | 292,666\nAsia-Pacific and Japan(1) | 188,041 | 134,623 | 92,573\nTotal | $3,626,396 | $2,806,489 | $2,065,659"
+            },
+            {
+              "ref": "2025:372",
+              "file": "1640147/snow-20250131.htm",
+              "page": 40,
+              "section": "Item 1A",
+              "text": "•We may also become subject to new laws that specifically regulate non-personal data. For example, we may become subject to certain parts of the EU’s Data Act, which imposes certain data and cloud service interoperability and switching obligations to enable users to switch between cloud service providers without undue delay or cost, as well as certain requirements concerning cross-border international transfers of, and governmental access to, non-personal data outside the European Economic Area. Additionally, in the EU, the Network and Information Security Directive (NIS2) regulates resilience and incident response capabilities of entities operating in a number of sectors, including the digital infrastructure sector (such as cloud computing service providers)."
+            },
+            {
+              "ref": "2025:285",
+              "file": "1640147/snow-20250131.htm",
+              "page": 31,
+              "section": "Item 1A",
+              "text": "If the availability of our platform does not meet our service-level commitments to our customers, our revenue may be negatively impacted.\nWe typically commit to our customers that our platform will maintain a minimum service-level of availability. If we are unable to meet these commitments, we may be obligated to provide customers with additional capacity at no cost, which could significantly affect our revenue. We rely on public cloud providers, such as AWS, Azure, and GCP, and any availability interruption in the public cloud could result in us not meeting our service-level commitments to our customers. In some cases, we may not have a contractual right with our public cloud providers that compensates us for any losses due to availability interruptions in the public cloud."
+            }
+          ],
+          "ok": true,
+          "ms": 148.636
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "cloud regions across three public cloud providers available",
+            "year": 2025
+          },
+          "call_id": "call_5ca6d75446ae4f90b46993161864d06d",
+          "result": [
+            {
+              "ref": "2025:147",
+              "file": "1640147/snow-20250131.htm",
+              "page": 15,
+              "section": "Item 1",
+              "text": "•ability to seamlessly and securely share and move data across public clouds or regions;\n•ability to provide a consistent user experience across multiple public cloud providers;"
+            },
+            {
+              "ref": "2025:108",
+              "file": "1640147/snow-20250131.htm",
+              "page": 11,
+              "section": "Item 1",
+              "text": "Our platform was built from the ground up to take advantage of the cloud, and is built on an innovative multi-cluster, shared data architecture. It consists of three independently scalable layers deployed and generally connected globally across public clouds and regions:"
+            },
+            {
+              "ref": "2025:106",
+              "file": "1640147/snow-20250131.htm",
+              "page": 11,
+              "section": "Item 1",
+              "text": "◦Easy data replication. Our platform allows for easy replication of data, accounts, policies, and pipelines for multiple users across multiple public cloud providers and regions without compromising data integrity and governance, enabling our customers and their users to rely on a single source of truth and achieve cross-cloud business continuity."
+            },
+            {
+              "ref": "2025:72",
+              "file": "1640147/snow-20250131.htm",
+              "page": 8,
+              "section": "Item 1",
+              "text": "•Multi-cloud and multi-region. Our platform is available on three major public clouds across 47 regional deployments around the world. These deployments are generally interconnected to provide a global and consistent user experience."
+            },
+            {
+              "ref": "2025:77",
+              "file": "1640147/snow-20250131.htm",
+              "page": 8,
+              "section": "Item 1",
+              "text": "•Benefit from a global multi-cloud strategy. Our platform delivers a consistent product experience across connected regions and public clouds. With a global multi-cloud strategy, organizations can optimize for the best features and functionality each public cloud provides, without becoming overly reliant on a single public cloud provider. Our customers can optimize their cloud costs, seamlessly migrate data among connected public clouds without having to alter existing security policies, and implement regional strategies, including to meet regulatory and data sovereignty requirements."
+            }
+          ],
+          "ok": true,
+          "ms": 13.222
+        },
+        {
+          "number": 3,
+          "tool": "search",
+          "args": {
+            "query": "regional deployments three major public clouds",
+            "year": 2024
+          },
+          "call_id": "call_7c00bbd8a8504946866e9bcddf53e2d9",
+          "result": [
+            {
+              "ref": "2024:69",
+              "file": "1640147/snow-20240131.htm",
+              "page": 8,
+              "section": "Item 1",
+              "text": "•Multi-cloud and multi-region. Our platform is available on three major public clouds across 40 regional deployments around the world. These deployments are generally interconnected to provide a global and consistent user experience."
+            },
+            {
+              "ref": "2024:114",
+              "file": "1640147/snow-20240131.htm",
+              "page": 12,
+              "section": "Item 1",
+              "text": "This architecture is built on three major public clouds across 40 regional deployments around the world. These deployments are generally interconnected through our Snowgrid technology to deliver the Data Cloud, enabling a global and consistent user experience."
+            },
+            {
+              "ref": "2024:53",
+              "file": "1640147/snow-20240131.htm",
+              "page": 6,
+              "section": "Item 1",
+              "text": "Our cloud-native architecture consists of three independently scalable but logically integrated layers across compute, storage, and cloud services. The compute layer provides dedicated resources to enable users to simultaneously access common data sets for many use cases with minimal latency. The storage layer ingests massive amounts and varieties of structured, semi-structured, and unstructured data to create a unified data record. The cloud services layer intelligently optimizes each use case’s performance requirements with no administration. This architecture is built on three major public clouds across 40 regional deployments around the world. These deployments are generally interconnected to deliver the Data Cloud, enabling a consistent, global user experience."
+            },
+            {
+              "ref": "2024:466",
+              "file": "1640147/snow-20240131.htm",
+              "page": 49,
+              "section": "Item 7",
+              "text": "Our cloud-native architecture consists of three independently scalable but logically integrated layers across compute, storage, and cloud services. The compute layer provides dedicated resources to enable users to simultaneously access common data sets for many use cases with minimal latency. The storage layer ingests massive amounts and varieties of structured, semi-structured, and unstructured data to create a unified data record. The cloud services layer intelligently optimizes each use case’s performance requirements with no administration. This architecture is built on three major public clouds across 40 regional deployments around the world. These deployments are generally interconnected to deliver the Data Cloud, enabling a consistent, global user experience."
+            },
+            {
+              "ref": "2024:684",
+              "file": "1640147/snow-20240131.htm",
+              "page": 83,
+              "section": "Item 8",
+              "text": "Cost of Revenue\nCost of revenue consists primarily of (i) third-party cloud infrastructure expenses incurred in connection with the customers’ use of the Snowflake platform and the deployment and maintenance of the platform on public clouds, including different regional deployments, and (ii) personnel-related costs associated with the Company’s customer support team, engineering team that is responsible for maintaining the Company's service availability and security of its platform, and professional services and training departments, including salaries, benefits, bonuses, and stock-based compensation."
+            }
+          ],
+          "ok": true,
+          "ms": 9.176
+        }
+      ],
+      "usage": {
+        "totalTokens": 7620,
+        "inputTokens": 7430,
+        "cachedInputTokens": 3867,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 190,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 4,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a287-f127-7501-8a7a-3929c838293c",
+      "isolated": true,
+      "turn_ms": 10082,
+      "response": {
+        "answer": "Snowflake’s footprint is expanding internationally and across cloud regions. In FY2025, non-U.S. customers generated 24% of revenue, with EMEA revenue rising to $575 million from $433 million in FY2024 and Asia-Pacific/Japan to $188 million from $135 million. Its regional deployments increased from 40 to 47, while coverage remained at three major public clouds.",
+        "evidence": [
+          1,
+          2,
+          3
+        ]
+      },
+      "finished": "2026-12-23T10:52:38.142+00:00",
+      "seconds": 10.996
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1640147-02",
+    "answer": "Snowflake’s footprint is expanding internationally and across cloud regions. In FY2025, non-U.S. customers generated 24% of revenue, with EMEA revenue rising to $575 million from $433 million in FY2024 and Asia-Pacific/Japan to $188 million from $135 million. Its regional deployments increased from 40 to 47, while coverage remained at three major public clouds."
+  }
+}

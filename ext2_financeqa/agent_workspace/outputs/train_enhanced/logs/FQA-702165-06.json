@@ -1,0 +1,95 @@
+{
+  "task": {
+    "question_id": "FQA-702165-06",
+    "company_cik": "702165",
+    "question": "How did exposure to fuel (commodity) cost risk change recently?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:56:34.640+00:00",
+      "input": {
+        "company": "NORFOLK SOUTHERN CORP",
+        "cik": "702165",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20231231",
+          "20241231"
+        ],
+        "question": "How did exposure to fuel (commodity) cost risk change recently?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "fuel price risk commodity sensitivity diesel"
+          },
+          "call_id": "call_e91ebfac58924000904b0104405d0771",
+          "result": [
+            {
+              "ref": "2024:196",
+              "file": "702165/nsc-20241231.htm",
+              "page": 29,
+              "section": "Item 7",
+              "text": "Approximately 95% of our revenue base is covered by contracts that include negotiated fuel surcharges. Fuel surcharge revenues totaled $962 million, $1.2 billion, and $1.6 billion in 2024, 2023, and 2022, respectively. The decline in fuel surcharge revenues in each period was primarily driven by fluctuations in fuel commodity prices."
+            },
+            {
+              "ref": "2024:222",
+              "file": "702165/nsc-20241231.htm",
+              "page": 33,
+              "section": "Item 7",
+              "text": "Fuel expense, which includes the cost of locomotive fuel as well as other fuel used in railway operations, decreased in both 2024 and 2023. The decrease in both periods was due to lower locomotive fuel prices (down 15% in 2024 and 20% in 2023), which decreased fuel expense by $159 million and $275 million in 2024 and 2023, respectively. Locomotive fuel consumption was down in 2024 and nearly flat in 2023 compared to prior periods. We consumed 373 million gallons of diesel fuel in 2024, compared with 377 million gallons in 2023 and 376 million gallons in 2022."
+            },
+            {
+              "ref": "2024:197",
+              "file": "702165/nsc-20241231.htm",
+              "page": 29,
+              "section": "Item 7",
+              "text": "For 2025, we expect that revenue will increase driven by higher volumes.\nMERCHANDISE revenues increased in both 2024 and 2023 compared with the prior years. In 2024, revenues rose as volume was higher for all commodity groups and pricing gains more than offset lower fuel surcharge revenue. In 2023, revenues were slightly higher as pricing and volume gains were nearly offset by lower fuel surcharge revenue and unfavorable mix. Increased volumes in automotive and agriculture, forest and consumer shipments were partially offset by decreased chemicals shipments."
+            },
+            {
+              "ref": "2024:114",
+              "file": "702165/nsc-20241231.htm",
+              "page": 15,
+              "section": "Item 1A",
+              "text": "We may be negatively affected by supply constraints resulting from disruptions in our fuel markets or supplier markets. We consumed approximately 373 million gallons of diesel fuel in 2024. Fuel availability could be affected by limitation in the fuel supply or by imposition of mandatory allocation or rationing regulations. A severe fuel supply shortage arising from production curtailments, increased demand in existing or emerging foreign markets, disruption of oil imports, disruption of domestic refinery production, damage to refinery or pipeline infrastructure, political unrest, war, or other factors could impact us as well as our customers and other transportation companies."
+            },
+            {
+              "ref": "2024:195",
+              "file": "702165/nsc-20241231.htm",
+              "page": 29,
+              "section": "Item 7",
+              "text": "The table below reflects the components of the revenue change by major commodity group.\n2024 vs. 2023 | 2023 vs. 2022\nIncrease (Decrease) | Increase (Decrease)\n($ in millions)\nMerchandise | Intermodal | Coal | Merchandise | Intermodal | Coal\nVolume | $64 | $231 | $19 | $26 | $(85) | $(19)\nFuel surcharge\nrevenue | (131) | (101) | (29) | (119) | (208) | (23)\nRate, mix and\nother | 184 | (178) | (92) | 115 | (298) | 22\nTotal | $117 | $(48) | $(102) | $22 | $(591) | $(20)"
+            }
+          ],
+          "ok": true,
+          "ms": 32.031
+        }
+      ],
+      "usage": {
+        "totalTokens": 3309,
+        "inputTokens": 3176,
+        "cachedInputTokens": 1178,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 133,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 2,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28b-b6e7-7b63-930c-512a2b586ded",
+      "isolated": true,
+      "turn_ms": 6913,
+      "response": {
+        "answer": "Fuel cost pressure eased in 2024 as locomotive fuel prices fell 15%, versus 20% in 2023. Lower prices reduced fuel expense by $159 million in 2024; consumption also declined to 373 million gallons from 377 million in 2023. Exposure remains partly cushioned by fuel surcharge contracts covering approximately 95% of the revenue base, although surcharge revenue fell to $962 million from $1.2 billion.",
+        "evidence": [
+          1
+        ]
+      },
+      "finished": "2026-12-23T10:56:42.123+00:00",
+      "seconds": 7.483
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-702165-06",
+    "answer": "Fuel cost pressure eased in 2024 as locomotive fuel prices fell 15%, versus 20% in 2023. Lower prices reduced fuel expense by $159 million in 2024; consumption also declined to 373 million gallons from 377 million in 2023. Exposure remains partly cushioned by fuel surcharge contracts covering approximately 95% of the revenue base, although surcharge revenue fell to $962 million from $1.2 billion."
+  }
+}

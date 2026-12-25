@@ -1,0 +1,144 @@
+{
+  "task": {
+    "question_id": "FQA-1682852-03",
+    "company_cik": "1682852",
+    "question": "What is the company's overall approach to returning capital to shareholders (dividends vs. buybacks)?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:52:49.242+00:00",
+      "input": {
+        "company": "Moderna, Inc.",
+        "cik": "1682852",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20231231",
+          "20241231"
+        ],
+        "question": "What is the company's overall approach to returning capital to shareholders (dividends vs. buybacks)?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "dividends share repurchase capital return"
+          },
+          "call_id": "call_66c7a39b4162427f9129903f9a884f25",
+          "result": [
+            {
+              "ref": "2024:777",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 75,
+              "section": "Item 1A",
+              "text": "Because we do not anticipate paying any cash dividends on our capital stock in the foreseeable future, capital appreciation, if any, will be your sole source of gain.\nWe do not currently intend to declare or pay cash dividends on our capital stock. We currently intend to retain all of our future earnings, if any, to finance the growth and development of our business or to return cash to shareholders through share repurchases. In addition, the terms of any future debt agreements may preclude us from paying dividends. As a result, capital appreciation, if any, of our common stock will be your sole source of gain for the foreseeable future."
+            },
+            {
+              "ref": "2024:1059",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 114,
+              "section": "Item 8",
+              "text": "Share Repurchases\nShares of our common stock repurchased pursuant to our repurchase programs are retired. The purchase price of such repurchased shares of common stock is recorded as a reduction to additional paid-in-capital. If the balance in additional paid-in-capital is exhausted, the excess is recorded as a reduction to retained earnings."
+            },
+            {
+              "ref": "2024:1168",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 131,
+              "section": "Item 8",
+              "text": "Share Repurchase Programs\nOn February 22, 2022, our Board of Directors authorized a share repurchase program of our common stock for up to $3.0 billion, with no expiration date. On August 1, 2022, our Board of Directors authorized an additional $3.0 billion under the repurchase program, with no expiration date (collectively with the February 22, 2022 authorization, the 2022 Repurchase Programs)."
+            },
+            {
+              "ref": "2024:838",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 82,
+              "section": "Item 5",
+              "text": "Refer to Note 12 to consolidated financial statements for information regarding our share repurchase programs."
+            },
+            {
+              "ref": "2024:832",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 81,
+              "section": "Item 5",
+              "text": "The following graph illustrates a comparison for the five years ended December 31, 2024 of the cumulative total return for our common stock, the Nasdaq Biotechnology Index, and the Standard & Poor’s 500 Stock Index (the S&P 500) each of which assumes an initial investment of $100 and reinvestment of all dividends. Such returns are based on historical results and are not intended to suggest future performance."
+            }
+          ],
+          "ok": true,
+          "ms": 12.267
+        },
+        {
+          "number": 2,
+          "tool": "read",
+          "args": {
+            "ref": "2024:1168",
+            "radius": 2
+          },
+          "call_id": "call_ba84cbb9f3124ec4b468d71dc05fb77d",
+          "result": [
+            {
+              "ref": "2024:1166",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 131,
+              "section": "Item 8",
+              "text": "Years Ended December 31,\n2024 | 2023 | 2022\nOptions | $163 | $136 | $123\nRSUs | 254 | 144 | 79\nPSUs | 5 | 17 | 18\nEmployee stock purchase plan | 7 | 8 | 6\nTotal | $429 | $305 | $226\nCost of sales | $25 | $37 | $45\nResearch and development | 264 | 157 | 93\nSelling, general and administrative | 140 | 111 | 88\nTotal | $429 | $305 | $226"
+            },
+            {
+              "ref": "2024:1167",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 131,
+              "section": "Item 8",
+              "text": "Stock-based compensation expenses related to non-employee awards were immaterial for the years ended December 31, 2024, 2023, and 2022.\nAs of December 31, 2024, there were $820 million of total unrecognized compensation cost related to non-vested stock-based compensation with respect to options, RSUs and PSUs granted. That cost is expected to be recognized over a weighted-average period of 2.5 years at December 31, 2024."
+            },
+            {
+              "ref": "2024:1168",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 131,
+              "section": "Item 8",
+              "text": "Share Repurchase Programs\nOn February 22, 2022, our Board of Directors authorized a share repurchase program of our common stock for up to $3.0 billion, with no expiration date. On August 1, 2022, our Board of Directors authorized an additional $3.0 billion under the repurchase program, with no expiration date (collectively with the February 22, 2022 authorization, the 2022 Repurchase Programs)."
+            },
+            {
+              "ref": "2024:1169",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 131,
+              "section": "Item 8",
+              "text": "As of December 31, 2024, $1.7 billion of our Board of Directors’ authorization for repurchases of our common stock remains outstanding under the 2022 Repurchase Programs, with no expiration date. The timing and actual number of shares repurchased under the 2022 Repurchase Programs will depend on a variety of factors, including price, general business and market conditions, and other investment opportunities, and shares may be repurchased through open market purchases through the use of trading plans intended to qualify under Rule 10b5-1 under the Securities Exchange Act of 1934, as amended."
+            },
+            {
+              "ref": "2024:1170",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 132,
+              "section": "Item 8",
+              "text": "The following table summarizes activity related to our share repurchase programs (in millions, except per share data):\nYears Ended December 31,\n2024 | 2023 | 2022\nNumber of shares repurchased | — | 8 | 23\nAverage price per share(1) | $— | $143.26 | $142.83\nAggregate purchase price | $— | $1,153 | $3,329\nRemaining authorization at end of period | $1,667 | $1,667 | $2,814"
+            }
+          ],
+          "ok": true,
+          "ms": 1.433
+        }
+      ],
+      "usage": {
+        "totalTokens": 4376,
+        "inputTokens": 4222,
+        "cachedInputTokens": 1344,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 154,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a288-469f-7a01-9bc1-3abe9937deba",
+      "isolated": true,
+      "turn_ms": 8635,
+      "response": {
+        "answer": "Moderna favors share repurchases over dividends. It does not intend to pay cash dividends in the foreseeable future, instead retaining earnings for growth or buybacks. It repurchased $3.329 billion in 2022 and $1.153 billion in 2023, but none in 2024. At December 31, 2024, approximately $1.7 billion of repurchase authorization remained.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:52:58.508+00:00",
+      "seconds": 9.266
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1682852-03",
+    "answer": "Moderna favors share repurchases over dividends. It does not intend to pay cash dividends in the foreseeable future, instead retaining earnings for growth or buybacks. It repurchased $3.329 billion in 2022 and $1.153 billion in 2023, but none in 2024. At December 31, 2024, approximately $1.7 billion of repurchase authorization remained."
+  }
+}

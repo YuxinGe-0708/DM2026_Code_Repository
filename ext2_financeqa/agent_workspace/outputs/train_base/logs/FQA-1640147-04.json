@@ -1,0 +1,255 @@
+{
+  "task": {
+    "question_id": "FQA-1640147-04",
+    "company_cik": "1640147",
+    "question": "Where is the company directing its major investments and strategic initiatives?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:52:27.148+00:00",
+      "input": {
+        "company": "Snowflake Inc.",
+        "cik": "1640147",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20240131",
+          "20250131"
+        ],
+        "question": "Where is the company directing its major investments and strategic initiatives?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "investment strategic initiatives platform AI machine learning",
+            "year": 2025
+          },
+          "call_id": "call_ad0e0d19c8ab4f4585abc639d8f1eccb",
+          "result": [
+            {
+              "ref": "2025:42",
+              "file": "1640147/snow-20250131.htm",
+              "page": 5,
+              "section": "",
+              "text": "•If we are not successful in executing our investments in artificial intelligence and machine learning technology (AI Technology), including generative AI Technology, our business, financial condition, and results of operations could be harmed."
+            },
+            {
+              "ref": "2025:528",
+              "file": "1640147/snow-20250131.htm",
+              "page": 58,
+              "section": "Item 7",
+              "text": "Key Factors Affecting Our Performance\nAdoption of our Platform and Expansion of the AI Data Cloud\nOur future success depends in large part on the market adoption of our platform, including new product functionality, such as, Snowpark and our artificial intelligence and machine learning technology (AI Technology), such as Snowflake Cortex AI. While we see growing demand for our platform, particularly from large enterprises, many of these organizations have invested substantial technical, financial, and personnel resources in their existing database products or big data offerings. In addition, customers’ use of our AI Technology is often dependent on their ability to meet evolving regulatory standards, successfully complete internal compliance reviews, and enter into mutually acceptable contractual terms."
+            },
+            {
+              "ref": "2025:23",
+              "file": "1640147/snow-20250131.htm",
+              "page": 3,
+              "section": "",
+              "text": "•our ability to acquire new customers and successfully retain existing customers;\n•our ability to maintain and increase consumption on our platform;\n•our ability to continue to innovate and make new features generally available to customers, including our development and use of artificial intelligence and machine learning, and our customers’ adoption and use of such features;"
+            },
+            {
+              "ref": "2025:65",
+              "file": "1640147/snow-20250131.htm",
+              "page": 7,
+              "section": "Item 1",
+              "text": "We believe the AI Data Cloud can enable a world without data silos, allowing organizations to effortlessly discover, access, derive insights from, and share data from a variety of sources. Customers can share and provide access to each other’s data or data products, build and deploy AI applications and experiences, augment data science and machine learning (ML) algorithms with more data sets, connect global supply chains through data hubs, build data and AI products, and create new monetization channels by connecting data providers and consumers. As the AI Data Cloud grows through broad adoption and increasing usage, there are enhanced benefits from greater data availability. Moving forward, we are continuing to foster these benefits through industry-specific AI Data Clouds and the Native Application Framework."
+            },
+            {
+              "ref": "2025:295",
+              "file": "1640147/snow-20250131.htm",
+              "page": 33,
+              "section": "Item 1A",
+              "text": "As part of our corporate development program, we invest in companies to support our key business initiatives. These companies range from early, growth stage companies to mature companies with established revenue streams. Our strategic investments are subject to risk of inability to achieve the desired strategic synergies and partial or total loss of investment capital. Furthermore, our competitors may invest in these companies alongside us, and may obtain information about our corporate development program or other business plans. The financial success of our investment is typically dependent on an exit in favorable market conditions. To the extent any of the companies in which we invest are not successful, which can include failure to achieve strategic business objectives as well as failure to achieve a favorable exit, we could recognize an impairment or loss on all or part of our investment, which we have done in the past."
+            }
+          ],
+          "ok": true,
+          "ms": 131.897
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "research and development investment sales marketing infrastructure",
+            "year": 2025
+          },
+          "call_id": "call_162246fcdaae4b78b74965d11efab080",
+          "result": [
+            {
+              "ref": "2025:233",
+              "file": "1640147/snow-20250131.htm",
+              "page": 25,
+              "section": "Item 1A",
+              "text": "•the amount and timing of operating expenses, particularly research and development expenses, including with respect to GPUs to develop AI Technology, and sales and marketing expenses, including commissions;"
+            },
+            {
+              "ref": "2025:264",
+              "file": "1640147/snow-20250131.htm",
+              "page": 29,
+              "section": "Item 1A",
+              "text": "Our success depends in part on the continued services of our executive officers, as well as our other key employees in the areas of research and development and sales and marketing."
+            },
+            {
+              "ref": "2025:577",
+              "file": "1640147/snow-20250131.htm",
+              "page": 64,
+              "section": "Item 7",
+              "text": "Operating Expenses\nOur operating expenses consist of sales and marketing, research and development, and general and administrative expenses. Personnel costs are the most significant component of operating expenses and consist of salaries, benefits, bonuses, stock-based compensation, and sales commissions. Operating expenses also include allocated overhead costs."
+            },
+            {
+              "ref": "2025:750",
+              "file": "1640147/snow-20250131.htm",
+              "page": 92,
+              "section": "Item 8",
+              "text": "Research and Development Costs\nResearch and development costs are expensed as incurred, unless they qualify as capitalized internal-use software development costs. Research and development expenses consist primarily of personnel-related expenses associated with the Company’s research and development staff, including salaries, benefits, bonuses, and stock-based compensation. Research and development expenses also include contractor or professional services fees, third-party cloud infrastructure expenses incurred primarily in developing the Company’s platform, amortization of acquired intangible assets, software and subscription services dedicated for use by the Company’s research and development organization, and allocated overhead."
+            },
+            {
+              "ref": "2025:596",
+              "file": "1640147/snow-20250131.htm",
+              "page": 67,
+              "section": "Item 7",
+              "text": "________________\n(1)Stock-based compensation included in the table above as a percentage of revenue as follows:\nFiscal Year Ended January 31,\n2025 | 2024 | 2023\nCost of revenue | 4% | 4% | 5%\nSales and marketing | 9 | 11 | 12\nResearch and development | 24 | 23 | 20\nGeneral and administrative | 4 | 4 | 5\nTotal stock-based compensation | 41% | 42% | 42%"
+            }
+          ],
+          "ok": true,
+          "ms": 13.235
+        },
+        {
+          "number": 3,
+          "tool": "annual",
+          "args": {
+            "names": [
+              "rd",
+              "sales_marketing",
+              "capex"
+            ],
+            "years": 2
+          },
+          "call_id": "call_61bf4034993345559d7592e09bfbd55b",
+          "result": {
+            "cik": "1640147",
+            "company": "Snowflake Inc.",
+            "ends": [
+              "2024-01-31",
+              "2025-01-31"
+            ],
+            "point_columns": [
+              "end",
+              "value",
+              "fact_id",
+              "frame",
+              "filing_index_0_based"
+            ],
+            "series": [
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2024-01-31",
+                    35086000,
+                    2508871,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2025-01-31",
+                    46279000,
+                    2508877,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "ResearchAndDevelopmentExpense",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2024-01-31",
+                    1287949000,
+                    2509553,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2025-01-31",
+                    1783379000,
+                    2509562,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "SellingAndMarketingExpense",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2024-01-31",
+                    1391747000,
+                    2509806,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2025-01-31",
+                    1672092000,
+                    2509815,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              }
+            ],
+            "filings_10K": [
+              [
+                "0001640147-25-000052",
+                "2025-03-21"
+              ]
+            ],
+            "warnings": [],
+            "sql": [
+              "SELECT c.name, c.fiscal_year_end, MAX(f.report_date) FROM companies c JOIN filings f ON c.cik=f.cik WHERE c.cik='1640147' AND f.form='10-K' GROUP BY c.cik",
+              "SELECT id, fact_category, fact_name, unit, fact_value, end_date, frame, filed_date, accession_number FROM financial_facts WHERE cik='1640147' AND form_type='10-K' AND fiscal_period='FY' AND fact_value IS NOT NULL AND COALESCE(dimension_segment,'')='' AND COALESCE(dimension_geography,'')='' AND fact_name COLLATE NOCASE IN ('PaymentsToAcquirePropertyPlantAndEquipment','ResearchAndDevelopmentExpense','SellingAndMarketingExpense') ORDER BY fact_category, fact_name, unit, end_date, filed_date DESC"
+            ]
+          },
+          "ok": true,
+          "ms": 10.672
+        }
+      ],
+      "usage": {
+        "totalTokens": 6928,
+        "inputTokens": 6711,
+        "cachedInputTokens": 3557,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 217,
+        "reasoningOutputTokens": 9
+      },
+      "model_requests": 4,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a287-f130-70d1-a147-a4c3cc2356f4",
+      "isolated": true,
+      "turn_ms": 11007,
+      "response": {
+        "answer": "Snowflake is directing major investments toward expanding its AI Data Cloud, particularly Snowpark, Cortex AI, generative AI, and machine learning. Strategic initiatives also include industry-specific clouds, native applications, and investments in complementary companies. In fiscal 2025, R&D spending rose to $1.78 billion from $1.29 billion, while sales and marketing spending increased to $1.67 billion from $1.39 billion, reflecting investment in innovation and platform adoption.",
+        "evidence": [
+          1,
+          2,
+          3
+        ]
+      },
+      "finished": "2026-12-23T10:52:39.057+00:00",
+      "seconds": 11.909
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1640147-04",
+    "answer": "Snowflake is directing major investments toward expanding its AI Data Cloud, particularly Snowpark, Cortex AI, generative AI, and machine learning. Strategic initiatives also include industry-specific clouds, native applications, and investments in complementary companies. In fiscal 2025, R&D spending rose to $1.78 billion from $1.29 billion, while sales and marketing spending increased to $1.67 billion from $1.39 billion, reflecting investment in innovation and platform adoption."
+  }
+}

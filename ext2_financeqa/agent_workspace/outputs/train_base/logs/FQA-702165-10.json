@@ -1,0 +1,145 @@
+{
+  "task": {
+    "question_id": "FQA-702165-10",
+    "company_cik": "702165",
+    "question": "How did interest rate or financing risk trend during the period?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:53:35.078+00:00",
+      "input": {
+        "company": "NORFOLK SOUTHERN CORP",
+        "cik": "702165",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20231231",
+          "20241231"
+        ],
+        "question": "How did interest rate or financing risk trend during the period?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "interest rate risk debt fixed variable",
+            "year": 2024
+          },
+          "call_id": "call_e8b8e9250ffe4bcc97d2628d1dd244da",
+          "result": [
+            {
+              "ref": "2024:264",
+              "file": "702165/nsc-20241231.htm",
+              "page": 39,
+              "section": "Item 7",
+              "text": "Market Risks\nWe manage overall exposure to fluctuations in interest rates by issuing both fixed- and floating- rate debt instruments. At December 31, 2024, we have no outstanding debt subject to interest rate fluctuations. Market risk for fixed-rate debt is estimated as the potential increase in fair value resulting from a one-percentage point decrease in interest rates as of December 31, 2024 and amounts to an increase of approximately $1.5 billion to the fair value of our debt at December 31, 2024. We consider it unlikely that interest rate fluctuations applicable to these instruments will result in a material adverse effect on our financial position, results of operations, or liquidity."
+            },
+            {
+              "ref": "2024:233",
+              "file": "702165/nsc-20241231.htm",
+              "page": 35,
+              "section": "Item 7",
+              "text": "Contractual obligations at December 31, 2024, including those that may have material cash requirements, include interest on fixed-rate long-term debt, long-term debt (Note 10), unconditional purchase obligations (Note 18), long-term advances from Conrail Inc. (Conrail) (Note 7), operating leases (Note 11), agreements with Consolidated Rail Corporation (CRC) (Note 7), and unrecognized tax benefits (Note 5)."
+            },
+            {
+              "ref": "2024:234",
+              "file": "702165/nsc-20241231.htm",
+              "page": 35,
+              "section": "Item 7",
+              "text": "Total | 2025 | 2026 - 2027 | 2028 - 2029 | 2030 and Subsequent\n($ in millions)\nInterest on fixed-rate long-term debt | $19,413 | $776 | $1,472 | $1,383 | $15,782\nLong-term debt principal | 18,108 | 555 | 1,223 | 1,212 | 15,118\nUnconditional purchase obligations | 1,225 | 519 | 455 | 95 | 156\nLong-term advances from Conrail | 534 | — | — | — | 534\nOperating leases | 314 | 89 | 116 | 62 | 47\nAgreements with CRC | 209 | 47 | 94 | 68 | —\nUnrecognized tax benefits* | 82 | — | — | — | 82\nTotal | $39,885 | $1,986 | $3,360 | $2,820 | $31,719"
+            },
+            {
+              "ref": "2024:235",
+              "file": "702165/nsc-20241231.htm",
+              "page": 35,
+              "section": "Item 7",
+              "text": "* This amount is shown in the 2030 and Subsequent column because the year of settlement cannot be reasonably estimated.\nOff balance sheet arrangements consist primarily of unrecognized obligations, including future interest payments on fixed-rate long-term debt and unconditional purchase obligations, which are included in the table above. Additionally, in connection with our ownership of an equity method investment, we have the option to acquire an intermodal terminal located in the southern U.S. for an amount that will be determined subsequent to the potential exercise of that option. Our option to purchase the terminal expires in the second quarter of 2025."
+            },
+            {
+              "ref": "2024:447",
+              "file": "702165/nsc-20241231.htm",
+              "page": 76,
+              "section": "Item 8",
+              "text": "The assumptions for the LTIP grants for the last three years are shown in the following table:\n2024 | 2023 | 2022\nAverage expected volatility | 28% | 27% | 27%\nAverage risk-free interest rate | 3.93% | 3.54% | 1.80%\nAverage expected option term | 6.7 years | 7.0 years | 6.5 years"
+            }
+          ],
+          "ok": true,
+          "ms": 11.474
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "Market Risks interest rates outstanding debt",
+            "year": 2023
+          },
+          "call_id": "call_6d714173238a4645b3d78c9ad5766abd",
+          "result": [
+            {
+              "ref": "2023:251",
+              "file": "702165/nsc-20231231.htm",
+              "page": 37,
+              "section": "Item 7",
+              "text": "Market Risks\nWe manage overall exposure to fluctuations in interest rates by issuing both fixed- and floating- rate debt instruments. At December 31, 2023, we have no outstanding debt subject to interest rate fluctuations. Market risk for fixed-rate debt is estimated as the potential increase in fair value resulting from a one-percentage point decrease in interest rates as of December 31, 2023 and amounts to an increase of approximately $1.7 billion to the fair value of our debt at December 31, 2023. We consider it unlikely that interest rate fluctuations applicable to these instruments will result in a material adverse effect on our financial position, results of operations, or liquidity."
+            },
+            {
+              "ref": "2023:360",
+              "file": "702165/nsc-20231231.htm",
+              "page": 60,
+              "section": "Item 8",
+              "text": "9. Debt\nDebt maturities are presented below:\nDecember 31,\n2023 | 2022\n($ in millions)\nNotes and debentures, with weighted-average interest rates as of December 31, 2023:\n4.20% maturing to 2028 | $2,370 | $3,370\n4.03% maturing 2029 to 2033 | 3,094 | 1,995\n4.32% maturing 2034 to 2064 | 11,247 | 9,247\n5.22% maturing 2097 to 2121 | 1,384 | 1,384\nSecuritization borrowings and finance leases | 17 | 116\nDiscounts, premiums, and debt issuance costs | (933) | (930)\nTotal debt | 17,179 | 15,182\nLess current maturities and short-term debt | (4) | (703)\nLong-term debt excluding current maturities and short-term debt | $17,175 | $14,479"
+            },
+            {
+              "ref": "2023:365",
+              "file": "702165/nsc-20231231.htm",
+              "page": 61,
+              "section": "Item 8",
+              "text": "Credit Agreement and Debt Covenants\nWe also have in place and available an $800 million credit agreement expiring in March 2025, which provides for borrowings at prevailing rates and includes covenants. We had no amounts outstanding under this facility at either December 31, 2023 or December 31, 2022, and we are in compliance with all of its covenants."
+            },
+            {
+              "ref": "2023:358",
+              "file": "702165/nsc-20231231.htm",
+              "page": 59,
+              "section": "Item 8",
+              "text": "Capitalized Interest\nTotal interest cost incurred on debt was $743 million, $708 million, and $657 million during 2023, 2022 and 2021, respectively, of which $21 million, $16 million, and $11 million was capitalized during 2023, 2022 and 2021, respectively."
+            },
+            {
+              "ref": "2023:363",
+              "file": "702165/nsc-20231231.htm",
+              "page": 61,
+              "section": "Item 8",
+              "text": "In February 2023, we issued $500 million of 4.45% senior notes due 2033.\nIn May 2023, we renewed our accounts receivable securitization program with a maximum borrowing capacity of $400 million. Amounts under our accounts receivable securitization program are borrowed and repaid from time to time in the ordinary course for general corporate and cash management purposes. The term of our accounts receivable securitization program expires in May 2024. Amounts received under this facility are accounted for as borrowings. We had no amounts outstanding at December 31, 2023 and $100 million (at an average variable interest rate of 5.05%) outstanding under this program at December 31, 2022, which is included within “Short-term debt”. Our available borrowing capacity was $400 million and $300 million at December 31, 2023 and December 31, 2022, respectively."
+            }
+          ],
+          "ok": true,
+          "ms": 18.745
+        }
+      ],
+      "usage": {
+        "totalTokens": 5016,
+        "inputTokens": 4875,
+        "cachedInputTokens": 1605,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 141,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a288-f9b9-70b2-b126-471f23843426",
+      "isolated": true,
+      "turn_ms": 8127,
+      "response": {
+        "answer": "Interest-rate risk modestly declined from 2023 to 2024. Neither year had outstanding floating-rate debt. The estimated increase in debt fair value from a one-percentage-point rate decline fell from $1.7 billion to $1.5 billion. Norfolk Southern considered a material adverse impact unlikely in both years.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:53:43.826+00:00",
+      "seconds": 8.748
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-702165-10",
+    "answer": "Interest-rate risk modestly declined from 2023 to 2024. Neither year had outstanding floating-rate debt. The estimated increase in debt fair value from a one-percentage-point rate decline fell from $1.7 billion to $1.5 billion. Norfolk Southern considered a material adverse impact unlikely in both years."
+  }
+}

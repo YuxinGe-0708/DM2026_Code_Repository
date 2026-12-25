@@ -1,0 +1,222 @@
+{
+  "task": {
+    "question_id": "FQA-1640147-03",
+    "company_cik": "1640147",
+    "question": "What market-price risks arise from the company’s equity-based compensation and public listing?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:52:27.147+00:00",
+      "input": {
+        "company": "Snowflake Inc.",
+        "cik": "1640147",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20240131",
+          "20250131"
+        ],
+        "question": "What market-price risks arise from the company’s equity-based compensation and public listing?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "stock price volatility equity based compensation",
+            "year": 2025
+          },
+          "call_id": "call_89eacd7d33ae41d2b2935671a25c76c1",
+          "result": [
+            {
+              "ref": "2025:269",
+              "file": "1640147/snow-20250131.htm",
+              "page": 29,
+              "section": "Item 1A",
+              "text": "If the actual or perceived value of our equity awards declines or undergoes significant volatility, or if our existing employees receive significant proceeds from liquidating their previously vested equity awards, it may adversely affect our ability to recruit and retain key employees. Furthermore, current and prospective employees may believe that their equity award offers have limited upside, and our competitors may be able to offer more appealing compensation packages. In order to retain our existing employees and manage potential attrition, including as a result of any stock price decreases and market volatility that impact the actual or perceived value of our equity awards, we may issue additional equity awards or provide our employees with increased cash compensation, which could negatively impact our results of operations and be dilutive to stockholders."
+            },
+            {
+              "ref": "2025:31",
+              "file": "1640147/snow-20250131.htm",
+              "page": 3,
+              "section": "",
+              "text": "•our expectations regarding our stock repurchase program;\n•our expectations regarding stock-based compensation; and\n•the impacts of volatility and uncertainty in the global economy on our business and the businesses of our customers and partners."
+            },
+            {
+              "ref": "2025:758",
+              "file": "1640147/snow-20250131.htm",
+              "page": 93,
+              "section": "Item 8",
+              "text": "Stock-based compensation related to equity-classified awards is measured based on the estimated fair value of the awards on the date of grant and generally recognized on a straight-line basis over the requisite service period. The fair value of each stock option granted and ESPP Rights is estimated using the Black-Scholes option-pricing model. The determination of the grant-date fair value using an option-pricing model is affected by the estimated fair value of the Company’s common stock as well as assumptions regarding a number of other complex and subjective variables. These variables include expected stock price volatility over an expected term, actual and projected employee stock option exercise behaviors, the risk-free interest rate for an expected term, and expected dividends. The fair value of each RSU is based on the fair value of the Company’s common stock on the date of grant."
+            },
+            {
+              "ref": "2025:757",
+              "file": "1640147/snow-20250131.htm",
+              "page": 93,
+              "section": "Item 8",
+              "text": "Stock-Based Compensation\nThe Company’s equity awards include stock options, restricted stock unit awards (RSUs), restricted common stock granted to employees, non-employee directors, and other service providers, and stock purchase rights granted under the Employee Stock Purchase Plan (ESPP Rights) to employees. Equity awards are reviewed in determining whether such awards are equity-classified or liability-classified."
+            },
+            {
+              "ref": "2025:1019",
+              "file": "1640147/snow-20250131.htm",
+              "page": 130,
+              "section": "Item 8",
+              "text": "Expected volatility—In fiscal 2024, expected volatility was estimated based on the historical volatility of the Company’s Class A common stock. During the fiscal year ended January 31, 2025, the Company began using the average of (i) the historical volatility of its Class A common stock, and (ii) the implied volatility from publicly traded options on its Class A common stock to develop an expected volatility assumption."
+            }
+          ],
+          "ok": true,
+          "ms": 13.538
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "market price of our Class A common stock volatile factors public trading",
+            "year": 2025
+          },
+          "call_id": "call_da4baff07b284f39a3dd17494fc82221",
+          "result": [
+            {
+              "ref": "2025:420",
+              "file": "1640147/snow-20250131.htm",
+              "page": 46,
+              "section": "Item 1A",
+              "text": "Risks Related to the Ownership of Our Common Stock\nOur stock price may be volatile, and the value of our common stock may decline.\nThe market price of our common stock has been and may continue to be highly volatile and may fluctuate or decline substantially as a result of a variety of factors, some of which are beyond our control, including:"
+            },
+            {
+              "ref": "2025:441",
+              "file": "1640147/snow-20250131.htm",
+              "page": 48,
+              "section": "Item 1A",
+              "text": "If securities or industry analysts publish unfavorable or inaccurate research about our business, the market price or trading volume of our common stock could decline.\nThe market price and trading volume of our common stock is heavily influenced by the way analysts interpret our financial information and other disclosures. We do not have control over these analysts. If securities analysts or industry analysts cease coverage of us, our stock price would be negatively affected. If securities or industry analysts downgrade our common stock or publish negative reports about our business, our stock price would likely decline. Further, investors and analysts may not understand how our consumption-based business model differs from a subscription-based business model."
+            },
+            {
+              "ref": "2025:935",
+              "file": "1640147/snow-20250131.htm",
+              "page": 118,
+              "section": "Item 8",
+              "text": "(2) during the five business day period after any ten consecutive trading day period (Measurement Period) in which the trading price (as defined in the Indentures) per $1,000 principal amount of the 2027 Notes or the 2029 Notes, as applicable, for each trading day of the Measurement Period was less than 98% of the product of the last reported sale price of the Company’s Class A common stock and the conversion rate for such Notes on each such trading day;"
+            },
+            {
+              "ref": "2025:934",
+              "file": "1640147/snow-20250131.htm",
+              "page": 118,
+              "section": "Item 8",
+              "text": "(1) during any fiscal quarter commencing after the fiscal quarter ending on January 31, 2025 (and only during such fiscal quarter), if the last reported sale price of the Company’s Class A common stock, par value $0.0001 per share, for at least 20 trading days (whether or not consecutive) during a period of 30 consecutive trading days ending on, and including, the last trading day of the immediately preceding fiscal quarter is greater than or equal to 130% of the conversion price for the relevant series of Notes on each applicable trading day;"
+            },
+            {
+              "ref": "2025:978",
+              "file": "1640147/snow-20250131.htm",
+              "page": 124,
+              "section": "Item 8",
+              "text": "Stock Repurchase Program—In February 2023, the Company’s board of directors authorized a stock repurchase program of up to $2.0 billion of the Company’s outstanding Class A common stock. Repurchases may be effected, from time to time, either on the open market (including via pre-set trading plans), in privately negotiated transactions, or through other transactions in accordance with applicable securities laws. The timing and amount of any repurchases will be determined by management based on an evaluation of market conditions and other factors. The program does not obligate the Company to acquire any particular amount of common stock, and the repurchase program may be suspended or discontinued at any time at the Company’s discretion."
+            }
+          ],
+          "ok": true,
+          "ms": 16.1
+        },
+        {
+          "number": 3,
+          "tool": "read",
+          "args": {
+            "ref": "2025:420",
+            "radius": 4
+          },
+          "call_id": "call_36634eff923b48718abd701b0a9c98d7",
+          "result": [
+            {
+              "ref": "2025:416",
+              "file": "1640147/snow-20250131.htm",
+              "page": 45,
+              "section": "Item 1A",
+              "text": "Changes in our effective tax rate or tax liability may have an adverse effect on our results of operations.\nWe are subject to income taxes in the United States and various foreign jurisdictions. The determination of our worldwide provision for income taxes and other tax liabilities requires significant judgment by management, and there are many transactions where the ultimate tax determination is uncertain. We believe that our provision for income taxes is reasonable, but the ultimate tax outcome may differ from the amounts recorded in our consolidated financial statements and may materially affect our financial results in the period or periods in which such outcome is determined."
+            },
+            {
+              "ref": "2025:417",
+              "file": "1640147/snow-20250131.htm",
+              "page": 45,
+              "section": "Item 1A",
+              "text": "Our effective tax rate could increase due to several factors, including:\n•changes in the relative amounts of income before taxes in the various jurisdictions in which we operate that have differing statutory tax rates;"
+            },
+            {
+              "ref": "2025:418",
+              "file": "1640147/snow-20250131.htm",
+              "page": 45,
+              "section": "Item 1A",
+              "text": "•changes in tax laws, tax treaties, and regulations or the interpretation of them;\n•changes to our assessment about our ability to realize our deferred tax assets that are based on estimates of our future results, the prudence and feasibility of possible tax planning strategies, and the economic and political environments in which we do business;"
+            },
+            {
+              "ref": "2025:419",
+              "file": "1640147/snow-20250131.htm",
+              "page": 45,
+              "section": "Item 1A",
+              "text": "•the outcome of current and future tax audits, examinations, or administrative appeals; and\n•the effects of acquisitions, divestitures, and restructurings.\nAny of these developments could adversely affect our results of operations."
+            },
+            {
+              "ref": "2025:420",
+              "file": "1640147/snow-20250131.htm",
+              "page": 46,
+              "section": "Item 1A",
+              "text": "Risks Related to the Ownership of Our Common Stock\nOur stock price may be volatile, and the value of our common stock may decline.\nThe market price of our common stock has been and may continue to be highly volatile and may fluctuate or decline substantially as a result of a variety of factors, some of which are beyond our control, including:"
+            },
+            {
+              "ref": "2025:421",
+              "file": "1640147/snow-20250131.htm",
+              "page": 46,
+              "section": "Item 1A",
+              "text": "•actual or anticipated fluctuations in our financial condition or results of operations;\n•variance in our actual or projected financial performance from expectations of securities analysts and investors;"
+            },
+            {
+              "ref": "2025:422",
+              "file": "1640147/snow-20250131.htm",
+              "page": 46,
+              "section": "Item 1A",
+              "text": "•changes in the pricing or consumption of our platform;\n•updates to our projected operating and financial results;\n•changes in laws or regulations applicable to our business;"
+            },
+            {
+              "ref": "2025:423",
+              "file": "1640147/snow-20250131.htm",
+              "page": 46,
+              "section": "Item 1A",
+              "text": "•announcements by us or our competitors of significant business developments, acquisitions, investments, or new offerings;\n•rumors and market speculation involving us or other companies in our industry;"
+            },
+            {
+              "ref": "2025:424",
+              "file": "1640147/snow-20250131.htm",
+              "page": 46,
+              "section": "Item 1A",
+              "text": "•significant data breaches, disruptions to, or other incidents involving our platform or our customers;\n•our involvement in litigation or governmental or regulatory investigations or inquiries and the development and outcome of such litigation, investigations, or inquiries;"
+            }
+          ],
+          "ok": true,
+          "ms": 1.97
+        }
+      ],
+      "usage": {
+        "totalTokens": 7692,
+        "inputTokens": 7513,
+        "cachedInputTokens": 3695,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 179,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 4,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a287-f134-7b03-9da9-75256bc443e0",
+      "isolated": true,
+      "turn_ms": 13238,
+      "response": {
+        "answer": "Snowflake’s publicly traded stock may fluctuate sharply or decline due to earnings surprises, changes in platform consumption, analyst expectations, and market developments. Falling or volatile share prices can reduce the perceived value of equity compensation, impairing recruitment and retention. Snowflake may respond with additional equity awards or higher cash compensation, potentially diluting shareholders and hurting operating results.",
+        "evidence": [
+          1,
+          2,
+          3
+        ]
+      },
+      "finished": "2026-12-23T10:52:41.287+00:00",
+      "seconds": 14.141
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1640147-03",
+    "answer": "Snowflake’s publicly traded stock may fluctuate sharply or decline due to earnings surprises, changes in platform consumption, analyst expectations, and market developments. Falling or volatile share prices can reduce the perceived value of equity compensation, impairing recruitment and retention. Snowflake may respond with additional equity awards or higher cash compensation, potentially diluting shareholders and hurting operating results."
+  }
+}

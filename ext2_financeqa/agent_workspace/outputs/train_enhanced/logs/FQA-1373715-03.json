@@ -1,0 +1,158 @@
+{
+  "task": {
+    "question_id": "FQA-1373715-03",
+    "company_cik": "1373715",
+    "question": "How is the company positioned with respect to AI (Now Assist) and what is the recent trend?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:56:11.602+00:00",
+      "input": {
+        "company": "ServiceNow, Inc.",
+        "cik": "1373715",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20241231"
+        ],
+        "question": "How is the company positioned with respect to AI (Now Assist) and what is the recent trend?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "Now Assist generative AI",
+            "limit": 6
+          },
+          "call_id": "call_d3905f474990487eb5aad721756e7181",
+          "result": [
+            {
+              "ref": "2024:24",
+              "file": "1373715/now-20241231.htm",
+              "page": 3,
+              "section": "Item 1",
+              "text": "Artificial Intelligence (“AI”), particularly Generative AI (“GenAI”) and agentic AI, is driving a new wave of technology transformation. We are an early leader in applying AI to enterprise workflows and are working to remain at the forefront of AI as we continue to execute our product roadmap. As an AI platform for business transformation, the Now Platform has embedded Now Assist, our AI solution available for certain products at an additional cost, to help enhance user productivity and efficiency, thereby accelerating our customers’ return on investment in the Now Platform."
+            },
+            {
+              "ref": "2024:70",
+              "file": "1373715/now-20241231.htm",
+              "page": 10,
+              "section": "Item 1",
+              "text": "App Engine can also be used in conjunction with Now Assist for Creator, our AI solution, to quickly create and scale apps on the Now Platform. Trained on code from ServiceNow engineering, results generated with Now Assist for Creator are generally higher quality and more scalable and secure than other code generation technology. This solution includes text-to-code, which converts natural language text into high-quality code suggestions, and in some cases into complete code, enabling faster development and increased productivity."
+            },
+            {
+              "ref": "2024:63",
+              "file": "1373715/now-20241231.htm",
+              "page": 9,
+              "section": "Item 1",
+              "text": "Now Assist for LSD, our AI solution, provides practitioners with auto-generated summaries of their legal requests and matters, thereby allowing them to more easily track and manage these workstreams."
+            },
+            {
+              "ref": "2024:44",
+              "file": "1373715/now-20241231.htm",
+              "page": 6,
+              "section": "Item 1",
+              "text": "Now Assist for Security Operations, our AI solution, enhances security operations by providing AI-generated insights through automated workflows. It boosts security analysts’ productivity, accelerates issue resolution and equips chief information security officers and other security leaders with valuable insights for transforming their security operations."
+            },
+            {
+              "ref": "2024:52",
+              "file": "1373715/now-20241231.htm",
+              "page": 7,
+              "section": "Item 1",
+              "text": "Now Assist for FSM, our AI solution, helps customers quickly summarize key takeaways for pre-work triage and job completion, minimizing time spent searching through conversation histories. It accelerates productivity by simplifying work order task summarization and knowledge generation."
+            },
+            {
+              "ref": "2024:25",
+              "file": "1373715/now-20241231.htm",
+              "page": 3,
+              "section": "Item 1",
+              "text": "For example, with Now Assist, customer service agents can solve customers’ problems quickly with AI-produced case summaries and next step suggestions; employees can obtain faster and more accurate answers using AI-powered self-service, increasing their productivity and engagement; customers can receive enhanced self-service options and improved experiences from live support agents; and developers can generate code and create apps, saving time to focus on more complex matters. We believe that with Now Assist, even customers with limited technical background can leverage AI to meaningfully contribute to their businesses’ digital transformation. Our customers have given us feedback that these enhanced products significantly improve the efficiency and fidelity of their workflows."
+            }
+          ],
+          "ok": true,
+          "ms": 32.091
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "Now Assist adoption net new annual contract value generative AI",
+            "limit": 6
+          },
+          "call_id": "call_1a78f1e9defd47659b2cd8c4b6ce9c7a",
+          "result": [
+            {
+              "ref": "2024:24",
+              "file": "1373715/now-20241231.htm",
+              "page": 3,
+              "section": "Item 1",
+              "text": "Artificial Intelligence (“AI”), particularly Generative AI (“GenAI”) and agentic AI, is driving a new wave of technology transformation. We are an early leader in applying AI to enterprise workflows and are working to remain at the forefront of AI as we continue to execute our product roadmap. As an AI platform for business transformation, the Now Platform has embedded Now Assist, our AI solution available for certain products at an additional cost, to help enhance user productivity and efficiency, thereby accelerating our customers’ return on investment in the Now Platform."
+            },
+            {
+              "ref": "2024:244",
+              "file": "1373715/now-20241231.htm",
+              "page": 27,
+              "section": "Item 1A",
+              "text": "We generally recognize revenues from customers ratably over the terms of their subscriptions. Net new annual contract value from new subscriptions and expansion contracts entered into during a period can generally be expected to generate revenues for the duration of the subscription term. As a result, a significant portion of the revenues we report in each period are derived from the recognition of deferred revenues relating to subscriptions entered into during previous periods. Consequently, a decrease in new or renewed subscriptions, expansion contracts in any single reporting period will have a limited impact on our revenues for that period, but they will negatively affect our operating results in future periods. Our subscription model also makes it difficult for us to rapidly increase our revenues through additional sales in any period, as revenues from new customers are generally recognized over the applicable subscription term."
+            },
+            {
+              "ref": "2024:32",
+              "file": "1373715/now-20241231.htm",
+              "page": 5,
+              "section": "Item 1",
+              "text": "The Now Platform is uniquely positioned to bring the full potential of GenAI and agentic AI to the enterprise. With our recent software releases, we have combined the power of the Now Platform with new GenAI and agentic AI features, offered through Now Assist, to provide intelligent workflows throughout our customers’ businesses. Customers have the flexibility to tailor their AI transformation to their unique needs and expand the value of their workflows by using ServiceNow’s large language models (“LLMs”), which include models that can process different types of data, such as text, images, audio and video, and they can incorporate third-party LLMs and their own LLMs. We regularly test these models on platform-representative data to give customers confidence that the models deliver optimal performance for their intended use cases on the Now Platform."
+            },
+            {
+              "ref": "2024:76",
+              "file": "1373715/now-20241231.htm",
+              "page": 10,
+              "section": "Item 1",
+              "text": "Now Assist for Source-to-Pay Operations, our AI solution, delivers simple experiences that can turn conversations into requisitions, making it easy for new or occasional users to follow the right process and reduce rogue spend."
+            },
+            {
+              "ref": "2024:28",
+              "file": "1373715/now-20241231.htm",
+              "page": 4,
+              "section": "Item 1",
+              "text": "Our Products\nServiceNow’s product portfolio—which spans our Technology, Customer and Industry, Employee, Creator and other Workflows—is delivered on the Now Platform. Each year, two major platform upgrades are released, delivering new standard functionality and standalone products to further simplify the way our customers work and enhance productivity. Since launching AI-powered versions of our products, we have continued to expand the Now Assist product portfolio and plan to continue to embed AI capabilities in our portfolio in the future."
+            },
+            {
+              "ref": "2024:70",
+              "file": "1373715/now-20241231.htm",
+              "page": 10,
+              "section": "Item 1",
+              "text": "App Engine can also be used in conjunction with Now Assist for Creator, our AI solution, to quickly create and scale apps on the Now Platform. Trained on code from ServiceNow engineering, results generated with Now Assist for Creator are generally higher quality and more scalable and secure than other code generation technology. This solution includes text-to-code, which converts natural language text into high-quality code suggestions, and in some cases into complete code, enabling faster development and increased productivity."
+            }
+          ],
+          "ok": true,
+          "ms": 43.76
+        }
+      ],
+      "usage": {
+        "totalTokens": 6023,
+        "inputTokens": 5859,
+        "cachedInputTokens": 3062,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 164,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28b-5cf9-7c41-8f71-d95876fc12b4",
+      "isolated": true,
+      "turn_ms": 8139,
+      "response": {
+        "answer": "ServiceNow positions itself as an early leader in enterprise AI, embedding Now Assist into its workflow platform as a paid enhancement. In 2024, it continued expanding generative and agentic AI across customer service, IT, employee workflows and development, supporting its strategy of monetizing productivity improvements. The platform also supports ServiceNow, third-party and customer LLMs. The filing does not quantify Now Assist revenue or adoption growth.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:56:20.388+00:00",
+      "seconds": 8.786
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1373715-03",
+    "answer": "ServiceNow positions itself as an early leader in enterprise AI, embedding Now Assist into its workflow platform as a paid enhancement. In 2024, it continued expanding generative and agentic AI across customer service, IT, employee workflows and development, supporting its strategy of monetizing productivity improvements. The platform also supports ServiceNow, third-party and customer LLMs. The filing does not quantify Now Assist revenue or adoption growth."
+  }
+}

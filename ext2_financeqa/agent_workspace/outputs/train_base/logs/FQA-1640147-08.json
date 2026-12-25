@@ -1,0 +1,200 @@
+{
+  "task": {
+    "question_id": "FQA-1640147-08",
+    "company_cik": "1640147",
+    "question": "What notable operational changes, acquisitions, or restructuring actions occurred during the year?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:52:39.071+00:00",
+      "input": {
+        "company": "Snowflake Inc.",
+        "cik": "1640147",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20240131",
+          "20250131"
+        ],
+        "question": "What notable operational changes, acquisitions, or restructuring actions occurred during the year?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "acquisitions restructuring fiscal 2025"
+          },
+          "call_id": "call_7b7c0f872aad4dbbbdee51824110b2f9",
+          "result": [
+            {
+              "ref": "2025:614",
+              "file": "1640147/snow-20250131.htm",
+              "page": 70,
+              "section": "Item 7",
+              "text": "Third-party cloud infrastructure expenses, incurred primarily in developing our platform (including with respect to GPUs to develop AI Technology), also increased $92.7 million for the fiscal year ended January 31, 2025, compared to the prior fiscal year. The remaining increase in research and development expenses for the fiscal year ended January 31, 2025 was primarily attributable to $11.0 million in costs incurred by us during fiscal 2025 in connection with a restructuring plan for a majority-owned subsidiary."
+            },
+            {
+              "ref": "2025:605",
+              "file": "1640147/snow-20250131.htm",
+              "page": 69,
+              "section": "Item 7",
+              "text": "Additionally, amortization of capitalized internal-use software development costs and acquired developed technology intangible assets also increased $37.5 million and $11.1 million, respectively, for the fiscal year ended January 31, 2025, compared to the prior fiscal year. The remaining increase in cost of product revenue was primarily attributable to $7.7 million in costs incurred by us during fiscal 2025 in connection with a restructuring plan for a majority-owned subsidiary."
+            },
+            {
+              "ref": "2025:517",
+              "file": "1640147/snow-20250131.htm",
+              "page": 57,
+              "section": "Item 7",
+              "text": "Fiscal Year\nOur fiscal year ends on January 31. For example, references to fiscal 2025 refer to the fiscal year ended January 31, 2025.\nImpact of Macroeconomic Conditions"
+            },
+            {
+              "ref": "2025:714",
+              "file": "1640147/snow-20250131.htm",
+              "page": 88,
+              "section": "Item 8",
+              "text": "2. Basis of Presentation and Summary of Significant Accounting Policies\nFiscal Year\nThe Company’s fiscal year ends on January 31. For example, references to fiscal 2025 refer to the fiscal year ended January 31, 2025."
+            },
+            {
+              "ref": "2025:860",
+              "file": "1640147/snow-20250131.htm",
+              "page": 108,
+              "section": "Item 8",
+              "text": "Acquisition-related costs, recorded as general and administrative expenses, associated with each of the fiscal 2025 business combinations were not material during the fiscal year ended January 31, 2025."
+            }
+          ],
+          "ok": true,
+          "ms": 9.408
+        },
+        {
+          "number": 2,
+          "tool": "read",
+          "args": {
+            "ref": "2025:860",
+            "radius": 3
+          },
+          "call_id": "call_435cf55769ba4001b4d1ff90e95a9331",
+          "result": [
+            {
+              "ref": "2025:857",
+              "file": "1640147/snow-20250131.htm",
+              "page": 108,
+              "section": "Item 8",
+              "text": "Other Fiscal 2025 Business Combinations\nDuring the fiscal year ended January 31, 2025, the Company completed acquisitions of two privately-held companies for an aggregate of $19.2 million in cash. The Company has accounted for these transactions as business combinations. As a result of the preliminary allocation of the aggregate purchase consideration, based on the estimated fair values, the Company recorded a total of $4.4 million of a customer relationships intangible asset (to be amortized over an estimated useful life of five years), $4.1 million of developed technology intangible assets (to be amortized over estimated useful lives of five years), $3.5 million of net liabilities acquired, $0.6 million of deferred tax liabilities, and $14.8 million of goodwill, of which $8.3 million is deductible and $6.5 million is not deductible for income tax purposes."
+            },
+            {
+              "ref": "2025:858",
+              "file": "1640147/snow-20250131.htm",
+              "page": 108,
+              "section": "Item 8",
+              "text": "The excess of purchase consideration over the fair values of net tangible and identifiable assets acquired was recorded as goodwill. The Company believes the goodwill balances associated with these business combinations are primarily attributed to the assembled workforce and expected synergies arising from the acquisition."
+            },
+            {
+              "ref": "2025:859",
+              "file": "1640147/snow-20250131.htm",
+              "page": 108,
+              "section": "Item 8",
+              "text": "Revenue and net loss attributable to each of the other fiscal 2025 business combinations, from their respective acquisition dates through January 31, 2025, were included in the Company’s consolidated statements of operations for the fiscal year ended January 31, 2025, and were not material."
+            },
+            {
+              "ref": "2025:860",
+              "file": "1640147/snow-20250131.htm",
+              "page": 108,
+              "section": "Item 8",
+              "text": "Acquisition-related costs, recorded as general and administrative expenses, associated with each of the fiscal 2025 business combinations were not material during the fiscal year ended January 31, 2025."
+            },
+            {
+              "ref": "2025:861",
+              "file": "1640147/snow-20250131.htm",
+              "page": 109,
+              "section": "Item 8",
+              "text": "Unaudited Pro Forma Financial Information\nThe following unaudited pro forma financial information summarizes the combined results of operations of the Company and Datavolo, as if Datavolo had been acquired as of February 1, 2023 (in thousands):"
+            },
+            {
+              "ref": "2025:862",
+              "file": "1640147/snow-20250131.htm",
+              "page": 109,
+              "section": "Item 8",
+              "text": "Pro Forma\nFiscal Year Ended January 31,\n2025 | 2024\n(unaudited)\nRevenue | $3,626,424 | $2,806,489\nNet loss | $(1,324,805) | $(844,814)"
+            },
+            {
+              "ref": "2025:863",
+              "file": "1640147/snow-20250131.htm",
+              "page": 109,
+              "section": "Item 8",
+              "text": "The pro forma financial information for all periods presented above has been calculated after adjusting the results of operations of Datavolo to reflect certain business combination effects, including the amortization of the acquired intangible asset, stock-based compensation, income tax impact, and acquisition-related costs incurred by the Company and Datavolo as though this business combination occurred as of February 1, 2023, the beginning of the Company’s fiscal 2024. The historical consolidated financial information in the unaudited pro forma table above has been adjusted in the pro forma combined financial results to give effect to pro forma events that are directly attributable to this business combination, reasonably estimable, and factually supportable."
+            }
+          ],
+          "ok": true,
+          "ms": 1.511
+        },
+        {
+          "number": 3,
+          "tool": "search",
+          "args": {
+            "query": "Datavolo acquisition purchase consideration",
+            "limit": 4
+          },
+          "call_id": "call_2f1174088a8a42878c12aee613ba508b",
+          "result": [
+            {
+              "ref": "2025:525",
+              "file": "1640147/snow-20250131.htm",
+              "page": 58,
+              "section": "Item 7",
+              "text": "Business Combination\nOn November 25, 2024, we acquired all of the outstanding capital stock of Datavolo, Inc. (Datavolo), a privately-held company that built a dataflow infrastructure to support the creation, management, and observability of multimodal data pipelines for enterprise AI. The acquisition date fair value of the preliminary purchase consideration was $106.8 million, which was comprised of 0.5 million shares of our common stock valued at $87.7 million as of the acquisition date and $19.1 million in cash. In addition, we issued to certain of Datavolo’s employees a total of 0.4 million shares of our common stock in exchange for a portion of their Datavolo stock. These shares are subject to vesting agreements pursuant to which the shares will vest over four years, subject to each of these employees’ continued employment with us or our affiliates."
+            },
+            {
+              "ref": "2025:498",
+              "file": "1640147/snow-20250131.htm",
+              "page": 55,
+              "section": "Item 5",
+              "text": "Recent Sales of Unregistered Equity Securities\nOn November 25, 2024, we issued approximately 0.9 million shares of our Class A common stock (Equity Consideration) to certain securityholders of Datavolo, Inc. (Datavolo), pursuant to the terms of an agreement and plan of merger and reorganization (Merger Agreement), dated as of November 19, 2024, as partial consideration for our acquisition of all of the outstanding capital stock and certain other securities of Datavolo. A portion of the Equity Consideration that was issued to continuing Datavolo employees is subject to forfeiture upon the occurrence of certain events. See Note 12, “Equity,” in the notes to our consolidated financial statements included elsewhere in this Annual Report on Form 10-K for further details."
+            },
+            {
+              "ref": "2025:856",
+              "file": "1640147/snow-20250131.htm",
+              "page": 108,
+              "section": "Item 8",
+              "text": "From the date of acquisition through January 31, 2025, revenue attributable to Datavolo, included in the Company’s consolidated statements of operations for the fiscal year ended January 31, 2025, was not material. It was impracticable to determine the effect on the Company’s net loss attributable to Datavolo as its operations have been integrated into the Company’s ongoing operations since the date of acquisition."
+            },
+            {
+              "ref": "2025:852",
+              "file": "1640147/snow-20250131.htm",
+              "page": 108,
+              "section": "Item 8",
+              "text": "The following table summarizes the preliminary allocation of purchase consideration to assets acquired and liabilities assumed based on their respective estimated fair values as of the date of acquisition:"
+            }
+          ],
+          "ok": true,
+          "ms": 7.3
+        }
+      ],
+      "usage": {
+        "totalTokens": 7095,
+        "inputTokens": 6895,
+        "cachedInputTokens": 3386,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 200,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 4,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a288-1eab-7281-ac8d-bb58c7a3f5ce",
+      "isolated": true,
+      "turn_ms": 9938,
+      "response": {
+        "answer": "In fiscal 2025, ended January 31, 2025, Snowflake acquired Datavolo for $106.8 million to strengthen enterprise AI data pipelines, plus two private companies for $19.2 million in cash. It also undertook a restructuring of a majority-owned subsidiary, incurring $7.7 million in product revenue costs and $11.0 million in R&D costs. Datavolo’s revenue contribution and the other acquisitions’ financial contributions were not material during the year.",
+        "evidence": [
+          1,
+          2,
+          3
+        ]
+      },
+      "finished": "2026-12-23T10:52:49.560+00:00",
+      "seconds": 10.489
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1640147-08",
+    "answer": "In fiscal 2025, ended January 31, 2025, Snowflake acquired Datavolo for $106.8 million to strengthen enterprise AI data pipelines, plus two private companies for $19.2 million in cash. It also undertook a restructuring of a majority-owned subsidiary, incurring $7.7 million in product revenue costs and $11.0 million in R&D costs. Datavolo’s revenue contribution and the other acquisitions’ financial contributions were not material during the year."
+  }
+}

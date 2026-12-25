@@ -1,0 +1,144 @@
+{
+  "task": {
+    "question_id": "FQA-1640147-01",
+    "company_cik": "1640147",
+    "question": "What major strategic initiative did the company undertake to drive future growth?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:55:35.172+00:00",
+      "input": {
+        "company": "Snowflake Inc.",
+        "cik": "1640147",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20240131",
+          "20250131"
+        ],
+        "question": "What major strategic initiative did the company undertake to drive future growth?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "growth strategy strategic initiatives",
+            "year": 2025
+          },
+          "call_id": "call_f8f3b593a5a64b0baae2d8d0699f53c9",
+          "result": [
+            {
+              "ref": "2025:295",
+              "file": "1640147/snow-20250131.htm",
+              "page": 33,
+              "section": "Item 1A",
+              "text": "As part of our corporate development program, we invest in companies to support our key business initiatives. These companies range from early, growth stage companies to mature companies with established revenue streams. Our strategic investments are subject to risk of inability to achieve the desired strategic synergies and partial or total loss of investment capital. Furthermore, our competitors may invest in these companies alongside us, and may obtain information about our corporate development program or other business plans. The financial success of our investment is typically dependent on an exit in favorable market conditions. To the extent any of the companies in which we invest are not successful, which can include failure to achieve strategic business objectives as well as failure to achieve a favorable exit, we could recognize an impairment or loss on all or part of our investment, which we have done in the past."
+            },
+            {
+              "ref": "2025:303",
+              "file": "1640147/snow-20250131.htm",
+              "page": 34,
+              "section": "Item 1A",
+              "text": "Our current operations are international in scope, and we plan further geographic expansion, creating a variety of operational challenges.\nA component of our growth strategy involves the further expansion of our operations and customer base internationally. Customer accounts outside the United States generated 24% of our revenue for the fiscal year ended January 31, 2025. We are continuing to adapt to and develop strategies to address international markets, but there is no guarantee that such efforts will have the desired effect. For example, we anticipate that we will need to establish relationships with new partners in order to expand or continue our expansion into certain countries, including China, and if we fail to identify, establish, and maintain such relationships, we may be unable to execute on our expansion plans."
+            },
+            {
+              "ref": "2025:30",
+              "file": "1640147/snow-20250131.htm",
+              "page": 3,
+              "section": "",
+              "text": "•the growth rates of the markets in which we compete;\n•our expectations regarding our strategic investments, including the impact of changes in market conditions;\n•our expectations regarding our convertible senior notes, including the expected use of proceeds we received and our ability to meet the requirements of the notes;"
+            },
+            {
+              "ref": "2025:82",
+              "file": "1640147/snow-20250131.htm",
+              "page": 9,
+              "section": "Item 1",
+              "text": "•Drive growth by acquiring new customers. We believe that nearly all organizations will eventually embrace a cloud strategy, and that the opportunity to continue growing our customer base, particularly with larger organizations and organizations with vast amounts of data, is substantial. To drive new customer growth, we intend to continue investing in sales and marketing, with a focus on replacing legacy solutions and big data offerings and providing industry-specific services. We are also investing heavily to meet the heightened needs of our customers in regulated markets, such as the public sector, financial services, and countries with data localization requirements."
+            },
+            {
+              "ref": "2025:25",
+              "file": "1640147/snow-20250131.htm",
+              "page": 3,
+              "section": "",
+              "text": "•the costs and success of our sales and marketing efforts, and our ability to promote our brand;\n•our growth strategies for, and market acceptance of, our platform and the AI Data Cloud, including the Snowflake Marketplace and Snowpark, as well as our ability to execute such strategies;"
+            }
+          ],
+          "ok": true,
+          "ms": 23.444
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "strategic acquisitions growth AI data cloud Arctic",
+            "year": 2025
+          },
+          "call_id": "call_e38faf318f2747518ef6846c015dcff0",
+          "result": [
+            {
+              "ref": "2025:530",
+              "file": "1640147/snow-20250131.htm",
+              "page": 58,
+              "section": "Item 7",
+              "text": "Our platform powers the AI Data Cloud, a network of data providers, data consumers, and data application developers that enables our customers to securely share, monetize, and acquire live data sets and data products. The AI Data Cloud includes access to the Snowflake Marketplace, through which customers can access or acquire third-party data sets, data applications, and other data products. Our future growth is increasingly dependent on our ability to increase consumption of our platform by building and expanding the AI Data Cloud."
+            },
+            {
+              "ref": "2025:275",
+              "file": "1640147/snow-20250131.htm",
+              "page": 30,
+              "section": "Item 1A",
+              "text": "Our growth depends on the development, expansion, and success of our partner relationships.\nAs part of our vision for the AI Data Cloud, we will need to grow and maintain a network of partners, including data and technology providers, data consumers, and data application developers. The relationships we have with these partners, and that our partners have with our customers, provide our customers with enhanced value from our platform and the AI Data Cloud, including Snowflake Cortex AI and the Snowflake Marketplace. Our future growth will be increasingly dependent on the success of these relationships, and if we are unsuccessful in growing and maintaining these relationships or the types and quality of data and data applications supported by or available for consumption on our platform, our business, financial condition, and results of operations could be adversely affected."
+            },
+            {
+              "ref": "2025:25",
+              "file": "1640147/snow-20250131.htm",
+              "page": 3,
+              "section": "",
+              "text": "•the costs and success of our sales and marketing efforts, and our ability to promote our brand;\n•our growth strategies for, and market acceptance of, our platform and the AI Data Cloud, including the Snowflake Marketplace and Snowpark, as well as our ability to execute such strategies;"
+            },
+            {
+              "ref": "2025:138",
+              "file": "1640147/snow-20250131.htm",
+              "page": 14,
+              "section": "Item 1",
+              "text": "Our technology partners provide strategic value to our customers by providing software tools, such as data loading, business intelligence, AI, data governance, and security, as well as data sets and applications on the Snowflake Marketplace, to augment the capabilities of our platform. We continue to invest in formal alliances with the leading consulting, data management, and implementation service providers to help our customers migrate their legacy database solutions to the cloud. Additionally, with Snowflake Ventures, Snowflake is investing in key partners that are innovating with the AI Data Cloud, and we have over 1,100 partners in our Powered by Snowflake Start Up program, many of whom are building next-generation data-intensive applications. Over time, we expect our partner network to drive more customers and consumption to our platform."
+            },
+            {
+              "ref": "2025:80",
+              "file": "1640147/snow-20250131.htm",
+              "page": 9,
+              "section": "Item 1",
+              "text": "Our Growth Strategies\nWe intend to invest in our business to advance the AI Data Cloud through the adoption of our platform. Our growth strategies include:\n•Innovate and advance our platform. We have a history of technological innovation, releasing new features on a regular basis and making frequent updates to our platform. We intend to continue making significant investments in research and development and hiring top technical talent to enable new use cases, strengthen our technical lead in our platform’s architecture, and increase our differentiation through enhanced collaboration capabilities."
+            }
+          ],
+          "ok": true,
+          "ms": 33.005
+        }
+      ],
+      "usage": {
+        "totalTokens": 5945,
+        "inputTokens": 5822,
+        "cachedInputTokens": 3097,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 123,
+        "reasoningOutputTokens": 8
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28a-cf96-7193-b527-10c261967295",
+      "isolated": true,
+      "turn_ms": 7379,
+      "response": {
+        "answer": "Snowflake’s major growth initiative was advancing the AI Data Cloud. It focused on expanding platform capabilities, investing in R&D, and growing its partner ecosystem to attract customers and increase platform consumption.",
+        "evidence": [
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:55:43.467+00:00",
+      "seconds": 8.295
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1640147-01",
+    "answer": "Snowflake’s major growth initiative was advancing the AI Data Cloud. It focused on expanding platform capabilities, investing in R&D, and growing its partner ecosystem to attract customers and increase platform consumption."
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "task": {
+    "question_id": "FQA-1373715-05",
+    "company_cik": "1373715",
+    "question": "What regulatory and data-related compliance risks does the company highlight?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:53:08.438+00:00",
+      "input": {
+        "company": "ServiceNow, Inc.",
+        "cik": "1373715",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20241231"
+        ],
+        "question": "What regulatory and data-related compliance risks does the company highlight?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "privacy data protection regulatory compliance risks"
+          },
+          "call_id": "call_ebce8b32fe304f899904cc26c3f37afc",
+          "result": [
+            {
+              "ref": "2024:156",
+              "file": "1373715/now-20241231.htm",
+              "page": 18,
+              "section": "Item 1A",
+              "text": "•compliance with multiple, conflicting and changing governmental laws and regulations;\n•requirements to have local partner(s), local entity ownership limitations or technology transfer or sharing requirements, or to comply with data residency and transfer laws and regulations, privacy and data protection laws and regulations, which may increase operational costs and restrictions;"
+            },
+            {
+              "ref": "2024:193",
+              "file": "1373715/now-20241231.htm",
+              "page": 22,
+              "section": "Item 1A",
+              "text": "•data security or privacy risks, compliance requirements, or integration costs from the acquired technology or company;\n•impairment of our investments or the possibility our investees will be unable to obtain future funding on favorable terms or at all; and"
+            },
+            {
+              "ref": "2024:138",
+              "file": "1373715/now-20241231.htm",
+              "page": 17,
+              "section": "Item 1A",
+              "text": "In some cases, this could impact our ability to offer our services in certain locations or our customers’ ability to deploy our services globally. For example, the EU Data Act has significant requirements regarding data portability, interoperability and accessibility and unclear data transfer restrictions, any of which could impact our operations. In addition, the relatively new Trans-Atlantic Data Privacy Framework, which facilitates the transfer of data between the United States (“U.S.”) and European Union (“EU”), may be subject to legal challenges and regulatory interpretations that could create uncertainties and impact our operations and compliance obligations."
+            },
+            {
+              "ref": "2024:140",
+              "file": "1373715/now-20241231.htm",
+              "page": 17,
+              "section": "Item 1A",
+              "text": "We will also need to continually adapt to customer privacy and security requirements as they change over time. For example, as customers increasingly adopt a hybrid (on-premises and off-premises/hyperscale cloud) approach for their IT workloads, our cloud services may fail to address evolving customer requirements, including data localization. Further, due to heightened concerns relating to privacy and security regulatory matters, our customers may request certain certifications and failure to obtain, or consistently maintain, those certifications may adversely impact our reputation and business."
+            },
+            {
+              "ref": "2024:36",
+              "file": "1373715/now-20241231.htm",
+              "page": 5,
+              "section": "Item 1",
+              "text": "Integrated Risk Management\nOur Integrated Risk Management (“IRM”) product capabilities include policy and compliance management, regulatory change management, compliance case management, IT and operational risk management and audit management. IRM helps customers manage risk and resilience in real time. IRM also includes ESG Management, which helps customers more effectively administer their environmental, social and governance (“ESG”) programs. For example, it can streamline data collection, provide on-demand progress monitoring against key goals and automate reporting."
+            }
+          ],
+          "ok": true,
+          "ms": 12.878
+        },
+        {
+          "number": 2,
+          "tool": "read",
+          "args": {
+            "ref": "2024:138",
+            "radius": 2
+          },
+          "call_id": "call_63d3561470834624b7843f783ba45efb",
+          "result": [
+            {
+              "ref": "2024:136",
+              "file": "1373715/now-20241231.htm",
+              "page": 17,
+              "section": "Item 1A",
+              "text": "Risks Related to Our Ability to Grow Our Business\nLaws, regulations and customer expectations regarding the use, storage and movement of data may restrict our ability to continue to optimize our platform."
+            },
+            {
+              "ref": "2024:137",
+              "file": "1373715/now-20241231.htm",
+              "page": 17,
+              "section": "Item 1A",
+              "text": "Governments have adopted, and likely will continue to adopt, laws and regulations affecting the use, storage and movement of data, including laws related to data privacy and security, the use of machine learning and artificial intelligence (“AI”), and data sovereignty or residency requirements. Changing laws, regulations and standards applying to the collection, storage, use, sharing, portability, transfer or other control or processing of data, including personal data, could affect our ability to efficiently and cost-effectively offer our services and to develop our products and services for maximum utility, as well as our customers’ ability to use data or share data. Such changes may restrict our ability to use, store or otherwise process customer data in connection with providing services and could alter or increase our compliance requirements."
+            },
+            {
+              "ref": "2024:138",
+              "file": "1373715/now-20241231.htm",
+              "page": 17,
+              "section": "Item 1A",
+              "text": "In some cases, this could impact our ability to offer our services in certain locations or our customers’ ability to deploy our services globally. For example, the EU Data Act has significant requirements regarding data portability, interoperability and accessibility and unclear data transfer restrictions, any of which could impact our operations. In addition, the relatively new Trans-Atlantic Data Privacy Framework, which facilitates the transfer of data between the United States (“U.S.”) and European Union (“EU”), may be subject to legal challenges and regulatory interpretations that could create uncertainties and impact our operations and compliance obligations."
+            },
+            {
+              "ref": "2024:139",
+              "file": "1373715/now-20241231.htm",
+              "page": 17,
+              "section": "Item 1A",
+              "text": "We offer region-specific services, by which customer data is hosted locally and customers may elect to receive support from locally-based ServiceNow teams. Setting up and maintaining these region-specific services require significant investment, including to comply with applicable laws and regulations. Actual or perceived non-compliance with those laws and regulations could result in proceedings or investigations against us by regulatory authorities or others, lead to significant fines, damages, orders, litigation or reputational harm and may otherwise adversely impact our business."
+            },
+            {
+              "ref": "2024:140",
+              "file": "1373715/now-20241231.htm",
+              "page": 17,
+              "section": "Item 1A",
+              "text": "We will also need to continually adapt to customer privacy and security requirements as they change over time. For example, as customers increasingly adopt a hybrid (on-premises and off-premises/hyperscale cloud) approach for their IT workloads, our cloud services may fail to address evolving customer requirements, including data localization. Further, due to heightened concerns relating to privacy and security regulatory matters, our customers may request certain certifications and failure to obtain, or consistently maintain, those certifications may adversely impact our reputation and business."
+            }
+          ],
+          "ok": true,
+          "ms": 2.165
+        }
+      ],
+      "usage": {
+        "totalTokens": 4318,
+        "inputTokens": 4171,
+        "cachedInputTokens": 1360,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 147,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a288-9160-7720-8ac2-343f88b5b38d",
+      "isolated": true,
+      "turn_ms": 8810,
+      "response": {
+        "answer": "ServiceNow highlights evolving privacy, cybersecurity, AI, data residency and cross-border transfer laws that could increase compliance costs and restrict global service delivery. The EU Data Act’s portability and interoperability requirements and potential legal challenges to the Trans-Atlantic Data Privacy Framework create additional uncertainty. Noncompliance could trigger investigations, fines, litigation and reputational damage, while failure to maintain required certifications could hurt business.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:53:17.810+00:00",
+      "seconds": 9.372
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1373715-05",
+    "answer": "ServiceNow highlights evolving privacy, cybersecurity, AI, data residency and cross-border transfer laws that could increase compliance costs and restrict global service delivery. The EU Data Act’s portability and interoperability requirements and potential legal challenges to the Trans-Atlantic Data Privacy Framework create additional uncertainty. Noncompliance could trigger investigations, fines, litigation and reputational damage, while failure to maintain required certifications could hurt business."
+  }
+}

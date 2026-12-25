@@ -1,0 +1,159 @@
+{
+  "task": {
+    "question_id": "FQA-702165-01",
+    "company_cik": "702165",
+    "question": "How did the company's freight volumes and revenue intensity trend recently?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:53:17.813+00:00",
+      "input": {
+        "company": "NORFOLK SOUTHERN CORP",
+        "cik": "702165",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20231231",
+          "20241231"
+        ],
+        "question": "How did the company's freight volumes and revenue intensity trend recently?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "revenue per unit volume freight revenues 2024",
+            "year": 2024
+          },
+          "call_id": "call_76cf1640b8d24a3684136d3801c52ce1",
+          "result": [
+            {
+              "ref": "2024:194",
+              "file": "702165/nsc-20241231.htm",
+              "page": 29,
+              "section": "Item 7",
+              "text": "Revenues decreased $33 million in 2024 and $589 million in 2023 compared to the prior years. Revenues decreased in 2024 as a result of lower average revenue per unit, driven by lower fuel surcharge revenue, adverse mix, and decreased pricing, partially offset by higher volume. Revenues declined in 2023 as a result of lower average revenue per unit, driven by decreases in fuel surcharge and intermodal storage revenues, and volume declines."
+            },
+            {
+              "ref": "2024:205",
+              "file": "702165/nsc-20241231.htm",
+              "page": 30,
+              "section": "Item 7",
+              "text": "INTERMODAL revenues decreased in both 2024 and 2023 compared with the prior years. The decrease in 2024 was the result of lower average revenue per unit, driven by decreased pricing, lower fuel surcharge revenue, adverse mix, and declines in storage service revenues, partially offset by higher volume. The decrease in 2023 was the result of lower average revenue per unit, driven by reduced storage service revenues and lower fuel surcharge revenue, and decreased volume."
+            },
+            {
+              "ref": "2024:204",
+              "file": "702165/nsc-20241231.htm",
+              "page": 30,
+              "section": "Item 7",
+              "text": "Automotive revenues rose in both 2024 and 2023 compared with the prior years. The increase in revenues in 2024 was driven by slightly higher average revenue per unit driven by increased price, partially offset by lower fuel surcharge revenue, and slightly higher volume. Volume increases were due to improvements in equipment availability and their cycle time paired with higher demand, mostly offset by reduced production and quality holds at certain manufacturers, and extended plant shutdowns. The increase in revenues in 2023 was driven by increased volume and higher average revenue per unit, driven by favorable price. Volume increases were due to higher finished vehicle inventory levels available for rail transportation and improved equipment cycle times."
+            },
+            {
+              "ref": "2024:209",
+              "file": "702165/nsc-20241231.htm",
+              "page": 31,
+              "section": "Item 7",
+              "text": "COAL revenues decreased in 2024 and 2023 compared with the prior years. The decrease in 2024 was a result of lower average revenue per unit, driven by decreased pricing and lower fuel surcharge revenue, partially offset by positive mix and increased volume. The decrease in 2023 was a result of decreased volumes. Average revenue per unit was flat as lower fuel surcharge revenue and pricing declines were offset by positive mix."
+            },
+            {
+              "ref": "2024:198",
+              "file": "702165/nsc-20241231.htm",
+              "page": 29,
+              "section": "Item 7",
+              "text": "Agriculture, forest and consumer products revenues decreased slightly in 2024 but increased in 2023 compared with the prior years. In 2024, the decrease was the result of lower average revenue per unit driven by lower fuel surcharge revenue, partially offset by increased price, and increased volume. Increased volume in soybeans, corn, and feed were partially offset by lower volume in fertilizers and ethanol. Soybean volume increased due to spot opportunities. Increased corn and feed volumes were the result of customers shifting from truck to rail service to meet market demands. The decrease in fertilizer volume was driven by lower potash shipments due to customer operational issues and cost pressures. Ethanol volume declined primarily as a result of decreased demand. In 2023, higher revenues were the result of increased volume. Average revenue per unit was flat, the result of lower fuel surcharge revenue offset by pricing gains."
+            }
+          ],
+          "ok": true,
+          "ms": 18.523
+        },
+        {
+          "number": 2,
+          "tool": "read",
+          "args": {
+            "ref": "2024:194",
+            "radius": 3
+          },
+          "call_id": "call_359edcf7898245588b05cfd3481e8241",
+          "result": [
+            {
+              "ref": "2024:191",
+              "file": "702165/nsc-20241231.htm",
+              "page": 28,
+              "section": "Item 7",
+              "text": "Revenues | 2024 | 2023\n2024 | 2023 | 2022 | vs. 2023 | vs. 2022\n($ in millions) | (% change)\nMerchandise:\nAgriculture, forest and consumer products | $2,521 | $2,530 | $2,493 | —% | 1%\nChemicals | 2,123 | 2,054 | 2,148 | 3% | (4%)\nMetals and construction | 1,682 | 1,634 | 1,652 | 3% | (1%)\nAutomotive | 1,144 | 1,135 | 1,038 | 1% | 9%\nMerchandise | 7,470 | 7,353 | 7,331 | 2% | —%\nIntermodal | 3,042 | 3,090 | 3,681 | (2%) | (16%)\nCoal | 1,611 | 1,713 | 1,733 | (6%) | (1%)\nTotal | $12,123 | $12,156 | $12,745 | —% | (5%)"
+            },
+            {
+              "ref": "2024:192",
+              "file": "702165/nsc-20241231.htm",
+              "page": 28,
+              "section": "Item 7",
+              "text": "Units | 2024 | 2023\n2024 | 2023 | 2022 | vs. 2023 | vs. 2022\n(in thousands) | (% change)\nMerchandise:\nAgriculture, forest and consumer products | 741.7 | 734.3 | 723.0 | 1% | 2%\nChemicals | 518.3 | 515.0 | 540.1 | 1% | (5%)\nMetals and construction | 641.6 | 634.1 | 634.6 | 1% | —%\nAutomotive | 362.7 | 361.5 | 339.1 | —% | 7%\nMerchandise | 2,264.3 | 2,244.9 | 2,236.8 | 1% | —%\nIntermodal | 4,107.7 | 3,822.4 | 3,913.1 | 7% | (2%)\nCoal | 684.8 | 677.1 | 684.6 | 1% | (1%)\nTotal | 7,056.8 | 6,744.4 | 6,834.5 | 5% | (1%)"
+            },
+            {
+              "ref": "2024:193",
+              "file": "702165/nsc-20241231.htm",
+              "page": 28,
+              "section": "Item 7",
+              "text": "Revenue per Unit | 2024 | 2023\n2024 | 2023 | 2022 | vs. 2023 | vs. 2022\n($ per unit) | (% change)\nMerchandise:\nAgriculture, forest and consumer products | $3,399 | $3,445 | $3,448 | (1%) | —%\nChemicals | 4,096 | 3,989 | 3,978 | 3% | —%\nMetals and construction | 2,621 | 2,577 | 2,604 | 2% | (1%)\nAutomotive | 3,155 | 3,140 | 3,059 | —% | 3%\nMerchandise | 3,299 | 3,275 | 3,277 | 1% | —%\nIntermodal | 740 | 808 | 941 | (8%) | (14%)\nCoal | 2,352 | 2,530 | 2,532 | (7%) | —%\nTotal | 1,718 | 1,802 | 1,865 | (5%) | (3%)"
+            },
+            {
+              "ref": "2024:194",
+              "file": "702165/nsc-20241231.htm",
+              "page": 29,
+              "section": "Item 7",
+              "text": "Revenues decreased $33 million in 2024 and $589 million in 2023 compared to the prior years. Revenues decreased in 2024 as a result of lower average revenue per unit, driven by lower fuel surcharge revenue, adverse mix, and decreased pricing, partially offset by higher volume. Revenues declined in 2023 as a result of lower average revenue per unit, driven by decreases in fuel surcharge and intermodal storage revenues, and volume declines."
+            },
+            {
+              "ref": "2024:195",
+              "file": "702165/nsc-20241231.htm",
+              "page": 29,
+              "section": "Item 7",
+              "text": "The table below reflects the components of the revenue change by major commodity group.\n2024 vs. 2023 | 2023 vs. 2022\nIncrease (Decrease) | Increase (Decrease)\n($ in millions)\nMerchandise | Intermodal | Coal | Merchandise | Intermodal | Coal\nVolume | $64 | $231 | $19 | $26 | $(85) | $(19)\nFuel surcharge\nrevenue | (131) | (101) | (29) | (119) | (208) | (23)\nRate, mix and\nother | 184 | (178) | (92) | 115 | (298) | 22\nTotal | $117 | $(48) | $(102) | $22 | $(591) | $(20)"
+            },
+            {
+              "ref": "2024:196",
+              "file": "702165/nsc-20241231.htm",
+              "page": 29,
+              "section": "Item 7",
+              "text": "Approximately 95% of our revenue base is covered by contracts that include negotiated fuel surcharges. Fuel surcharge revenues totaled $962 million, $1.2 billion, and $1.6 billion in 2024, 2023, and 2022, respectively. The decline in fuel surcharge revenues in each period was primarily driven by fluctuations in fuel commodity prices."
+            },
+            {
+              "ref": "2024:197",
+              "file": "702165/nsc-20241231.htm",
+              "page": 29,
+              "section": "Item 7",
+              "text": "For 2025, we expect that revenue will increase driven by higher volumes.\nMERCHANDISE revenues increased in both 2024 and 2023 compared with the prior years. In 2024, revenues rose as volume was higher for all commodity groups and pricing gains more than offset lower fuel surcharge revenue. In 2023, revenues were slightly higher as pricing and volume gains were nearly offset by lower fuel surcharge revenue and unfavorable mix. Increased volumes in automotive and agriculture, forest and consumer shipments were partially offset by decreased chemicals shipments."
+            }
+          ],
+          "ok": true,
+          "ms": 1.546
+        }
+      ],
+      "usage": {
+        "totalTokens": 5513,
+        "inputTokens": 5322,
+        "cachedInputTokens": 1532,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 191,
+        "reasoningOutputTokens": 7
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a288-b60a-7102-bac6-37f5c6756f53",
+      "isolated": true,
+      "turn_ms": 9548,
+      "response": {
+        "answer": "Freight volumes rebounded in 2024, rising 5% to 7.06 million units after declining 1% in 2023. Intermodal volumes led growth at 7%. However, average revenue per unit fell 5% to $1,718 in 2024, following a 3% decline in 2023, reflecting lower fuel surcharges, adverse mix and decreased pricing. Consequently, total revenue slipped from $12.16 billion to $12.12 billion despite higher volumes.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:53:27.943+00:00",
+      "seconds": 10.13
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-702165-01",
+    "answer": "Freight volumes rebounded in 2024, rising 5% to 7.06 million units after declining 1% in 2023. Intermodal volumes led growth at 7%. However, average revenue per unit fell 5% to $1,718 in 2024, following a 3% decline in 2023, reflecting lower fuel surcharges, adverse mix and decreased pricing. Consequently, total revenue slipped from $12.16 billion to $12.12 billion despite higher volumes."
+  }
+}

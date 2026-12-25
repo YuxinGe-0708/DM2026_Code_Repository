@@ -1,0 +1,284 @@
+{
+  "task": {
+    "question_id": "FQA-1640147-02",
+    "company_cik": "1640147",
+    "question": "How is the company's geographic and cloud footprint changing?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:55:35.172+00:00",
+      "input": {
+        "company": "Snowflake Inc.",
+        "cik": "1640147",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20240131",
+          "20250131"
+        ],
+        "question": "How is the company's geographic and cloud footprint changing?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "geographic revenue United States international cloud infrastructure regions",
+            "year": 2025
+          },
+          "call_id": "call_0a989ae64151483b822919d5452c07c7",
+          "result": [
+            {
+              "ref": "2025:273",
+              "file": "1640147/snow-20250131.htm",
+              "page": 30,
+              "section": "Item 1A",
+              "text": "Our results of operations may vary based on the impact of changes in our industry or the global economy on us or our customers and potential customers. Negative conditions or volatility in the general economy both in the United States and abroad, including conditions resulting from changes in gross domestic product growth, financial and credit market fluctuations, bank failures, international trade relations, inflation, tariffs, and interest rate fluctuations, or the existence of epidemics, pandemics or other public health crises, political turmoil and geopolitical conflicts, natural catastrophes, warfare, or terrorist attacks on the United States, Europe, the Asia-Pacific region, Japan, or elsewhere, could cause a decrease in business investments, including spending on cloud technologies, and negatively affect the growth of our business."
+            },
+            {
+              "ref": "2025:573",
+              "file": "1640147/snow-20250131.htm",
+              "page": 64,
+              "section": "Item 7",
+              "text": "Cost of product revenue. Cost of product revenue consists primarily of (i) third-party cloud infrastructure expenses, including those related to graphics processing units (GPUs), incurred in connection with our customers’ use of our platform and the deployment and maintenance of our platform on public clouds, including different regional deployments, and (ii) personnel-related costs associated with customer support and maintaining service availability and security of our platform, including salaries, benefits, bonuses, and stock-based compensation. We periodically receive credits from third-party cloud providers that are recorded as a reduction to the third-party cloud infrastructure expenses."
+            },
+            {
+              "ref": "2025:303",
+              "file": "1640147/snow-20250131.htm",
+              "page": 34,
+              "section": "Item 1A",
+              "text": "Our current operations are international in scope, and we plan further geographic expansion, creating a variety of operational challenges.\nA component of our growth strategy involves the further expansion of our operations and customer base internationally. Customer accounts outside the United States generated 24% of our revenue for the fiscal year ended January 31, 2025. We are continuing to adapt to and develop strategies to address international markets, but there is no guarantee that such efforts will have the desired effect. For example, we anticipate that we will need to establish relationships with new partners in order to expand or continue our expansion into certain countries, including China, and if we fail to identify, establish, and maintain such relationships, we may be unable to execute on our expansion plans."
+            },
+            {
+              "ref": "2025:662",
+              "file": "1640147/snow-20250131.htm",
+              "page": 77,
+              "section": "Item 7A",
+              "text": "Foreign Currency Exchange Risk\nOur reporting currency is the U.S. dollar, and the functional currency of our foreign subsidiaries is primarily the U.S. dollar. The majority of our sales are currently denominated in U.S. dollars, although we also have sales in Euros and, to a lesser extent, in British pounds, Australian dollars, Canadian dollars, and Brazilian reals. Therefore our revenue is not currently subject to significant foreign currency risk, but that will likely change in the future as we increase sales in these international currencies and enable sales in additional currencies. Our operating expenses are denominated in the currencies of the countries in which our operations are located, which is primarily in the United States, and to a lesser extent, in Europe, the Asia-Pacific region, and Canada."
+            },
+            {
+              "ref": "2025:139",
+              "file": "1640147/snow-20250131.htm",
+              "page": 14,
+              "section": "Item 1",
+              "text": "Research and Development\nOur research and development organization is responsible for the design, development, testing, and delivery of new technologies, features, integrations, and improvements of our platform. It is also responsible for operating and scaling our platform, including the underlying public cloud infrastructure. Our research and development employees are located primarily in or around Bellevue, Washington and San Mateo, California in the United States, and internationally in Berlin, Germany; Toronto, Canada; Warsaw, Poland; and San José, Costa Rica."
+            }
+          ],
+          "ok": true,
+          "ms": 34.828
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "cloud providers regions availability zones deployed platform",
+            "year": 2025
+          },
+          "call_id": "call_81ae13dfaf61458aabe28fe9673b7db2",
+          "result": [
+            {
+              "ref": "2025:106",
+              "file": "1640147/snow-20250131.htm",
+              "page": 11,
+              "section": "Item 1",
+              "text": "◦Easy data replication. Our platform allows for easy replication of data, accounts, policies, and pipelines for multiple users across multiple public cloud providers and regions without compromising data integrity and governance, enabling our customers and their users to rely on a single source of truth and achieve cross-cloud business continuity."
+            },
+            {
+              "ref": "2025:108",
+              "file": "1640147/snow-20250131.htm",
+              "page": 11,
+              "section": "Item 1",
+              "text": "Our platform was built from the ground up to take advantage of the cloud, and is built on an innovative multi-cluster, shared data architecture. It consists of three independently scalable layers deployed and generally connected globally across public clouds and regions:"
+            },
+            {
+              "ref": "2025:573",
+              "file": "1640147/snow-20250131.htm",
+              "page": 64,
+              "section": "Item 7",
+              "text": "Cost of product revenue. Cost of product revenue consists primarily of (i) third-party cloud infrastructure expenses, including those related to graphics processing units (GPUs), incurred in connection with our customers’ use of our platform and the deployment and maintenance of our platform on public clouds, including different regional deployments, and (ii) personnel-related costs associated with customer support and maintaining service availability and security of our platform, including salaries, benefits, bonuses, and stock-based compensation. We periodically receive credits from third-party cloud providers that are recorded as a reduction to the third-party cloud infrastructure expenses."
+            },
+            {
+              "ref": "2025:87",
+              "file": "1640147/snow-20250131.htm",
+              "page": 9,
+              "section": "Item 1",
+              "text": "Our Platform\nOur platform unifies data and supports a growing variety of product categories, including analytics, data engineering, AI, and applications and collaboration. Customers can leverage our platform for any one of these products, but when taken together, they provide an integrated, end-to-end solution that delivers greater insights, faster data transformations, improved data sharing, and accelerated application development. Delivered as a service, our platform is deployed across multiple public clouds and regions, is easy to use, and requires near-zero maintenance."
+            },
+            {
+              "ref": "2025:72",
+              "file": "1640147/snow-20250131.htm",
+              "page": 8,
+              "section": "Item 1",
+              "text": "•Multi-cloud and multi-region. Our platform is available on three major public clouds across 47 regional deployments around the world. These deployments are generally interconnected to provide a global and consistent user experience."
+            }
+          ],
+          "ok": true,
+          "ms": 34.597
+        },
+        {
+          "number": 3,
+          "tool": "search",
+          "args": {
+            "query": "revenue by geography United States other countries",
+            "year": 2025
+          },
+          "call_id": "call_55d0dfb15835410f8238b672a833aa5a",
+          "result": [
+            {
+              "ref": "2025:368",
+              "file": "1640147/snow-20250131.htm",
+              "page": 40,
+              "section": "Item 1A",
+              "text": "•Certain other jurisdictions have enacted data localization laws and cross-border personal information transfer laws, such as Brazil, China, and Saudi Arabia, which could make it more difficult for us to transfer personal information across jurisdictions (such as transferring or receiving personal or other sensitive information that originates in the EU, China, or Saudi Arabia), or to enable our customers to transfer or replicate their data across jurisdictions using our platform. Existing mechanisms that may facilitate cross-border personal information transfers may change or be invalidated. Because our business model involves transmitting and mobilizing data across geographical areas, an inability or material limitation on our ability to transfer personal data to the United States or other countries could materially impact our business operations and revenue."
+            },
+            {
+              "ref": "2025:327",
+              "file": "1640147/snow-20250131.htm",
+              "page": 35,
+              "section": "Item 1A",
+              "text": "Further, geopolitical and national security tensions between China and the United States or other countries could lead to further restrictions on our ability to operate in China, increased scrutiny of our business operations in China, or unwillingness of certain customers to do business with us, including the U.S. federal government."
+            },
+            {
+              "ref": "2025:403",
+              "file": "1640147/snow-20250131.htm",
+              "page": 44,
+              "section": "Item 1A",
+              "text": "Also, various countries, in addition to the United States, regulate the import and export of certain encryption and other technology, including import and export licensing requirements, and have enacted laws that could limit our ability to distribute our platform in those countries. Changes in our platform or future changes in export and import regulations may create delays in the introduction of our platform in international markets, prevent our customers with international operations from using our platform globally, or, in some cases, prevent the export or import of our platform to certain countries, governments, or persons altogether. From time to time, various governmental agencies have proposed additional regulation of encryption technology."
+            },
+            {
+              "ref": "2025:348",
+              "file": "1640147/snow-20250131.htm",
+              "page": 38,
+              "section": "Item 1A",
+              "text": "•other practical, resource, or business limitations on our ability to enforce our rights.\nFurther, the laws of certain foreign countries, particularly certain developing countries, do not provide the same level of protection of corporate proprietary information and assets, such as intellectual property, trademarks, trade secrets, know-how, and records, as the laws of the United States. As a result, we may encounter significant problems in protecting and defending our intellectual property or proprietary rights abroad. We may also be exposed to material risks of theft or unauthorized reverse engineering of our proprietary information and other intellectual property, including technical data, data sets, or other sensitive information."
+            },
+            {
+              "ref": "2025:810",
+              "file": "1640147/snow-20250131.htm",
+              "page": 100,
+              "section": "Item 8",
+              "text": "Revenue by geographic area, based on the location of the Company’s customers (or end-customers under reseller arrangements), was as follows (in thousands):\nFiscal Year Ended January 31,\n2025 | 2024 | 2023\nAmericas:\nUnited States | $2,761,664 | $2,166,448 | $1,633,843\nOther Americas(1) | 101,943 | 72,784 | 46,577\nEMEA(1)(2) | 574,748 | 432,634 | 292,666\nAsia-Pacific and Japan(1) | 188,041 | 134,623 | 92,573\nTotal | $3,626,396 | $2,806,489 | $2,065,659"
+            }
+          ],
+          "ok": true,
+          "ms": 42.299
+        },
+        {
+          "number": 4,
+          "tool": "search",
+          "args": {
+            "query": "regional deployments public clouds",
+            "year": 2024
+          },
+          "call_id": "call_9e8f957a43d444eeb0c21392c38f84f4",
+          "result": [
+            {
+              "ref": "2024:69",
+              "file": "1640147/snow-20240131.htm",
+              "page": 8,
+              "section": "Item 1",
+              "text": "•Multi-cloud and multi-region. Our platform is available on three major public clouds across 40 regional deployments around the world. These deployments are generally interconnected to provide a global and consistent user experience."
+            },
+            {
+              "ref": "2024:114",
+              "file": "1640147/snow-20240131.htm",
+              "page": 12,
+              "section": "Item 1",
+              "text": "This architecture is built on three major public clouds across 40 regional deployments around the world. These deployments are generally interconnected through our Snowgrid technology to deliver the Data Cloud, enabling a global and consistent user experience."
+            },
+            {
+              "ref": "2024:466",
+              "file": "1640147/snow-20240131.htm",
+              "page": 49,
+              "section": "Item 7",
+              "text": "Our cloud-native architecture consists of three independently scalable but logically integrated layers across compute, storage, and cloud services. The compute layer provides dedicated resources to enable users to simultaneously access common data sets for many use cases with minimal latency. The storage layer ingests massive amounts and varieties of structured, semi-structured, and unstructured data to create a unified data record. The cloud services layer intelligently optimizes each use case’s performance requirements with no administration. This architecture is built on three major public clouds across 40 regional deployments around the world. These deployments are generally interconnected to deliver the Data Cloud, enabling a consistent, global user experience."
+            },
+            {
+              "ref": "2024:524",
+              "file": "1640147/snow-20240131.htm",
+              "page": 57,
+              "section": "Item 7",
+              "text": "Cost of product revenue. Cost of product revenue consists primarily of (i) third-party cloud infrastructure expenses incurred in connection with our customers’ use of our platform and the deployment and maintenance of our platform on public clouds, including different regional deployments, and (ii) personnel-related costs associated with customer support and maintaining service availability and security of our platform, including salaries, benefits, bonuses, and stock-based compensation. We periodically receive credits from third-party cloud providers that are recorded as a reduction to the third-party cloud infrastructure expenses."
+            },
+            {
+              "ref": "2024:684",
+              "file": "1640147/snow-20240131.htm",
+              "page": 83,
+              "section": "Item 8",
+              "text": "Cost of Revenue\nCost of revenue consists primarily of (i) third-party cloud infrastructure expenses incurred in connection with the customers’ use of the Snowflake platform and the deployment and maintenance of the platform on public clouds, including different regional deployments, and (ii) personnel-related costs associated with the Company’s customer support team, engineering team that is responsible for maintaining the Company's service availability and security of its platform, and professional services and training departments, including salaries, benefits, bonuses, and stock-based compensation."
+            }
+          ],
+          "ok": true,
+          "ms": 31.397
+        },
+        {
+          "number": 5,
+          "tool": "calculate",
+          "args": {
+            "expressions": [
+              "(2806489-2166448)/2806489*100",
+              "(3626396-2761664)/3626396*100",
+              "(47-40)/40*100",
+              "(574748/432634-1)*100",
+              "(188041/134623-1)*100"
+            ]
+          },
+          "call_id": "call_1dcc9d461fa54e9f94e33880bbe65654",
+          "result": {
+            "results": [
+              {
+                "expression": "(2806489-2166448)/2806489*100",
+                "value": 22.80575480609402
+              },
+              {
+                "expression": "(3626396-2761664)/3626396*100",
+                "value": 23.845492880534835
+              },
+              {
+                "expression": "(47-40)/40*100",
+                "value": 17.5
+              },
+              {
+                "expression": "(574748/432634-1)*100",
+                "value": 32.84855096917949
+              },
+              {
+                "expression": "(188041/134623-1)*100",
+                "value": 39.679698119934926
+              }
+            ]
+          },
+          "ok": true,
+          "ms": 1.467
+        }
+      ],
+      "usage": {
+        "totalTokens": 18151,
+        "inputTokens": 17815,
+        "cachedInputTokens": 14479,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 336,
+        "reasoningOutputTokens": 17
+      },
+      "model_requests": 6,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28a-cf94-7580-b9a3-8ed6680608ba",
+      "isolated": true,
+      "turn_ms": 15255,
+      "response": {
+        "answer": "Snowflake is expanding its global cloud footprint while remaining predominantly U.S.-based commercially. Between FY2024 and FY2025 (January 31 year-ends), regional deployments grew from 40 to 47 across the same three major public clouds, a 17.5% increase. International revenue share rose from 22.8% to 23.8%, with EMEA revenue growing 32.8% and Asia-Pacific and Japan growing 39.7%.",
+        "evidence": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "finished": "2026-12-23T10:55:51.403+00:00",
+      "seconds": 16.231
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1640147-02",
+    "answer": "Snowflake is expanding its global cloud footprint while remaining predominantly U.S.-based commercially. Between FY2024 and FY2025 (January 31 year-ends), regional deployments grew from 40 to 47 across the same three major public clouds, a 17.5% increase. International revenue share rose from 22.8% to 23.8%, with EMEA revenue growing 32.8% and Asia-Pacific and Japan growing 39.7%."
+  }
+}

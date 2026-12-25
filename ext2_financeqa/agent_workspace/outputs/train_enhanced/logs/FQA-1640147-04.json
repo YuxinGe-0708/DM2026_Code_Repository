@@ -1,0 +1,159 @@
+{
+  "task": {
+    "question_id": "FQA-1640147-04",
+    "company_cik": "1640147",
+    "question": "Where is the company directing its major investments and strategic initiatives?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:55:35.175+00:00",
+      "input": {
+        "company": "Snowflake Inc.",
+        "cik": "1640147",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20240131",
+          "20250131"
+        ],
+        "question": "Where is the company directing its major investments and strategic initiatives?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "investment strategy strategic priorities AI platform",
+            "year": 2025
+          },
+          "call_id": "call_64e1c34279714ff6a5e405cfd0dd4160",
+          "result": [
+            {
+              "ref": "2025:80",
+              "file": "1640147/snow-20250131.htm",
+              "page": 9,
+              "section": "Item 1",
+              "text": "Our Growth Strategies\nWe intend to invest in our business to advance the AI Data Cloud through the adoption of our platform. Our growth strategies include:\n•Innovate and advance our platform. We have a history of technological innovation, releasing new features on a regular basis and making frequent updates to our platform. We intend to continue making significant investments in research and development and hiring top technical talent to enable new use cases, strengthen our technical lead in our platform’s architecture, and increase our differentiation through enhanced collaboration capabilities."
+            },
+            {
+              "ref": "2025:138",
+              "file": "1640147/snow-20250131.htm",
+              "page": 14,
+              "section": "Item 1",
+              "text": "Our technology partners provide strategic value to our customers by providing software tools, such as data loading, business intelligence, AI, data governance, and security, as well as data sets and applications on the Snowflake Marketplace, to augment the capabilities of our platform. We continue to invest in formal alliances with the leading consulting, data management, and implementation service providers to help our customers migrate their legacy database solutions to the cloud. Additionally, with Snowflake Ventures, Snowflake is investing in key partners that are innovating with the AI Data Cloud, and we have over 1,100 partners in our Powered by Snowflake Start Up program, many of whom are building next-generation data-intensive applications. Over time, we expect our partner network to drive more customers and consumption to our platform."
+            },
+            {
+              "ref": "2025:228",
+              "file": "1640147/snow-20250131.htm",
+              "page": 25,
+              "section": "Item 1A",
+              "text": "•investments in new features, functionality, and programming languages, including investments in AI Technology and in making our platform available to store and process highly regulated data or comply with new or existing data sovereignty requirements;"
+            },
+            {
+              "ref": "2025:195",
+              "file": "1640147/snow-20250131.htm",
+              "page": 21,
+              "section": "Item 1A",
+              "text": "We are investing significantly in AI Technology. Our investments include internally developing AI Technology, acquiring companies with complementary AI Technology, and partnering with companies to bring AI Technology to our platform. Our competitors are pursuing similar opportunities and may, as a result of greater resources, branding, or otherwise, develop, adopt and implement AI Technology faster or more successfully than we do, which could impair our ability to compete effectively and adversely affect our business, financial condition and results of operations. In addition, our successful development of AI Technology depends on our access to GPUs, which are currently in high demand. Finally, customers’ use of our AI Technology is often dependent on their ability to meet evolving regulatory standards, successfully complete internal compliance reviews, and enter into mutually acceptable contractual terms."
+            },
+            {
+              "ref": "2025:196",
+              "file": "1640147/snow-20250131.htm",
+              "page": 21,
+              "section": "Item 1A",
+              "text": "If they are unable to do so, they may not use our AI Technology as much as we anticipate, or at all. It is also possible that our investments in AI Technology do not result in the benefits we anticipate, or enable us to maintain our competitive advantage, which may adversely affect our business, financial condition, and results of operations. For example, we may not accurately anticipate market demand or offer AI Technology that amplifies our core data platform."
+            }
+          ],
+          "ok": true,
+          "ms": 29.993
+        },
+        {
+          "number": 2,
+          "tool": "read",
+          "args": {
+            "ref": "2025:80",
+            "radius": 3
+          },
+          "call_id": "call_d8ebfcf0a3ef48fc82f4f2eb5f661341",
+          "result": [
+            {
+              "ref": "2025:77",
+              "file": "1640147/snow-20250131.htm",
+              "page": 8,
+              "section": "Item 1",
+              "text": "•Benefit from a global multi-cloud strategy. Our platform delivers a consistent product experience across connected regions and public clouds. With a global multi-cloud strategy, organizations can optimize for the best features and functionality each public cloud provides, without becoming overly reliant on a single public cloud provider. Our customers can optimize their cloud costs, seamlessly migrate data among connected public clouds without having to alter existing security policies, and implement regional strategies, including to meet regulatory and data sovereignty requirements."
+            },
+            {
+              "ref": "2025:78",
+              "file": "1640147/snow-20250131.htm",
+              "page": 8,
+              "section": "Item 1",
+              "text": "•Reduce time spent managing infrastructure. Because we deliver our platform as a service, our customers can focus on driving immediate value from their data and not on managing complex and expensive infrastructure."
+            },
+            {
+              "ref": "2025:79",
+              "file": "1640147/snow-20250131.htm",
+              "page": 8,
+              "section": "Item 1",
+              "text": "•Enable greater data access through enhanced data governance. Security and governance, including the encryption of data in transit and at rest, are part of our core design values. This provides customers with the confidence to share their data inside their organizations, as well as with their partners, customers, and suppliers, to unlock new insights and build new applications."
+            },
+            {
+              "ref": "2025:80",
+              "file": "1640147/snow-20250131.htm",
+              "page": 9,
+              "section": "Item 1",
+              "text": "Our Growth Strategies\nWe intend to invest in our business to advance the AI Data Cloud through the adoption of our platform. Our growth strategies include:\n•Innovate and advance our platform. We have a history of technological innovation, releasing new features on a regular basis and making frequent updates to our platform. We intend to continue making significant investments in research and development and hiring top technical talent to enable new use cases, strengthen our technical lead in our platform’s architecture, and increase our differentiation through enhanced collaboration capabilities."
+            },
+            {
+              "ref": "2025:81",
+              "file": "1640147/snow-20250131.htm",
+              "page": 9,
+              "section": "Item 1",
+              "text": "During the fiscal year ended January 31, 2025, capabilities like Iceberg tables, hybrid tables, notebooks, Internal Marketplace, Universal Search, Document AI, Snowflake Cortex AI, and Snowflake ML became generally available, while capabilities like lineage visualization interface, Snowflake Open Catalog, ML Operations, AI model sharing and model explainability became available in public preview, and are expected to become generally available in the fiscal year ending January 31, 2026."
+            },
+            {
+              "ref": "2025:82",
+              "file": "1640147/snow-20250131.htm",
+              "page": 9,
+              "section": "Item 1",
+              "text": "•Drive growth by acquiring new customers. We believe that nearly all organizations will eventually embrace a cloud strategy, and that the opportunity to continue growing our customer base, particularly with larger organizations and organizations with vast amounts of data, is substantial. To drive new customer growth, we intend to continue investing in sales and marketing, with a focus on replacing legacy solutions and big data offerings and providing industry-specific services. We are also investing heavily to meet the heightened needs of our customers in regulated markets, such as the public sector, financial services, and countries with data localization requirements."
+            },
+            {
+              "ref": "2025:83",
+              "file": "1640147/snow-20250131.htm",
+              "page": 9,
+              "section": "Item 1",
+              "text": "•Drive increased usage within our existing customer base. As customers realize the benefits of our platform, they typically increase their platform consumption by processing, storing, and sharing more data, and by leveraging additional use cases enabled by our continued innovation. We plan to continue investing in sales and marketing, with a focus on driving more consumption on our platform to grow large customer relationships, which lead to scale and operating leverage in our business model."
+            }
+          ],
+          "ok": true,
+          "ms": 2.159
+        }
+      ],
+      "usage": {
+        "totalTokens": 6062,
+        "inputTokens": 5908,
+        "cachedInputTokens": 3102,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 154,
+        "reasoningOutputTokens": 6
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28a-cf97-70b0-b5ff-7cb104d379d0",
+      "isolated": true,
+      "turn_ms": 8566,
+      "response": {
+        "answer": "Snowflake is directing major investments toward advancing its AI Data Cloud through R&D, technical hiring, AI development, acquisitions and partnerships. In fiscal 2025, Cortex AI, Snowflake ML and Document AI became generally available. It is also investing in sales and marketing to attract large and regulated enterprises, increase existing customers’ consumption, and expand its partner ecosystem.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:55:44.653+00:00",
+      "seconds": 9.478
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1640147-04",
+    "answer": "Snowflake is directing major investments toward advancing its AI Data Cloud through R&D, technical hiring, AI development, acquisitions and partnerships. In fiscal 2025, Cortex AI, Snowflake ML and Document AI became generally available. It is also investing in sales and marketing to attract large and regulated enterprises, increase existing customers’ consumption, and expand its partner ecosystem."
+  }
+}

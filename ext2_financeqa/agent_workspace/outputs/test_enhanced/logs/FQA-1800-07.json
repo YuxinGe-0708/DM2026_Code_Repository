@@ -1,0 +1,94 @@
+{
+  "task": {
+    "question_id": "FQA-1800-07",
+    "company_cik": "1800",
+    "question": "What is the trend in Abbott’s interest rate exposure and how material is interest‑rate risk?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:58:07.332+00:00",
+      "input": {
+        "company": "ABBOTT LABORATORIES",
+        "cik": "1800",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20241231"
+        ],
+        "question": "What is the trend in Abbott’s interest rate exposure and how material is interest‑rate risk?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "interest rate risk sensitivity variable rate debt"
+          },
+          "call_id": "call_2d7903e3f47b446a8c4e71ac79dc26c3",
+          "result": [
+            {
+              "ref": "2024:482",
+              "file": "1800/abt-20241231.htm",
+              "page": 63,
+              "section": "Item 8",
+              "text": "Abbott is a party to interest rate hedge contracts to manage its exposure to changes in the fair value of fixed-rate debt. These contracts are designated as fair value hedges of the variability of the fair value of fixed-rate debt due to changes in the long-term benchmark interest rates. The effect of the hedge is to change a fixed-rate interest obligation to a variable rate for that portion of the debt. Abbott records the contracts at fair value and adjusts the carrying amount of the fixed-rate debt by an offsetting amount. Abbott had interest rate contracts totaling approximately $2.2 billion at December 31, 2024 and 2023."
+            },
+            {
+              "ref": "2024:349",
+              "file": "1800/abt-20241231.htm",
+              "page": 40,
+              "section": "Item 7A",
+              "text": "Interest Rate Sensitive Financial Instruments\nAt December 31, 2024 and 2023, Abbott had interest rate hedge contracts with notional values totaling $2.2 billion to manage its exposure to changes in the fair value of debt. The effect of these hedges is to change the fixed interest rate to a variable rate for the portion of the debt that is hedged. Abbott does not use derivative financial instruments, such as interest rate swaps, to manage its exposure to changes in interest rates for its investment securities. The fair value of long-term debt at December 31, 2024 and 2023 amounted to $13.7 billion and $14.8 billion, respectively (average interest rates of 3.8% and 3.6% as of December 31, 2024 and 2023, respectively) with maturities through 2046. At December 31, 2024 and 2023, the fair value of current and long-term investment securities amounted to approximately $1.2 billion."
+            },
+            {
+              "ref": "2024:489",
+              "file": "1800/abt-20241231.htm",
+              "page": 64,
+              "section": "Item 8",
+              "text": "The interest rate swaps are designated as fair value hedges of the variability of the fair value of fixed-rate debt due to changes in the long-term benchmark interest rates. The hedged debt is marked to market, offsetting the effect of marking the interest rate swaps to market."
+            },
+            {
+              "ref": "2024:275",
+              "file": "1800/abt-20241231.htm",
+              "page": 33,
+              "section": "Item 7",
+              "text": "Interest Expense and Interest (Income)\nInterest expense, net decreased from $252 million in 2023 to $215 million in 2024. Interest expense decreased in 2024 due to the repayment of approximately $2.25 billion of long-term debt in September and November of 2023, partially offset by a reduction in interest income due to lower average cash and short-term investment balances versus the prior year. Interest expense, net decreased $123 million in 2023 due to the favorable impact of higher interest rates on interest income, partially offset by the negative impact of interest rate hedge contracts related to certain fixed-rate debt."
+            },
+            {
+              "ref": "2024:326",
+              "file": "1800/abt-20241231.htm",
+              "page": 37,
+              "section": "Item 7",
+              "text": "As of December 31, 2024, Abbott's total debt outstanding was $14.1 billion, of which approximately $1.5 billion will mature in 2025. On June 26, 2024, Abbott modified its existing, yen-denominated 5-year term loan scheduled to mature in November 2024. The amended terms include a net increase in principal debt from ¥59.8 billion to ¥92.0 billion, with a new maturity date in June 2029. The modified, 5-year term loan bears interest at the Tokyo Interbank Offered Rate (TIBOR) plus a fixed spread, and the interest rate is reset quarterly. The net proceeds equated to approximately $201 million. The ¥92.0 billion loan is designated as a hedge of Abbott’s net investment in certain foreign subsidiaries."
+            }
+          ],
+          "ok": true,
+          "ms": 35.028
+        }
+      ],
+      "usage": {
+        "totalTokens": 3402,
+        "inputTokens": 3259,
+        "cachedInputTokens": 2202,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 143,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 2,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28d-213a-79a0-80fa-2e7ba8659e5b",
+      "isolated": true,
+      "turn_ms": 7516,
+      "response": {
+        "answer": "Abbott’s interest-rate exposure appears contained. Fixed-to-variable hedges remained at $2.2 billion in both 2023 and 2024, while long-term debt’s fair value fell from $14.8 billion to $13.7 billion. Net interest expense declined from $252 million to $215 million, mainly reflecting prior debt repayments. Risk remains from variable-rate obligations, including a ¥92 billion floating-rate loan, but most long-term debt was not subject to these swaps.",
+        "evidence": [
+          1
+        ]
+      },
+      "finished": "2026-12-23T10:58:15.499+00:00",
+      "seconds": 8.166
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1800-07",
+    "answer": "Abbott’s interest-rate exposure appears contained. Fixed-to-variable hedges remained at $2.2 billion in both 2023 and 2024, while long-term debt’s fair value fell from $14.8 billion to $13.7 billion. Net interest expense declined from $252 million to $215 million, mainly reflecting prior debt repayments. Risk remains from variable-rate obligations, including a ¥92 billion floating-rate loan, but most long-term debt was not subject to these swaps."
+  }
+}

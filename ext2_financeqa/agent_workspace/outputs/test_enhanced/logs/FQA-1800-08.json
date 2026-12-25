@@ -1,0 +1,321 @@
+{
+  "task": {
+    "question_id": "FQA-1800-08",
+    "company_cik": "1800",
+    "question": "How did overall profitability change in 2024 and what mainly drove that change?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:58:07.536+00:00",
+      "input": {
+        "company": "ABBOTT LABORATORIES",
+        "cik": "1800",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20241231"
+        ],
+        "question": "How did overall profitability change in 2024 and what mainly drove that change?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "annual",
+          "args": {
+            "names": [
+              "revenue",
+              "operating_income",
+              "net_income",
+              "pretax",
+              "tax",
+              "gross_profit"
+            ],
+            "years": 3
+          },
+          "call_id": "call_27a3135bcf094ddcb5bcef436cdf9ec9",
+          "result": {
+            "cik": "1800",
+            "company": "ABBOTT LABORATORIES",
+            "ends": [
+              "2022-12-31",
+              "2023-12-31",
+              "2024-12-31"
+            ],
+            "point_columns": [
+              "end",
+              "value",
+              "fact_id",
+              "frame",
+              "filing_index_0_based"
+            ],
+            "series": [
+              {
+                "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2022-12-31",
+                    8306000000,
+                    1539892,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2023-12-31",
+                    6664000000,
+                    1539904,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    7013000000,
+                    1539913,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "IncomeTaxExpenseBenefit",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2022-12-31",
+                    1373000000,
+                    1540976,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2023-12-31",
+                    941000000,
+                    1540988,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    -6389000000,
+                    1540997,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "NetIncomeLoss",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2022-12-31",
+                    6933000000,
+                    1544890,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2023-12-31",
+                    5723000000,
+                    1544902,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    13402000000,
+                    1544911,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "OperatingIncomeLoss",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2022-12-31",
+                    8362000000,
+                    1545469,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2023-12-31",
+                    6478000000,
+                    1545481,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    6825000000,
+                    1545490,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2022-12-31",
+                    43653000000,
+                    1550453,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2023-12-31",
+                    40109000000,
+                    1550465,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    41950000000,
+                    1550474,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              }
+            ],
+            "filings_10K": [
+              [
+                "0001628280-25-007110",
+                "2025-02-21"
+              ]
+            ],
+            "warnings": [
+              "No verified rows for ['gross_profit']. Missing is not zero. Try metrics or 10-K.",
+              "Contract revenue may exclude other sources. Check total revenue in 10-K."
+            ],
+            "sql": [
+              "SELECT c.name, c.fiscal_year_end, MAX(f.report_date) FROM companies c JOIN filings f ON c.cik=f.cik WHERE c.cik='1800' AND f.form='10-K' GROUP BY c.cik",
+              "SELECT id, fact_category, fact_name, unit, fact_value, end_date, frame, filed_date, accession_number FROM financial_facts WHERE cik='1800' AND form_type='10-K' AND fiscal_period='FY' AND fact_value IS NOT NULL AND COALESCE(dimension_segment,'')='' AND COALESCE(dimension_geography,'')='' AND fact_name COLLATE NOCASE IN ('GrossProfit','IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest','IncomeTaxExpenseBenefit','NetIncomeLoss','OperatingIncomeLoss','RevenueFromContractWithCustomerExcludingAssessedTax') ORDER BY fact_category, fact_name, unit, end_date, filed_date DESC"
+            ]
+          },
+          "ok": true,
+          "ms": 26.357
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "2024 net earnings income tax benefit deferred tax valuation allowance"
+          },
+          "call_id": "call_ec435c0068de45f9b82f5c6dfc8c189f",
+          "result": [
+            {
+              "ref": "2024:279",
+              "file": "1800/abt-20241231.htm",
+              "page": 33,
+              "section": "Item 7",
+              "text": "Taxes on earnings include approximately $50 million, $22 million and $43 million in excess tax benefits associated with share-based compensation in 2024, 2023 and 2022, respectively. As a result of the resolution of various tax positions related to prior years, taxes on earnings in 2024, 2023 and 2022 also include approximately $25 million, $80 million and $20 million of net tax expense, respectively. In the fourth quarter of 2024, taxes on earnings includes $7.5 billion in non-cash valuation allowance adjustments resulting from the restructuring of certain foreign affiliates and the confirmation of certain tax filing positions. The restructuring improved profitability to several of Abbott’s affiliates and management concluded that the related preexisting deferred tax assets, which historically had a full valuation allowance, were more likely than not to be realizable in future periods."
+            },
+            {
+              "ref": "2024:553",
+              "file": "1800/abt-20241231.htm",
+              "page": 73,
+              "section": "Item 8",
+              "text": "Differences between the effective income tax rate and the U.S. statutory tax rate were as follows:\n2024 | 2023 | 2022\nStatutory tax rate on earnings | 21.0% | 21.0% | 21.0%\nImpact of foreign operations | (1.8) | (3.6) | (2.5)\nForeign-derived intangible income benefit | (2.3) | (2.2) | (2.0)\nValuation allowance adjustments | (107.1) | — | —\nExcess tax benefits related to stock compensation | (0.7) | (0.3) | (0.5)\nResearch tax credit | (1.0) | (1.1) | (0.9)\nResolution of certain tax positions pertaining to prior years | 0.4 | 1.2 | 0.2\nIntercompany restructurings and integration | 0.2 | (1.4) | —\nState taxes, net of federal benefit | 0.3 | 0.5 | 0.7\nAll other, net | (0.1) | — | 0.5\nEffective tax rate on earnings | (91.1)% | 14.1% | 16.5%"
+            },
+            {
+              "ref": "2024:556",
+              "file": "1800/abt-20241231.htm",
+              "page": 74,
+              "section": "Item 8",
+              "text": "(in millions) | 2024 | 2023\nDeferred tax assets:\nCompensation and employee benefits | $— | $89\nTrade receivable reserves | 230 | 221\nResearch and development costs | 773 | 568\nInventory reserves | 168 | 198\nLease liabilities | 265 | 272\nDeferred intercompany profit | 284 | 283\nNOLs, reserves not currently deductible, credit carryforwards and other | 10,353 | 9,922\nTotal deferred tax assets before valuation allowance | 12,073 | 11,553\nValuation allowance | (1,664) | (8,690)\nTotal deferred tax assets | 10,409 | 2,863\nDeferred tax liabilities:\nCompensation and employee benefits | (276) | —\nDepreciation | (408) | (414)\nRight of Use lease assets | (249) | (258)\nOther, primarily the excess of book basis over tax basis of intangible assets | (1,365) | (1,777)\nTotal deferred tax liabilities | (2,298) | (2,449)"
+            },
+            {
+              "ref": "2024:576",
+              "file": "1800/abt-20241231.htm",
+              "page": 77,
+              "section": "Item 8",
+              "text": "________________________________________________________\n(d) | Amounts exclude property, plant and equipment acquired through business acquisitions.\n(e) | All other includes the long-term assets associated with the defined benefit plans of $5.7 billion in 2024 and $4.2 billion in 2023. In 2024, all other also includes $7.5 billion deferred tax assets for which full valuation allowances were adjusted in 2024."
+            },
+            {
+              "ref": "2024:237",
+              "file": "1800/abt-20241231.htm",
+              "page": 26,
+              "section": "Item 7",
+              "text": "In the U.S., Abbott’s federal income tax returns through 2016 were settled as of December 31, 2024. Undistributed foreign earnings remain indefinitely reinvested in foreign operations. Determining the amount of unrecognized deferred tax liability related to any remaining undistributed foreign earnings not subject to the transition tax and additional outside basis difference in its foreign entities is not practicable."
+            }
+          ],
+          "ok": true,
+          "ms": 36.031
+        },
+        {
+          "number": 3,
+          "tool": "calculate",
+          "args": {
+            "expressions": [
+              "(13402-5723)/5723*100",
+              "(6825-6478)/6478*100",
+              "(7013-6664)/6664*100"
+            ]
+          },
+          "call_id": "call_f3f32736deb542d484e098c4ab090782",
+          "result": {
+            "results": [
+              {
+                "expression": "(13402-5723)/5723*100",
+                "value": 134.17787873492924
+              },
+              {
+                "expression": "(6825-6478)/6478*100",
+                "value": 5.35659154059895
+              },
+              {
+                "expression": "(7013-6664)/6664*100",
+                "value": 5.2370948379351745
+              }
+            ]
+          },
+          "ok": true,
+          "ms": 0.43
+        }
+      ],
+      "usage": {
+        "totalTokens": 9256,
+        "inputTokens": 9027,
+        "cachedInputTokens": 6961,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 229,
+        "reasoningOutputTokens": 6
+      },
+      "model_requests": 4,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28d-2205-74e3-8a9c-e971f09233dd",
+      "isolated": true,
+      "turn_ms": 10304,
+      "response": {
+        "answer": "Abbott’s net earnings rose 134% to $13.40 billion in 2024 from $5.72 billion in 2023. The main driver was a $7.5 billion non-cash tax valuation allowance adjustment following foreign affiliate restructuring and confirmation of tax positions. Underlying operating income rose a more modest 5.4% to $6.83 billion.",
+        "evidence": [
+          1,
+          2,
+          3
+        ]
+      },
+      "finished": "2026-12-23T10:58:18.470+00:00",
+      "seconds": 10.934
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1800-08",
+    "answer": "Abbott’s net earnings rose 134% to $13.40 billion in 2024 from $5.72 billion in 2023. The main driver was a $7.5 billion non-cash tax valuation allowance adjustment following foreign affiliate restructuring and confirmation of tax positions. Underlying operating income rose a more modest 5.4% to $6.83 billion."
+  }
+}

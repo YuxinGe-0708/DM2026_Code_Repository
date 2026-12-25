@@ -1,0 +1,95 @@
+{
+  "task": {
+    "question_id": "FQA-702165-01",
+    "company_cik": "702165",
+    "question": "How did the company's freight volumes and revenue intensity trend recently?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:56:26.944+00:00",
+      "input": {
+        "company": "NORFOLK SOUTHERN CORP",
+        "cik": "702165",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20231231",
+          "20241231"
+        ],
+        "question": "How did the company's freight volumes and revenue intensity trend recently?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "revenue ton miles yield freight volumes 2024"
+          },
+          "call_id": "call_ffc05a3bd926449eb04b09c4b94d5fed",
+          "result": [
+            {
+              "ref": "2024:30",
+              "file": "702165/nsc-20241231.htm",
+              "page": 5,
+              "section": "Item 1",
+              "text": "The following table sets forth certain statistics relating to our operations for the past five years:\nYears ended December 31,\n2024 | 2023 | 2022 | 2021 | 2020\nRevenue ton miles (billions) | 178 | 176 | 179 | 178 | 164\nRevenue per thousand revenue ton miles | $68.09 | $69.05 | $71.35 | $62.56 | $59.67\nRevenue ton miles (thousands) per railroad employee | 8,846 | 8,719 | 9,513 | 9,694 | 8,191\nRatio of railway operating expenses to railway\noperating revenues (railway operating ratio) | 66.4% | 76.5% | 62.3% | 60.1% | 69.3%"
+            },
+            {
+              "ref": "2024:207",
+              "file": "702165/nsc-20241231.htm",
+              "page": 30,
+              "section": "Item 7",
+              "text": "Domestic volume increased in 2024 but decreased in 2023 compared with the prior years. In 2024, volume increased due to growth in new and existing customers and improved service, partially offset by reduced demand for premium shipments. In 2023, volume declined due to a decrease in freight demand as a result of reduced consumer consumption combined with high inventories, and increased truck competition."
+            },
+            {
+              "ref": "2024:197",
+              "file": "702165/nsc-20241231.htm",
+              "page": 29,
+              "section": "Item 7",
+              "text": "For 2025, we expect that revenue will increase driven by higher volumes.\nMERCHANDISE revenues increased in both 2024 and 2023 compared with the prior years. In 2024, revenues rose as volume was higher for all commodity groups and pricing gains more than offset lower fuel surcharge revenue. In 2023, revenues were slightly higher as pricing and volume gains were nearly offset by lower fuel surcharge revenue and unfavorable mix. Increased volumes in automotive and agriculture, forest and consumer shipments were partially offset by decreased chemicals shipments."
+            },
+            {
+              "ref": "2024:221",
+              "file": "702165/nsc-20241231.htm",
+              "page": 33,
+              "section": "Item 7",
+              "text": "Equipment rents, which includes our cost of using equipment (mostly freight cars) owned by other railroads or private owners less the rent paid to us for the use of our equipment, increased in both periods. In 2024, the increase was due to increased automotive and intermodal equipment expenses as a result of higher volumes. In 2023, the increase was due to increased intermodal equipment expenses, higher freight car lease costs, and decreased equity in TTX Company's (TTX) earnings."
+            },
+            {
+              "ref": "2024:198",
+              "file": "702165/nsc-20241231.htm",
+              "page": 29,
+              "section": "Item 7",
+              "text": "Agriculture, forest and consumer products revenues decreased slightly in 2024 but increased in 2023 compared with the prior years. In 2024, the decrease was the result of lower average revenue per unit driven by lower fuel surcharge revenue, partially offset by increased price, and increased volume. Increased volume in soybeans, corn, and feed were partially offset by lower volume in fertilizers and ethanol. Soybean volume increased due to spot opportunities. Increased corn and feed volumes were the result of customers shifting from truck to rail service to meet market demands. The decrease in fertilizer volume was driven by lower potash shipments due to customer operational issues and cost pressures. Ethanol volume declined primarily as a result of decreased demand. In 2023, higher revenues were the result of increased volume. Average revenue per unit was flat, the result of lower fuel surcharge revenue offset by pricing gains."
+            }
+          ],
+          "ok": true,
+          "ms": 28.102
+        }
+      ],
+      "usage": {
+        "totalTokens": 3356,
+        "inputTokens": 3214,
+        "cachedInputTokens": 1177,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 142,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 2,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28b-98ea-7582-9e2e-40309df3440b",
+      "isolated": true,
+      "turn_ms": 7112,
+      "response": {
+        "answer": "Freight volumes recovered modestly in 2024, with revenue ton-miles rising to 178 billion from 176 billion in 2023 (+1.1%), near 2022’s 179 billion. Revenue intensity declined: revenue per thousand ton-miles fell to $68.09 from $69.05 in 2023 (−1.4%) and $71.35 in 2022. Thus, volume improved while revenue yield continued to soften.",
+        "evidence": [
+          1
+        ]
+      },
+      "finished": "2026-12-23T10:56:34.637+00:00",
+      "seconds": 7.693
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-702165-01",
+    "answer": "Freight volumes recovered modestly in 2024, with revenue ton-miles rising to 178 billion from 176 billion in 2023 (+1.1%), near 2022’s 179 billion. Revenue intensity declined: revenue per thousand ton-miles fell to $68.09 from $69.05 in 2023 (−1.4%) and $71.35 in 2022. Thus, volume improved while revenue yield continued to soften."
+  }
+}

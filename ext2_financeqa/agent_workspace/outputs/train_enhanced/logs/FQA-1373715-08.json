@@ -1,0 +1,129 @@
+{
+  "task": {
+    "question_id": "FQA-1373715-08",
+    "company_cik": "1373715",
+    "question": "What major change occurred in the balance sheet composition related to customer contracts or deferred revenue?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:56:20.554+00:00",
+      "input": {
+        "company": "ServiceNow, Inc.",
+        "cik": "1373715",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20241231"
+        ],
+        "question": "What major change occurred in the balance sheet composition related to customer contracts or deferred revenue?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "balance sheet deferred revenue customer contracts 2024"
+          },
+          "call_id": "call_27ebdbb0fb944d96a09d3ac204b35153",
+          "result": [
+            {
+              "ref": "2024:485",
+              "file": "1373715/now-20241231.htm",
+              "page": 65,
+              "section": "Item 8",
+              "text": "Contract balances\nDeferred revenue consists primarily of payments received related to unsatisfied performance obligations at the end of the period. Once our services are available to customers, we record amounts due in accounts receivable and in deferred revenue. To the extent we bill customers in advance of the billing period commencement date, the accounts receivable and corresponding deferred revenue amounts are netted to zero on our consolidated balance sheets, unless such amounts have been paid as of the balance sheet date."
+            },
+            {
+              "ref": "2024:452",
+              "file": "1373715/now-20241231.htm",
+              "page": 58,
+              "section": "Item 8",
+              "text": "Addressing the matter involved performing procedures and evaluating audit evidence in connection with forming our overall opinion on the consolidated financial statements. These procedures included testing the effectiveness of controls relating to the revenue recognition process for subscription revenue. These procedures also included, among others (i) testing subscription revenue transactions, on a sample basis, by obtaining and inspecting source documents, such as contracts, invoices and cash receipts, and recalculating revenue recognized and (ii) testing outstanding customer invoice balances as of December 31, 2024, on a sample basis, by obtaining and inspecting source documents, such as contracts and subsequent cash receipts."
+            },
+            {
+              "ref": "2024:348",
+              "file": "1373715/now-20241231.htm",
+              "page": 43,
+              "section": "Item 7",
+              "text": "Deferred Commissions\nDeferred commissions are the incremental selling costs that are associated with acquiring customer contracts and consist primarily of sales commissions paid to our sales organization and referral fees paid to independent third parties. Commissions and referral fees earned upon the execution of initial and expansion contracts are primarily deferred and amortized over a period of benefit that we have determined to be five years consistent with prior year. Commissions earned upon the renewal of customer contracts are deferred and amortized over the average renewal term. Additionally, for self-hosted offerings, consistent with the recognition of subscription revenues for self-hosted offerings, a portion of the commission cost is expensed upfront when the self-hosted offering is made available."
+            },
+            {
+              "ref": "2024:498",
+              "file": "1373715/now-20241231.htm",
+              "page": 66,
+              "section": "Item 8",
+              "text": "Derivative Financial Instruments\nDerivatives Designated as Hedging Instruments\nWe record derivatives at fair value as either assets or liabilities on our consolidated balance sheets. For derivative contracts entered into to hedge a portion of our forecasted foreign currency denominated revenues that are designated and qualify as cash flow hedges, the unrealized gain or loss on the derivative instrument is reported as a component of accumulated other comprehensive income (loss) and reclassified into earnings as subscription revenues when the hedged transaction affects earnings."
+            },
+            {
+              "ref": "2024:454",
+              "file": "1373715/now-20241231.htm",
+              "page": 59,
+              "section": "Item 8",
+              "text": "SERVICENOW, INC.\nCONSOLIDATED BALANCE SHEETS\n(in millions, except number of shares which are reflected in thousands and per share data)\nDecember 31,\n2024 | 2023\nAssets\nCurrent assets:\nCash and cash equivalents | $2,304 | $1,897\nShort-term investments | 3,458 | 2,980\nAccounts receivable, net | 2,240 | 2,036\nCurrent portion of deferred commissions | 517 | 461\nPrepaid expenses and other current assets | 668 | 403\nTotal current assets | 9,187 | 7,777\nDeferred commissions, less current portion | 999 | 919\nLong-term investments | 4,111 | 3,203\nProperty and equipment, net | 1,763 | 1,358\nOperating lease right-of-use assets | 693 | 715\nIntangible assets, net | 209 | 224\nGoodwill | 1,273 | 1,231\nDeferred tax assets | 1,385 | 1,508\nOther assets | 763 | 452\nTotal assets | $20,383 | $17,387\nLiabilities and Stockholders’ Equity\nCurrent liabilities:\nAccounts payable | $68 | $126\nAccrued expenses and other current liabilities | 1,369 | 1,365"
+            }
+          ],
+          "ok": true,
+          "ms": 40.396
+        },
+        {
+          "number": 2,
+          "tool": "read",
+          "args": {
+            "ref": "2024:454",
+            "radius": 1
+          },
+          "call_id": "call_6ec064b1d104498392d0e0dd3415decb",
+          "result": [
+            {
+              "ref": "2024:453",
+              "file": "1373715/now-20241231.htm",
+              "page": 58,
+              "section": "Item 8",
+              "text": "/s/ PricewaterhouseCoopers LLP\nSan Jose, California\nJanuary 29, 2025\nWe have served as the Company’s auditor since 2011."
+            },
+            {
+              "ref": "2024:454",
+              "file": "1373715/now-20241231.htm",
+              "page": 59,
+              "section": "Item 8",
+              "text": "SERVICENOW, INC.\nCONSOLIDATED BALANCE SHEETS\n(in millions, except number of shares which are reflected in thousands and per share data)\nDecember 31,\n2024 | 2023\nAssets\nCurrent assets:\nCash and cash equivalents | $2,304 | $1,897\nShort-term investments | 3,458 | 2,980\nAccounts receivable, net | 2,240 | 2,036\nCurrent portion of deferred commissions | 517 | 461\nPrepaid expenses and other current assets | 668 | 403\nTotal current assets | 9,187 | 7,777\nDeferred commissions, less current portion | 999 | 919\nLong-term investments | 4,111 | 3,203\nProperty and equipment, net | 1,763 | 1,358\nOperating lease right-of-use assets | 693 | 715\nIntangible assets, net | 209 | 224\nGoodwill | 1,273 | 1,231\nDeferred tax assets | 1,385 | 1,508\nOther assets | 763 | 452\nTotal assets | $20,383 | $17,387\nLiabilities and Stockholders’ Equity\nCurrent liabilities:\nAccounts payable | $68 | $126\nAccrued expenses and other current liabilities | 1,369 | 1,365"
+            },
+            {
+              "ref": "2024:455",
+              "file": "1373715/now-20241231.htm",
+              "page": 59,
+              "section": "Item 8",
+              "text": "December 31,\n2024 | 2023\nCurrent portion of deferred revenue | 6,819 | 5,785\nCurrent portion of operating lease liabilities | 102 | 89\nTotal current liabilities | 8,358 | 7,365\nDeferred revenue, less current portion | 95 | 81\nOperating lease liabilities, less current portion | 687 | 707\nLong-term debt, net | 1,489 | 1,488\nOther long-term liabilities | 145 | 118\nTotal liabilities | 10,774 | 9,759\nCommitments and contingencies\nStockholders’ equity:\nPreferred stock, $0.001 par value; 10,000 shares authorized; no shares issued or outstanding | — | —\nCommon stock, $0.001 par value; shares authorized: 600,000; shares issued: 208,151 and 205,619; shares outstanding: 206,487 and 204,724 | — | —\nTreasury stock, at cost (shares held: 1,664 and 895) | (1,219) | (535)\nAdditional paid-in capital | 7,402 | 6,131"
+            }
+          ],
+          "ok": true,
+          "ms": 1.744
+        }
+      ],
+      "usage": {
+        "totalTokens": 6344,
+        "inputTokens": 6178,
+        "cachedInputTokens": 3307,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 166,
+        "reasoningOutputTokens": 29
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28b-8014-7a82-885f-b987f1095694",
+      "isolated": true,
+      "turn_ms": 8419,
+      "response": {
+        "answer": "ServiceNow’s deferred revenue increased substantially in 2024. Current deferred revenue rose to $6.819 billion from $5.785 billion in 2023, while noncurrent deferred revenue increased to $95 million from $81 million. This indicates that the vast majority of deferred revenue remained classified as current liabilities.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:56:29.605+00:00",
+      "seconds": 9.05
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1373715-08",
+    "answer": "ServiceNow’s deferred revenue increased substantially in 2024. Current deferred revenue rose to $6.819 billion from $5.785 billion in 2023, while noncurrent deferred revenue increased to $95 million from $81 million. This indicates that the vast majority of deferred revenue remained classified as current liabilities."
+  }
+}

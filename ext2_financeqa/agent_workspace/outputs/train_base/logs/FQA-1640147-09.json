@@ -1,0 +1,252 @@
+{
+  "task": {
+    "question_id": "FQA-1640147-09",
+    "company_cik": "1640147",
+    "question": "How did profitability change over the reporting periods?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:52:40.579+00:00",
+      "input": {
+        "company": "Snowflake Inc.",
+        "cik": "1640147",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20240131",
+          "20250131"
+        ],
+        "question": "How did profitability change over the reporting periods?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "annual",
+          "args": {
+            "names": [
+              "revenue",
+              "gross_profit",
+              "operating_income",
+              "net_income"
+            ],
+            "years": 3
+          },
+          "call_id": "call_1307cc4435e44c238188e3eaa2ac4385",
+          "result": {
+            "cik": "1640147",
+            "company": "Snowflake Inc.",
+            "ends": [
+              "2023-01-31",
+              "2024-01-31",
+              "2025-01-31"
+            ],
+            "point_columns": [
+              "end",
+              "value",
+              "fact_id",
+              "frame",
+              "filing_index_0_based"
+            ],
+            "series": [
+              {
+                "tag": "GrossProfit",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2023-01-31",
+                    1348119000,
+                    2506741,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2024-01-31",
+                    1907931000,
+                    2506753,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2025-01-31",
+                    2411723000,
+                    2506762,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "NetIncomeLoss",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2023-01-31",
+                    -796705000,
+                    2507810,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2024-01-31",
+                    -836097000,
+                    2507822,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2025-01-31",
+                    -1285640000,
+                    2507831,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "OperatingIncomeLoss",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2023-01-31",
+                    -842267000,
+                    2508005,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2024-01-31",
+                    -1094773000,
+                    2508017,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2025-01-31",
+                    -1456010000,
+                    2508026,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2023-01-31",
+                    2065659000,
+                    2509691,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2024-01-31",
+                    2806489000,
+                    2509703,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2025-01-31",
+                    3626396000,
+                    2509712,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              }
+            ],
+            "filings_10K": [
+              [
+                "0001640147-25-000052",
+                "2025-03-21"
+              ]
+            ],
+            "warnings": [
+              "Contract revenue may exclude other sources. Check total revenue in 10-K."
+            ],
+            "sql": [
+              "SELECT c.name, c.fiscal_year_end, MAX(f.report_date) FROM companies c JOIN filings f ON c.cik=f.cik WHERE c.cik='1640147' AND f.form='10-K' GROUP BY c.cik",
+              "SELECT id, fact_category, fact_name, unit, fact_value, end_date, frame, filed_date, accession_number FROM financial_facts WHERE cik='1640147' AND form_type='10-K' AND fiscal_period='FY' AND fact_value IS NOT NULL AND COALESCE(dimension_segment,'')='' AND COALESCE(dimension_geography,'')='' AND fact_name COLLATE NOCASE IN ('GrossProfit','NetIncomeLoss','OperatingIncomeLoss','RevenueFromContractWithCustomerExcludingAssessedTax') ORDER BY fact_category, fact_name, unit, end_date, filed_date DESC"
+            ]
+          },
+          "ok": true,
+          "ms": 10.705
+        },
+        {
+          "number": 2,
+          "tool": "calculate",
+          "args": {
+            "expressions": [
+              "1348119/2065659*100",
+              "1907931/2806489*100",
+              "2411723/3626396*100",
+              "-796705/2065659*100",
+              "-1285640/3626396*100"
+            ]
+          },
+          "call_id": "call_fc895dff0ebf44b88afe4d2338b898b7",
+          "result": {
+            "results": [
+              {
+                "expression": "1348119/2065659*100",
+                "value": 65.26338567982421
+              },
+              {
+                "expression": "1907931/2806489*100",
+                "value": 67.98284261937246
+              },
+              {
+                "expression": "2411723/3626396*100",
+                "value": 66.50467847416553
+              },
+              {
+                "expression": "-796705/2065659*100",
+                "value": -38.56904745652598
+              },
+              {
+                "expression": "-1285640/3626396*100",
+                "value": -35.45227823988334
+              }
+            ]
+          },
+          "ok": true,
+          "ms": 0.705
+        }
+      ],
+      "usage": {
+        "totalTokens": 3695,
+        "inputTokens": 3468,
+        "cachedInputTokens": 1258,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 227,
+        "reasoningOutputTokens": 9
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a288-24cb-7fd3-9e54-c98c61e20429",
+      "isolated": true,
+      "turn_ms": 10669,
+      "response": {
+        "answer": "Snowflake’s GAAP profitability deteriorated from FY2023 to FY2025. Net losses widened from $796.7 million to $1.29 billion, while operating losses increased from $842.3 million to $1.46 billion. Gross profit rose from $1.35 billion to $2.41 billion, but gross margin slipped from 68.0% in FY2024 to 66.5% in FY2025.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:52:51.857+00:00",
+      "seconds": 11.278
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1640147-09",
+    "answer": "Snowflake’s GAAP profitability deteriorated from FY2023 to FY2025. Net losses widened from $796.7 million to $1.29 billion, while operating losses increased from $842.3 million to $1.46 billion. Gross profit rose from $1.35 billion to $2.41 billion, but gross margin slipped from 68.0% in FY2024 to 66.5% in FY2025."
+  }
+}

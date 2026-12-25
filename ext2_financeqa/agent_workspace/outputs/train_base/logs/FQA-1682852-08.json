@@ -1,0 +1,96 @@
+{
+  "task": {
+    "question_id": "FQA-1682852-08",
+    "company_cik": "1682852",
+    "question": "Has the company changed its dividend policy in the most recent period?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:52:58.335+00:00",
+      "input": {
+        "company": "Moderna, Inc.",
+        "cik": "1682852",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20231231",
+          "20241231"
+        ],
+        "question": "Has the company changed its dividend policy in the most recent period?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "dividend policy",
+            "year": 2024
+          },
+          "call_id": "call_3dd4890be7e14e6a90f7ce627c96d696",
+          "result": [
+            {
+              "ref": "2024:835",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 82,
+              "section": "Item 5",
+              "text": "Dividend Policy\nWe have never declared or paid cash dividends on our common stock and do not expect to pay dividends on our common stock for the foreseeable future. Any future determination to pay dividends will be made at the discretion of our board of directors and will depend on various factors, including applicable laws, our results of operations, financial condition, future prospects, then applicable contractual restrictions and any other factors deemed relevant by our board of directors. Investors should not purchase our common stock with the expectation of receiving cash dividends."
+            },
+            {
+              "ref": "2024:771",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 74,
+              "section": "Item 1A",
+              "text": "•authorize “blank check” preferred stock, which could be authorized for issuance by our board of directors without shareholder approval and may contain voting, liquidation, dividend and other rights superior to our common stock;"
+            },
+            {
+              "ref": "2024:1236",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 141,
+              "section": "Item 15",
+              "text": "10.20# | Form of Performance-Based Restricted Stock Unit Award Agreement under the 2018 Stock Option and Incentive Plan. (3)\n19* | Moderna, Inc. Insider Trading Policy\n21.1* | Subsidiaries of the Registrant."
+            },
+            {
+              "ref": "2024:608",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 60,
+              "section": "Item 1A",
+              "text": "There is also no uniform, worldwide policy regarding the subject matter and scope of claims granted or allowable in pharmaceutical or biotechnology patents. In certain countries, for example, methods for the medical treatment of humans are not patentable."
+            },
+            {
+              "ref": "2024:898",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 89,
+              "section": "Item 7",
+              "text": "While our significant accounting policies are described in more detail in the notes to our consolidated financial statements appearing elsewhere in this Annual Report on Form 10-K, we believe the following accounting policy used in the preparation of our"
+            }
+          ],
+          "ok": true,
+          "ms": 6.587
+        }
+      ],
+      "usage": {
+        "totalTokens": 2057,
+        "inputTokens": 1964,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 93,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 2,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a288-6a08-7f80-b9ac-9704def2d09f",
+      "isolated": true,
+      "turn_ms": 8459,
+      "response": {
+        "answer": "No. In its 2024 Form 10-K, Moderna stated that it has never declared or paid cash dividends on common stock and does not expect to pay them in the foreseeable future. Any future dividends remain at the board’s discretion.",
+        "evidence": [
+          1
+        ]
+      },
+      "finished": "2026-12-23T10:53:07.385+00:00",
+      "seconds": 9.05
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1682852-08",
+    "answer": "No. In its 2024 Form 10-K, Moderna stated that it has never declared or paid cash dividends on common stock and does not expect to pay them in the foreseeable future. Any future dividends remain at the board’s discretion."
+  }
+}

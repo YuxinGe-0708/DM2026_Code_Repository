@@ -1,0 +1,54 @@
+{
+  "reports": {
+    "pltr-20241231.htm": {
+      "pages": 120,
+      "blocks": 1120,
+      "table_blocks": 82
+    },
+    "now-20241231.htm": {
+      "pages": 97,
+      "blocks": 701,
+      "table_blocks": 106
+    },
+    "snow-20240131.htm": {
+      "pages": 126,
+      "blocks": 977,
+      "table_blocks": 110
+    },
+    "snow-20250131.htm": {
+      "pages": 143,
+      "blocks": 1089,
+      "table_blocks": 121
+    },
+    "mrna-20231231.htm": {
+      "pages": 149,
+      "blocks": 1292,
+      "table_blocks": 101
+    },
+    "mrna-20241231.htm": {
+      "pages": 145,
+      "blocks": 1249,
+      "table_blocks": 98
+    },
+    "abt-20241231.htm": {
+      "pages": 94,
+      "blocks": 677,
+      "table_blocks": 135
+    },
+    "nsc-20231231.htm": {
+      "pages": 104,
+      "blocks": 596,
+      "table_blocks": 142
+    },
+    "nsc-20241231.htm": {
+      "pages": 109,
+      "blocks": 626,
+      "table_blocks": 147
+    }
+  },
+  "blocks": 8327,
+  "bytes": 8691712,
+  "seconds": 6.6809,
+  "finished": "2026-12-23T10:52:25.111+00:00",
+  "sha256": "ec71e83ba677bac49cfbf4e03d9a1c5d502226ff660221183b9b31b15dadad65"
+}

@@ -1,0 +1,225 @@
+{
+  "task": {
+    "question_id": "FQA-1373715-06",
+    "company_cik": "1373715",
+    "question": "What is the general picture of the company’s debt levels and structure?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:53:10.318+00:00",
+      "input": {
+        "company": "ServiceNow, Inc.",
+        "cik": "1373715",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20241231"
+        ],
+        "question": "What is the general picture of the company’s debt levels and structure?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "annual",
+          "args": {
+            "names": [
+              "debt_current",
+              "debt_noncurrent",
+              "cash",
+              "assets",
+              "equity",
+              "interest"
+            ],
+            "years": 2
+          },
+          "call_id": "call_d429e5e92f834ac0b1676c1f19a87849",
+          "result": {
+            "cik": "1373715",
+            "company": "ServiceNow, Inc.",
+            "ends": [
+              "2023-12-31",
+              "2024-12-31"
+            ],
+            "point_columns": [
+              "end",
+              "value",
+              "fact_id",
+              "frame",
+              "filing_index_0_based"
+            ],
+            "series": [
+              {
+                "tag": "Assets",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "instant",
+                "points": [
+                  [
+                    "2023-12-31",
+                    17387000000,
+                    1335156,
+                    "CY2023Q4I",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    20383000000,
+                    1335160,
+                    null,
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "CashAndCashEquivalentsAtCarryingValue",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "instant",
+                "points": [
+                  [
+                    "2023-12-31",
+                    1897000000,
+                    1336640,
+                    "CY2023Q4I",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    2304000000,
+                    1336646,
+                    null,
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "ConvertibleLongTermNotesPayable",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "instant",
+                "points": [
+                  [
+                    "2023-12-31",
+                    1488000000,
+                    1337966,
+                    "CY2023Q4I",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    1489000000,
+                    1337970,
+                    null,
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "StockholdersEquity",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "instant",
+                "points": [
+                  [
+                    "2023-12-31",
+                    7628000000,
+                    1351540,
+                    null,
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    9609000000,
+                    1351551,
+                    null,
+                    0
+                  ]
+                ]
+              }
+            ],
+            "filings_10K": [
+              [
+                "0001373715-25-000010",
+                "2025-01-30"
+              ]
+            ],
+            "warnings": [
+              "No verified rows for ['debt_current', 'interest']. Missing is not zero. Try metrics or 10-K."
+            ],
+            "sql": [
+              "SELECT c.name, c.fiscal_year_end, MAX(f.report_date) FROM companies c JOIN filings f ON c.cik=f.cik WHERE c.cik='1373715' AND f.form='10-K' GROUP BY c.cik",
+              "SELECT id, fact_category, fact_name, unit, fact_value, end_date, frame, filed_date, accession_number FROM financial_facts WHERE cik='1373715' AND form_type='10-K' AND fiscal_period='FY' AND fact_value IS NOT NULL AND COALESCE(dimension_segment,'')='' AND COALESCE(dimension_geography,'')='' AND fact_name COLLATE NOCASE IN ('Assets','CashAndCashEquivalentsAtCarryingValue','ConvertibleDebtNoncurrent','ConvertibleLongTermNotesPayable','DebtCurrent','InterestExpense','InterestExpenseNonoperating','LongTermDebtAndCapitalLeaseObligations','LongTermDebtCurrent','LongTermDebtNoncurrent','StockholdersEquity') ORDER BY fact_category, fact_name, unit, end_date, filed_date DESC"
+            ]
+          },
+          "ok": true,
+          "ms": 22.687
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "convertible senior notes outstanding maturity interest rate",
+            "limit": 4
+          },
+          "call_id": "call_d829aaaa81b14a42a1c314b334d22b45",
+          "result": [
+            {
+              "ref": "2024:566",
+              "file": "1373715/now-20241231.htm",
+              "page": 77,
+              "section": "Item 8",
+              "text": "2030 Notes\nIn August 2020, we issued 1.40% fixed rate ten-year notes with an aggregate principal amount of $1.5 billion due on September 1, 2030 (the “2030 Notes”). The 2030 Notes were issued at 99.63% of principal and we incurred $13 million for debt issuance costs. The effective interest rate for the 2030 Notes was 1.53% and included interest payable, amortization of debt issuance cost and amortization of debt discount. Interest is payable semi-annually in arrears on March 1 and September 1 of each year, beginning on March 1, 2021, and the entire outstanding principal amount is due at maturity on September 1, 2030."
+            },
+            {
+              "ref": "2024:568",
+              "file": "1373715/now-20241231.htm",
+              "page": 77,
+              "section": "Item 8",
+              "text": "2022 Notes, Note Hedge and Warrants\nIn May and June 2017, we issued an aggregate of $782.5 million of 0% convertible senior notes (the “2022 Notes”), which were converted prior to or settled on June 1, 2022, in accordance with their terms."
+            },
+            {
+              "ref": "2024:569",
+              "file": "1373715/now-20241231.htm",
+              "page": 77,
+              "section": "Item 8",
+              "text": "To minimize the impact of potential economic dilution upon conversion of the 2022 Notes, we entered into convertible note hedge transactions (the “2022 Note Hedge”) with certain investment banks to purchase 6 million shares for $128 million with respect to our common stock concurrently with the issuance of the 2022 Notes. The 2022 Note Hedge expired upon the maturity date of the 2022 Notes, which was on June 1, 2022."
+            },
+            {
+              "ref": "2024:434",
+              "file": "1373715/now-20241231.htm",
+              "page": 55,
+              "section": "Item 7A",
+              "text": "Market Risk\nIn August 2020, we issued 1.40% fixed rate ten-year notes with an aggregate principal amount of $1.5 billion due on September 1, 2030. The 2030 Notes were issued at 99.63% of principal and we incurred approximately $13 million of debt issuance costs. Interest is payable semi-annually in arrears on March 1 and September 1 of each year, beginning on March 1, 2021, and the entire outstanding principal amount is due at maturity on September 1, 2030. The 2030 Notes are unsecured obligations and the indentures governing the 2030 Notes contain customary events of default and covenants that, among others and subject to exceptions, restrict our ability to incur or guarantee debt secured by liens on specified assets or enter into sale and lease-back transactions with respect to specified properties."
+            }
+          ],
+          "ok": true,
+          "ms": 9.394
+        }
+      ],
+      "usage": {
+        "totalTokens": 3958,
+        "inputTokens": 3770,
+        "cachedInputTokens": 1176,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 188,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a288-98d9-7202-a1ba-23633dc4b18f",
+      "isolated": true,
+      "turn_ms": 9255,
+      "response": {
+        "answer": "ServiceNow has modest debt relative to its balance sheet. At December 31, 2024, notes had a carrying value of $1.489 billion, nearly unchanged from $1.488 billion in 2023, versus $2.304 billion in cash and $9.609 billion in equity. The debt consists of unsecured, fixed-rate 1.40% notes with $1.5 billion principal due September 1, 2030, limiting near-term repayment pressure.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:53:20.186+00:00",
+      "seconds": 9.869
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1373715-06",
+    "answer": "ServiceNow has modest debt relative to its balance sheet. At December 31, 2024, notes had a carrying value of $1.489 billion, nearly unchanged from $1.488 billion in 2023, versus $2.304 billion in cash and $9.609 billion in equity. The debt consists of unsecured, fixed-rate 1.40% notes with $1.5 billion principal due September 1, 2030, limiting near-term repayment pressure."
+  }
+}

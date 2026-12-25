@@ -1,0 +1,264 @@
+{
+  "task": {
+    "question_id": "FQA-702165-09",
+    "company_cik": "702165",
+    "question": "Did the company increase capital investment or make any major asset acquisitions?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:56:39.368+00:00",
+      "input": {
+        "company": "NORFOLK SOUTHERN CORP",
+        "cik": "702165",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20231231",
+          "20241231"
+        ],
+        "question": "Did the company increase capital investment or make any major asset acquisitions?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "capital expenditures acquisitions 2024"
+          },
+          "call_id": "call_249b434d6d1b484785865a54336493af",
+          "result": [
+            {
+              "ref": "2024:292",
+              "file": "702165/nsc-20241231.htm",
+              "page": 44,
+              "section": "Item 8",
+              "text": "Sufficiency of audit evidence related to the capitalization of property expenditures\nAs discussed in Note 1 to the consolidated financial statements, expenditures that extend an asset’s useful life or increase its utility are capitalized. The Company has recorded $35,831 million in net book value of properties at December 31, 2024 and has recorded $2,381 million in property additions for the year ended December 31, 2024. Expenditures capitalized include those that are directly related to a capital project and may include materials, labor and other direct costs, in addition to an allocable portion of indirect costs that relate to a capital project. A significant portion of the Company’s annual capital spending relates to self-constructed assets. Costs related to repair and maintenance activities, that in the Company’s judgment, do not extend an asset’s useful life or increase its utility are expensed when such repairs are performed."
+            },
+            {
+              "ref": "2024:256",
+              "file": "702165/nsc-20241231.htm",
+              "page": 37,
+              "section": "Item 7",
+              "text": "Expenditures, including those on leased assets, that extend an asset’s useful life or increase its utility are capitalized. Expenditures capitalized include those that are directly related to a capital project and may include materials, labor, and other direct costs, in addition to an allocable portion of indirect costs that relate to a capital project. A significant portion of our annual capital spending relates to self-constructed assets. Costs related to repairs and"
+            },
+            {
+              "ref": "2024:98",
+              "file": "702165/nsc-20241231.htm",
+              "page": 13,
+              "section": "Item 1A",
+              "text": "In addition, compliance with any new laws, regulations, or policies with regard to any of the foregoing may increase our operating costs or require significant capital expenditures. Any failure to comply with applicable laws, regulations or policies in the U.S. or other countries could result in substantial fines or possible revocation of our authority to conduct our operations, which could materially adversely affect us."
+            },
+            {
+              "ref": "2024:332",
+              "file": "702165/nsc-20241231.htm",
+              "page": 54,
+              "section": "Item 8",
+              "text": "We capitalize interest on major projects during the period of their construction. Expenditures, including those on leased assets, that extend an asset’s useful life or increase its utility are capitalized. Expenditures capitalized include those that are directly related to a capital project and may include materials, labor, and other direct costs, in addition to an allocable portion of indirect costs that relate to a capital project. A significant portion of our annual capital spending relates to self-constructed assets. Removal activities occur in conjunction with replacement and are estimated based on the average percentage of time employees replacing assets spend on removal functions. Costs related to repairs and maintenance activities that, in our judgment, do not extend an asset’s useful life or increase its utility are expensed when such repairs are performed."
+            },
+            {
+              "ref": "2024:89",
+              "file": "702165/nsc-20241231.htm",
+              "page": 12,
+              "section": "Item 1A",
+              "text": "Railroads are also subject to the enactment of laws by Congress and regulation by the DOT (including the FRA) and the DHS (including the TSA), which regulate many aspects of our operations related to safety, security, and cybersecurity. Additional or updated safety, security, or cybersecurity regulation by Congress, the DOT, or DHS could have a negative impact on our business and the efficiency, conduct, or complexity of our operations including (but not limited to) increased operating costs, capital expenditures, claims, and litigation."
+            }
+          ],
+          "ok": true,
+          "ms": 27.315
+        },
+        {
+          "number": 2,
+          "tool": "annual",
+          "args": {
+            "names": [
+              "capex"
+            ],
+            "years": 3
+          },
+          "call_id": "call_2e54ce1c1dac44649066f781921833f1",
+          "result": {
+            "cik": "702165",
+            "company": "NORFOLK SOUTHERN CORP",
+            "ends": [
+              "2022-12-31",
+              "2023-12-31",
+              "2024-12-31"
+            ],
+            "point_columns": [
+              "end",
+              "value",
+              "fact_id",
+              "frame",
+              "filing_index_0_based"
+            ],
+            "series": [
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2022-12-31",
+                    1948000000,
+                    858292,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2023-12-31",
+                    2327000000,
+                    858300,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    2381000000,
+                    858306,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              }
+            ],
+            "filings_10K": [
+              [
+                "0000702165-25-000008",
+                "2025-02-10"
+              ]
+            ],
+            "warnings": [
+              "PaymentsToAcquirePropertyPlantAndEquipment 2023-12-31: chose latest verified 10-K row 858300, other values (id,value) [(858299, 2349000000.0)]. Verify in filing."
+            ],
+            "sql": [
+              "SELECT c.name, c.fiscal_year_end, MAX(f.report_date) FROM companies c JOIN filings f ON c.cik=f.cik WHERE c.cik='702165' AND f.form='10-K' GROUP BY c.cik",
+              "SELECT id, fact_category, fact_name, unit, fact_value, end_date, frame, filed_date, accession_number FROM financial_facts WHERE cik='702165' AND form_type='10-K' AND fiscal_period='FY' AND fact_value IS NOT NULL AND COALESCE(dimension_segment,'')='' AND COALESCE(dimension_geography,'')='' AND fact_name COLLATE NOCASE IN ('PaymentsToAcquirePropertyPlantAndEquipment') ORDER BY fact_category, fact_name, unit, end_date, filed_date DESC"
+            ]
+          },
+          "ok": true,
+          "ms": 17.403
+        },
+        {
+          "number": 3,
+          "tool": "search",
+          "args": {
+            "query": "capital expenditures 2023 2024 property additions investments acquisition"
+          },
+          "call_id": "call_5d642671eb504c4183acfb15730b417f",
+          "result": [
+            {
+              "ref": "2024:236",
+              "file": "702165/nsc-20241231.htm",
+              "page": 35,
+              "section": "Item 7",
+              "text": "Cash used in investing activities was $2.8 billion in 2024, $2.2 billion in 2023, and $1.6 billion in 2022. The increase in 2024 was driven by the acquisition of the assets of the CSR, partially offset by higher borrowings against our COLI policies and increased proceeds from property sales. Please see Note 8 in the Notes to Consolidated Financial Statements for additional details on certain railway line sales and a discussion of the acquisition of the CSR assets. In 2023, the increase was primarily driven by higher property additions and lower proceeds from property sales."
+            },
+            {
+              "ref": "2024:292",
+              "file": "702165/nsc-20241231.htm",
+              "page": 44,
+              "section": "Item 8",
+              "text": "Sufficiency of audit evidence related to the capitalization of property expenditures\nAs discussed in Note 1 to the consolidated financial statements, expenditures that extend an asset’s useful life or increase its utility are capitalized. The Company has recorded $35,831 million in net book value of properties at December 31, 2024 and has recorded $2,381 million in property additions for the year ended December 31, 2024. Expenditures capitalized include those that are directly related to a capital project and may include materials, labor and other direct costs, in addition to an allocable portion of indirect costs that relate to a capital project. A significant portion of the Company’s annual capital spending relates to self-constructed assets. Costs related to repair and maintenance activities, that in the Company’s judgment, do not extend an asset’s useful life or increase its utility are expensed when such repairs are performed."
+            },
+            {
+              "ref": "2024:319",
+              "file": "702165/nsc-20241231.htm",
+              "page": 52,
+              "section": "Item 8",
+              "text": "Total equity method investments are disclosed in Note 7 “Investments,” and total expenditures for long-lived assets are disclosed as “Property additions” on the Consolidated Statement of Cash Flows."
+            },
+            {
+              "ref": "2024:304",
+              "file": "702165/nsc-20241231.htm",
+              "page": 49,
+              "section": "Item 8",
+              "text": "Norfolk Southern Corporation and Subsidiaries\nConsolidated Statements of Cash Flows\nYears ended December 31,\n2024 | 2023 | 2022\n($ in millions)\nCash flows from operating activities\nNet income | $2,622 | $1,827 | $3,270\nReconciliation of net income to net cash provided by operating activities:\nDepreciation | 1,353 | 1,298 | 1,221\nDeferred income taxes | 176 | (49) | 83\nGains and losses on properties | (490) | (49) | (82)\nChanges in assets and liabilities affecting operations:\nAccounts receivable | 85 | (2) | (171)\nMaterials and supplies | (13) | (11) | (35)\nOther current assets | 5 | (54) | (18)\nCurrent liabilities other than debt | 548 | 435 | 23\nOther – net | (234) | (216) | (69)\nNet cash provided by operating activities | 4,052 | 3,179 | 4,222\nCash flows from investing activities\nProperty additions | (2,381) | (2,327) | (1,948)\nAcquisition of assets of CSR | (1,643) | (22) | —"
+            },
+            {
+              "ref": "2024:294",
+              "file": "702165/nsc-20241231.htm",
+              "page": 44,
+              "section": "Item 8",
+              "text": "The following are the primary procedures we performed to address the critical audit matter. We applied auditor judgment to determine the nature and extent of procedures to be performed over capitalized property expenditures. We evaluated the design and tested the operating effectiveness of certain internal controls over the Company’s process to capitalize property expenditures, including controls over the determination of whether purchased services and compensation expenditures extend an asset’s useful life or increase its utility. For a sample of property additions expenditures, we inquired and inspected support to evaluate that the expenditure extended an asset’s useful life or increased its utility. We evaluated the sufficiency of audit evidence obtained by assessing the results of the procedures performed, including the appropriateness of the nature of such evidence."
+            }
+          ],
+          "ok": true,
+          "ms": 37.103
+        },
+        {
+          "number": 4,
+          "tool": "search",
+          "args": {
+            "query": "CSR acquisition assets Cincinnati Southern Railway purchase price March 2024"
+          },
+          "call_id": "call_b9d2afa8491f4607b905f40088d6fe25",
+          "result": [
+            {
+              "ref": "2024:379",
+              "file": "702165/nsc-20241231.htm",
+              "page": 62,
+              "section": "Item 8",
+              "text": "Acquisition of Assets of Cincinnati Southern Railway\nOn March 15, 2024, we completed the acquisition of a 337 mile railway line that extends from Cincinnati, Ohio to Chattanooga, Tennessee from the CSR for $1.7 billion. We previously operated this line subject to an operating lease agreement, which was terminated upon the close of the transaction. Lease expense associated with the prior operating lease agreement totaled $5 million, $26 million, and $25 million in 2024, 2023, and 2022, respectively. The purchase price was allocated to the assets acquired in the transaction. The asset purchase is reflected in “Properties less accumulated depreciation” on the Consolidated Balance Sheet and is distinctly identified in the “Cash flows from investing activities” section of the Consolidated Statement of Cash Flows."
+            },
+            {
+              "ref": "2024:28",
+              "file": "702165/nsc-20241231.htm",
+              "page": 5,
+              "section": "Item 1",
+              "text": "In March 2024, we completed the acquisition of a 337 mile railway line that extends from Cincinnati, Ohio to Chattanooga, Tennessee from the Cincinnati Southern Railway (CSR), which we previously operated under a lease. See further discussion in Item 7 “Management's Discussion and Analysis of Financial Condition and Results of Operations” and Item 8 “Notes to Consolidated Financial Statements.”"
+            },
+            {
+              "ref": "2024:602",
+              "file": "702165/nsc-20241231.htm",
+              "page": 103,
+              "section": "Item 15",
+              "text": "(dd) | Asset Purchase and Sale Agreement dated November 21, 2022, by and among the Registrant as purchaser, the Cincinnati, New Orleans and Texas Pacific Railway Company, and the Board of Trustees of the Cincinnati Southern Railway as seller is incorporated by reference to Exhibit 2.1 on Norfolk Southern Corporation’s Form 8-K filed on November 21, 2022. (SEC File No. 001-08339)\n(ee) | First Amended and Restated Asset Purchase and Sale Agreement dated as of June 28, 2023 between Board of Trustees of the Cincinnati Southern Railway, Norfolk Southern Railway Company and The Cincinnati, New Orleans and Texas Pacific Railway Company is incorporated by reference to Exhibit 10.3 on the Registrant’s Form 10-Q filed on July 27, 2023. (SEC File No. 001-08339)"
+            },
+            {
+              "ref": "2024:596",
+              "file": "702165/nsc-20241231.htm",
+              "page": 102,
+              "section": "Item 15",
+              "text": "(q) | The Supplementary Agreement, entered into as of January 1, 1987, between the Trustees of the Cincinnati Southern Railway and The Cincinnati, New Orleans and Texas Pacific Railway Company (the latter a wholly owned subsidiary of Norfolk Southern Railway Company) – extending and amending a Lease, dated as of October 11, 1881 – is incorporated by reference to Exhibit 10(k) to Norfolk Southern Corporation’s Form 10-K filed on March 5, 2001. (SEC File No. 001-08339)\n(r)* | Norfolk Southern Corporation Executive Management Incentive Plan, as approved by shareholders May 14, 2015, and as amended effective March 27, 2018, November 17, 2020, November 17, 2023, and April 2, 2024 is incorporated by reference to Exhibit 10.4 to Norfolk Southern Corporation's 10-Q filed on April 24, 2024. (SEC File No. 001-08339)"
+            },
+            {
+              "ref": "2024:236",
+              "file": "702165/nsc-20241231.htm",
+              "page": 35,
+              "section": "Item 7",
+              "text": "Cash used in investing activities was $2.8 billion in 2024, $2.2 billion in 2023, and $1.6 billion in 2022. The increase in 2024 was driven by the acquisition of the assets of the CSR, partially offset by higher borrowings against our COLI policies and increased proceeds from property sales. Please see Note 8 in the Notes to Consolidated Financial Statements for additional details on certain railway line sales and a discussion of the acquisition of the CSR assets. In 2023, the increase was primarily driven by higher property additions and lower proceeds from property sales."
+            }
+          ],
+          "ok": true,
+          "ms": 52.589
+        }
+      ],
+      "usage": {
+        "totalTokens": 13137,
+        "inputTokens": 12938,
+        "cachedInputTokens": 9849,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 199,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 5,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28b-c99f-7d73-b0f8-1e77a7b9ffe4",
+      "isolated": true,
+      "turn_ms": 10949,
+      "response": {
+        "answer": "Yes. Norfolk Southern increased property additions to $2.381 billion in 2024 from $2.327 billion in 2023, up about 2.3%. It also completed a major $1.7 billion acquisition of the 337-mile Cincinnati Southern Railway on March 15, 2024, converting a previously leased line into owned property.",
+        "evidence": [
+          2,
+          3,
+          4
+        ]
+      },
+      "finished": "2026-12-23T10:56:50.950+00:00",
+      "seconds": 11.582
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-702165-09",
+    "answer": "Yes. Norfolk Southern increased property additions to $2.381 billion in 2024 from $2.327 billion in 2023, up about 2.3%. It also completed a major $1.7 billion acquisition of the 337-mile Cincinnati Southern Railway on March 15, 2024, converting a previously leased line into owned property."
+  }
+}

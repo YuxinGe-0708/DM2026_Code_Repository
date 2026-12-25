@@ -1,0 +1,96 @@
+{
+  "task": {
+    "question_id": "FQA-702165-06",
+    "company_cik": "702165",
+    "question": "How did exposure to fuel (commodity) cost risk change recently?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:53:28.541+00:00",
+      "input": {
+        "company": "NORFOLK SOUTHERN CORP",
+        "cik": "702165",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20231231",
+          "20241231"
+        ],
+        "question": "How did exposure to fuel (commodity) cost risk change recently?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "fuel commodity price risk",
+            "year": 2024
+          },
+          "call_id": "call_83c2731b290849699a03254a31b73bbb",
+          "result": [
+            {
+              "ref": "2024:196",
+              "file": "702165/nsc-20241231.htm",
+              "page": 29,
+              "section": "Item 7",
+              "text": "Approximately 95% of our revenue base is covered by contracts that include negotiated fuel surcharges. Fuel surcharge revenues totaled $962 million, $1.2 billion, and $1.6 billion in 2024, 2023, and 2022, respectively. The decline in fuel surcharge revenues in each period was primarily driven by fluctuations in fuel commodity prices."
+            },
+            {
+              "ref": "2024:197",
+              "file": "702165/nsc-20241231.htm",
+              "page": 29,
+              "section": "Item 7",
+              "text": "For 2025, we expect that revenue will increase driven by higher volumes.\nMERCHANDISE revenues increased in both 2024 and 2023 compared with the prior years. In 2024, revenues rose as volume was higher for all commodity groups and pricing gains more than offset lower fuel surcharge revenue. In 2023, revenues were slightly higher as pricing and volume gains were nearly offset by lower fuel surcharge revenue and unfavorable mix. Increased volumes in automotive and agriculture, forest and consumer shipments were partially offset by decreased chemicals shipments."
+            },
+            {
+              "ref": "2024:195",
+              "file": "702165/nsc-20241231.htm",
+              "page": 29,
+              "section": "Item 7",
+              "text": "The table below reflects the components of the revenue change by major commodity group.\n2024 vs. 2023 | 2023 vs. 2022\nIncrease (Decrease) | Increase (Decrease)\n($ in millions)\nMerchandise | Intermodal | Coal | Merchandise | Intermodal | Coal\nVolume | $64 | $231 | $19 | $26 | $(85) | $(19)\nFuel surcharge\nrevenue | (131) | (101) | (29) | (119) | (208) | (23)\nRate, mix and\nother | 184 | (178) | (92) | 115 | (298) | 22\nTotal | $117 | $(48) | $(102) | $22 | $(591) | $(20)"
+            },
+            {
+              "ref": "2024:222",
+              "file": "702165/nsc-20241231.htm",
+              "page": 33,
+              "section": "Item 7",
+              "text": "Fuel expense, which includes the cost of locomotive fuel as well as other fuel used in railway operations, decreased in both 2024 and 2023. The decrease in both periods was due to lower locomotive fuel prices (down 15% in 2024 and 20% in 2023), which decreased fuel expense by $159 million and $275 million in 2024 and 2023, respectively. Locomotive fuel consumption was down in 2024 and nearly flat in 2023 compared to prior periods. We consumed 373 million gallons of diesel fuel in 2024, compared with 377 million gallons in 2023 and 376 million gallons in 2022."
+            },
+            {
+              "ref": "2024:202",
+              "file": "702165/nsc-20241231.htm",
+              "page": 30,
+              "section": "Item 7",
+              "text": "Metals and construction revenues were higher in 2024 but lower in 2023 compared with the prior years. In 2024, the increase was driven by higher average revenue per unit due to favorable price, partially offset by lower fuel surcharge revenue, and higher volume. Increased volume was due to higher demand in aggregates, kaolin, miscellaneous construction, and scrap metal, partially offset by lower demand for coil steel shipments. In 2023, the decline in revenue was driven by lower average revenue per unit, the result of decreased fuel surcharge revenue partially offset by increased price. Volumes were nearly unchanged as reduced shipments of kaolin and construction materials were offset by volume gains in coil steel and scrap metal. The volume declines in kaolin were largely driven by lower demand, while the declines in construction materials were due to lower demand, extended cycle times and service challenges."
+            }
+          ],
+          "ok": true,
+          "ms": 9.669
+        }
+      ],
+      "usage": {
+        "totalTokens": 2460,
+        "inputTokens": 2347,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 113,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 2,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a288-dff4-7501-a67c-ceb61c9e39f4",
+      "isolated": true,
+      "turn_ms": 6372,
+      "response": {
+        "answer": "Fuel cost pressure eased in 2024: locomotive fuel prices fell 15%, reducing expense by $159 million. Approximately 95% of revenue was covered by negotiated fuel surcharges, mitigating commodity-price exposure. Fuel surcharge revenue fell to $962 million from $1.2 billion in 2023, primarily reflecting lower fuel prices.",
+        "evidence": [
+          1
+        ]
+      },
+      "finished": "2026-12-23T10:53:35.493+00:00",
+      "seconds": 6.953
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-702165-06",
+    "answer": "Fuel cost pressure eased in 2024: locomotive fuel prices fell 15%, reducing expense by $159 million. Approximately 95% of revenue was covered by negotiated fuel surcharges, mitigating commodity-price exposure. Fuel surcharge revenue fell to $962 million from $1.2 billion in 2023, primarily reflecting lower fuel prices."
+  }
+}

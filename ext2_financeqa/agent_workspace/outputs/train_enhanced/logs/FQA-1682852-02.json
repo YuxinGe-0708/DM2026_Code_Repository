@@ -1,0 +1,143 @@
+{
+  "task": {
+    "question_id": "FQA-1682852-02",
+    "company_cik": "1682852",
+    "question": "What are the company's main business segments and which is currently most important?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:55:51.534+00:00",
+      "input": {
+        "company": "Moderna, Inc.",
+        "cik": "1682852",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20231231",
+          "20241231"
+        ],
+        "question": "What are the company's main business segments and which is currently most important?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "operating segments single segment business"
+          },
+          "call_id": "call_d109675b4dd244bb8c744f3f03234cf0",
+          "result": [
+            {
+              "ref": "2024:994",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 106,
+              "section": "Item 8",
+              "text": "Segment Information\nThe Company operates as a single operating and reportable segment, reflecting the integrated nature of our business focused on the research, development, and commercialization of mRNA-based medicines. Our Chief Executive Officer serves as the Chief Operating Decision Maker (CODM), responsible for assessing the Company's performance and making resource allocation decisions. The CODM evaluates financial information on a consolidated basis, focusing on key metrics such as total revenue, operating expenses, and net income or loss. The CODM allocates resources based on the Company's available cash resources, forecasted cash flow, and expenditures on a consolidated basis, as well as an assessment of the probability of success of its research and development activities. Resource allocation decisions are informed by budgeted and forecasted expense information, along with actual expenses incurred to"
+            },
+            {
+              "ref": "2024:1061",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 114,
+              "section": "Item 8",
+              "text": "In November 2023, the FASB issued ASU No. 2023-07, Segment Reporting (Topic 280): Improvements to Reportable Segment Disclosures. This ASU broadens the disclosure requirements by requiring disclosures of significant segment expenses that are regularly provided to the chief operating decision maker (CODM) and included within each reported measure of segment profit or loss. The standard also requires entities to disclose, on an interim and annual basis, the amount and description, including the nature and type, of the other segment items. Additionally, entities are required to disclose the title and position of the individual identified as the CODM and an explanation of how the CODM uses the reported measures of a segment’s profit or loss in assessing segment performance and deciding how to allocate resources. These enhanced disclosure obligations apply to entities that operate with one reportable segment as well."
+            },
+            {
+              "ref": "2024:995",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 107,
+              "section": "Item 8",
+              "text": "date. Disaggregated profit or loss information at the program or functional level is not regularly provided to or relied upon by the CODM, as our integrated operating model emphasizes shared resources and centralized decision-making. The interdependent nature of our research, development, and commercialization activities, supported by common infrastructure such as our mRNA platform, makes further disaggregation of expenses less meaningful for assessing performance. Additionally, there are no segment managers accountable for operations, operating results, and planning for levels or components below the consolidated unit level."
+            },
+            {
+              "ref": "2024:1198",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 136,
+              "section": "Item 8",
+              "text": "15. Geographic Information\nGeographic Revenue\nWe operate in one reporting segment that primarily focuses on the discovery, development and commercialization of mRNA medicines. Our chief executive officer manages our operations and evaluates our financial performance on a consolidated basis. Most of our principal operations, other than manufacturing, and our decision-making functions are located at our corporate headquarters in the United States."
+            },
+            {
+              "ref": "2024:172",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 20,
+              "section": "Item 1",
+              "text": "As tumors grow, they acquire mutations, some of which create new protein segments, or neoantigens, that can be presented on human leukocyte antigen (HLA) molecules in the tumor and recognized as non-self by T cells. While some of these neoantigens could be shared across tumors, the majority are completely unique to an individual patient’s tumor, in addition the presentation of those neoantigens is also dependent on a patient’s specific HLA type."
+            }
+          ],
+          "ok": true,
+          "ms": 29.209
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "2024 Spikevax net product sales COVID vaccine revenue RSV"
+          },
+          "call_id": "call_234e637ee75d4b9f9dbe23c4bb990cbe",
+          "result": [
+            {
+              "ref": "2024:59",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 6,
+              "section": "Item 1",
+              "text": "Our first commercial product, Spikevax (our COVID vaccine), has helped hundreds of millions of people worldwide combat COVID-19. SARS-CoV-2, the virus that causes COVID-19, continues to evolve, and in 2023, the COVID vaccine market shifted from a pandemic to an endemic, seasonal commercial market. In 2024, we became a multi-product company with the approval of our second commercial product, mRESVIA, our mRNA respiratory syncytial virus (RSV) vaccine for older adults. In 2024, we achieved net product sales of $3.1 billion, largely from sales of Spikevax."
+            },
+            {
+              "ref": "2024:997",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 107,
+              "section": "Item 8",
+              "text": "Net Product Sales\nPrior to the third quarter of 2023, we sold our COVID vaccine to the U.S. Government, foreign governments and organizations. The agreements and related amendments with these entities generally do not include variable consideration, such as discounts, rebates or returns. Certain of these agreements entitle us to upfront deposits for our COVID vaccine supply, initially recorded as deferred revenue. In the third quarter of 2023, we commenced sales of our COVID vaccine to the U.S. commercial market, in addition to continuing sales to international governments and organizations. We also commenced sales of our RSV vaccine in the third quarter of 2024. In the U.S., our COVID vaccine and RSV vaccine are sold primarily to wholesalers and distributors, and to a lesser extent, directly to retailers and healthcare providers. Wholesalers and distributors typically do not make upfront payments to us."
+            },
+            {
+              "ref": "2024:867",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 86,
+              "section": "Item 7",
+              "text": "In the third quarter of 2023, we commenced sales of our COVID vaccine to the U.S. commercial market, in addition to continuing sales to foreign governments and international organizations. We also commenced sales of our RSV vaccine in the third quarter of 2024. In the U.S., our COVID and RSV vaccines are sold primarily to wholesalers and distributors, and to a lesser extent, directly to retailers and healthcare providers. Net product sales are recognized net of estimated wholesaler chargebacks, invoice discounts for prompt payments and pre-orders, provisions for sales returns and government rebates, and other related deductions."
+            },
+            {
+              "ref": "2024:906",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 90,
+              "section": "Item 7",
+              "text": "Revenue\nTotal revenue decreased by $3.6 billion, or 53%, in 2024, primarily attributable to a significant reduction in net product sales of our COVID vaccine. Net product sales decreased by $3.6 billion, or 53%, in 2024, mainly due to lower sales volumes in Europe and the rest of the world. This decline reflects the transition to a seasonal commercial market for COVID vaccine, as revenue from these regions was previously generated largely through advance purchase agreements with foreign governments and international organizations during the pandemic. In the United States, sales remained relatively consistent compared to 2023. However, 2024 sales include an approximately $216 million benefit related to a reversal of prior-year sales provisions. Excluding this adjustment, product sales volume in the United States declined compared to 2023, primarily due to lower vaccination rates and increased market"
+            },
+            {
+              "ref": "2024:899",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 89,
+              "section": "Item 7",
+              "text": "consolidated financial statements require the most significant judgments and estimates.\nNet product sales\nPrior to the third quarter of 2023, we sold our COVID vaccine to the U.S. Government, foreign governments and organizations. The agreements and related amendments with these entities generally do not include variable consideration, such as discounts, rebates or returns. In the third quarter of 2023, we commenced sales of our latest COVID vaccine to the U.S. commercial market, in addition to continuing sales to foreign governments and organizations. We also commenced sales of our RSV vaccine in the third quarter of 2024. In the U.S., our COVID vaccine and RSV vaccine are sold primarily to wholesalers and distributors, and to a lesser extent, directly to retailers and healthcare providers."
+            }
+          ],
+          "ok": true,
+          "ms": 35.81
+        }
+      ],
+      "usage": {
+        "totalTokens": 6304,
+        "inputTokens": 6141,
+        "cachedInputTokens": 3165,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 163,
+        "reasoningOutputTokens": 7
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28b-0ec7-7090-9602-edb15a7c8c1c",
+      "isolated": true,
+      "turn_ms": 7871,
+      "response": {
+        "answer": "Moderna operates as **one reportable segment**, focused on researching, developing and commercializing mRNA medicines. Its dominant commercial business is **Spikevax (COVID-19 vaccine)**, which accounted for most of Moderna’s $3.1 billion in 2024 net product sales. MRESVIA, its RSV vaccine, became its second commercial product in 2024 but remains less significant.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:56:00.057+00:00",
+      "seconds": 8.523
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1682852-02",
+    "answer": "Moderna operates as **one reportable segment**, focused on researching, developing and commercializing mRNA medicines. Its dominant commercial business is **Spikevax (COVID-19 vaccine)**, which accounted for most of Moderna’s $3.1 billion in 2024 net product sales. MRESVIA, its RSV vaccine, became its second commercial product in 2024 but remains less significant."
+  }
+}

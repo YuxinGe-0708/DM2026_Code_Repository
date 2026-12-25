@@ -1,0 +1,94 @@
+{
+  "task": {
+    "question_id": "FQA-1373715-01",
+    "company_cik": "1373715",
+    "question": "What business-model or financial-reporting risk is highlighted related to subscriptions?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:53:01.293+00:00",
+      "input": {
+        "company": "ServiceNow, Inc.",
+        "cik": "1373715",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20241231"
+        ],
+        "question": "What business-model or financial-reporting risk is highlighted related to subscriptions?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "subscriptions revenue recognition risk renewals"
+          },
+          "call_id": "call_e387496fedd6494e9d9e4ce1e215d03d",
+          "result": [
+            {
+              "ref": "2024:132",
+              "file": "1373715/now-20241231.htm",
+              "page": 17,
+              "section": "Item 1A",
+              "text": "•Risks Related to the Financial Performance or Financial Position of Our Business\n•Because we generally recognize revenues from our subscription service over the subscription term, a decrease in new subscriptions or renewals may not be immediately reflected in our operating results."
+            },
+            {
+              "ref": "2024:243",
+              "file": "1373715/now-20241231.htm",
+              "page": 27,
+              "section": "Item 1A",
+              "text": "Risks Related to the Financial Performance or Financial Position of Our Business\nBecause we generally recognize revenues from our subscription service over the subscription term, a decrease in new subscriptions or renewals may not be immediately reflected in our operating results."
+            },
+            {
+              "ref": "2024:244",
+              "file": "1373715/now-20241231.htm",
+              "page": 27,
+              "section": "Item 1A",
+              "text": "We generally recognize revenues from customers ratably over the terms of their subscriptions. Net new annual contract value from new subscriptions and expansion contracts entered into during a period can generally be expected to generate revenues for the duration of the subscription term. As a result, a significant portion of the revenues we report in each period are derived from the recognition of deferred revenues relating to subscriptions entered into during previous periods. Consequently, a decrease in new or renewed subscriptions, expansion contracts in any single reporting period will have a limited impact on our revenues for that period, but they will negatively affect our operating results in future periods. Our subscription model also makes it difficult for us to rapidly increase our revenues through additional sales in any period, as revenues from new customers are generally recognized over the applicable subscription term."
+            },
+            {
+              "ref": "2024:264",
+              "file": "1373715/now-20241231.htm",
+              "page": 29,
+              "section": "Item 1A",
+              "text": "•changes in the estimates of our operating results, revenue growth, or changes in recommendations by securities analysts;\n•changes in the average contract term of our customer agreements, timing of renewals and renewal rates;"
+            },
+            {
+              "ref": "2024:451",
+              "file": "1373715/now-20241231.htm",
+              "page": 58,
+              "section": "Item 8",
+              "text": "The principal considerations for our determination that performing procedures relating to revenue recognition for subscription revenue is a critical audit matter are a high degree of auditor effort in performing procedures and evaluating audit evidence related to the Company’s subscription revenue recognition."
+            }
+          ],
+          "ok": true,
+          "ms": 11.725
+        }
+      ],
+      "usage": {
+        "totalTokens": 2097,
+        "inputTokens": 2010,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 87,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 2,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a288-7580-7581-953e-8d1474160271",
+      "isolated": true,
+      "turn_ms": 6578,
+      "response": {
+        "answer": "ServiceNow generally recognizes subscription revenue ratably over the contract term. Consequently, weaker new subscriptions or renewals may not immediately affect reported revenue but can hurt future results. Conversely, strong new sales cannot quickly boost reported revenue.",
+        "evidence": [
+          1
+        ]
+      },
+      "finished": "2026-12-23T10:53:08.435+00:00",
+      "seconds": 7.143
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1373715-01",
+    "answer": "ServiceNow generally recognizes subscription revenue ratably over the contract term. Consequently, weaker new subscriptions or renewals may not immediately affect reported revenue but can hurt future results. Conversely, strong new sales cannot quickly boost reported revenue."
+  }
+}

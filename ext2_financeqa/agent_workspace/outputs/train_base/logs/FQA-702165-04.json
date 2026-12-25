@@ -1,0 +1,231 @@
+{
+  "task": {
+    "question_id": "FQA-702165-04",
+    "company_cik": "702165",
+    "question": "What was the overall trend in the company's revenues and traffic volumes?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:53:24.373+00:00",
+      "input": {
+        "company": "NORFOLK SOUTHERN CORP",
+        "cik": "702165",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20231231",
+          "20241231"
+        ],
+        "question": "What was the overall trend in the company's revenues and traffic volumes?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "annual",
+          "args": {
+            "names": [
+              "revenue"
+            ],
+            "years": 3
+          },
+          "call_id": "call_ffda560a06dd435e958f0d3ddf9886a1",
+          "result": {
+            "cik": "702165",
+            "company": "NORFOLK SOUTHERN CORP",
+            "ends": [
+              "2022-12-31",
+              "2023-12-31",
+              "2024-12-31"
+            ],
+            "point_columns": [
+              "end",
+              "value",
+              "fact_id",
+              "frame",
+              "filing_index_0_based"
+            ],
+            "series": [
+              {
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2022-12-31",
+                    12745000000,
+                    859715,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2023-12-31",
+                    12156000000,
+                    859727,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    12123000000,
+                    859736,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              }
+            ],
+            "filings_10K": [
+              [
+                "0000702165-25-000008",
+                "2025-02-10"
+              ]
+            ],
+            "warnings": [
+              "Contract revenue may exclude other sources. Check total revenue in 10-K."
+            ],
+            "sql": [
+              "SELECT c.name, c.fiscal_year_end, MAX(f.report_date) FROM companies c JOIN filings f ON c.cik=f.cik WHERE c.cik='702165' AND f.form='10-K' GROUP BY c.cik",
+              "SELECT id, fact_category, fact_name, unit, fact_value, end_date, frame, filed_date, accession_number FROM financial_facts WHERE cik='702165' AND form_type='10-K' AND fiscal_period='FY' AND fact_value IS NOT NULL AND COALESCE(dimension_segment,'')='' AND COALESCE(dimension_geography,'')='' AND fact_name COLLATE NOCASE IN ('RevenueFromContractWithCustomerExcludingAssessedTax') ORDER BY fact_category, fact_name, unit, end_date, filed_date DESC"
+            ]
+          },
+          "ok": true,
+          "ms": 25.675
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "railway operating revenues traffic volume units 2024 2023"
+          },
+          "call_id": "call_ec7ff637d1d84dfdbd479fd5758978e0",
+          "result": [
+            {
+              "ref": "2024:180",
+              "file": "702165/nsc-20241231.htm",
+              "page": 25,
+              "section": "Item 7",
+              "text": "Income from railway operations, net income and diluted earnings per share increased in 2024 compared to 2023, primarily as a result of lower railway operating expenses. The reduction in our operating expenses includes lower net expenses related to the Eastern Ohio Incident and $433 million of gains on the sale of railway lines. Railway operating revenues were slightly lower as decreased fuel surcharge revenue, an adverse mix of traffic, and decreased pricing were nearly offset by increased volumes. Our railway operating ratio improved to 66.4 percent."
+            },
+            {
+              "ref": "2024:189",
+              "file": "702165/nsc-20241231.htm",
+              "page": 27,
+              "section": "Item 7",
+              "text": "In 2023, on a non-GAAP basis excluding the impact of direct costs resulting from the Incident, income from railway operations decreased due to lower railway operating revenues and higher railway operating expenses. Railway operating revenues declined due to decreased fuel surcharge revenue, decreased intermodal storage revenues, and lower volume, partially offset by increased pricing and favorable mix compared to the prior year. Railway operating expenses increased due to inflationary pressures, investments in operational resiliency, and higher service-related costs, partially offset by lower fuel prices."
+            },
+            {
+              "ref": "2024:190",
+              "file": "702165/nsc-20241231.htm",
+              "page": 28,
+              "section": "Item 7",
+              "text": "DETAILED RESULTS OF OPERATIONS\nRailway Operating Revenues\nThe following tables present a three-year comparison of revenues, volumes (units), and average revenue per unit by commodity group."
+            },
+            {
+              "ref": "2024:36",
+              "file": "702165/nsc-20241231.htm",
+              "page": 6,
+              "section": "Item 1",
+              "text": "In 2024, we handled 2.3 million merchandise carloads, which accounted for 62% of our total railway operating revenues.\nINTERMODAL – Our intermodal commodity group consists of shipments moving in domestic and international containers and trailers. These shipments are handled on behalf of intermodal marketing companies, international steamship lines, premium customers, and asset-owning companies. In 2024, we handled 4.1 million intermodal units, which accounted for 25% of our total railway operating revenues."
+            },
+            {
+              "ref": "2024:31",
+              "file": "702165/nsc-20241231.htm",
+              "page": 5,
+              "section": "Item 1",
+              "text": "RAILWAY OPERATING REVENUES – Total railway operating revenues were $12.1 billion in 2024. Following is an overview of our three commodity groups. See the discussion of merchandise revenues by major commodity group, intermodal revenues, and coal revenues and tonnage in Item 7 “Management’s Discussion and Analysis of Financial Condition and Results of Operations.”"
+            }
+          ],
+          "ok": true,
+          "ms": 15.967
+        },
+        {
+          "number": 3,
+          "tool": "read",
+          "args": {
+            "ref": "2024:190",
+            "radius": 3
+          },
+          "call_id": "call_ad1825f67a30427c92d5afc28a5cfc71",
+          "result": [
+            {
+              "ref": "2024:187",
+              "file": "702165/nsc-20241231.htm",
+              "page": 27,
+              "section": "Item 7",
+              "text": "In the table below, references to 2024 and 2023 results and related comparisons use the adjusted, non-GAAP results from the reconciliations in the tables above.\nAdjusted 2024 (Non-GAAP) | Adjusted 2023 (Non-GAAP) | 2022 | Adjusted 2024 (Non-GAAP) vs. Adjusted 2023 (Non-GAAP) | Adjusted 2023 (Non-GAAP) vs. 2022\n($ in millions, except per share amounts) | (% change)\nRailway operating expenses | $7,977 | $8,189 | $7,936 | (3%) | 3%\nIncome from railway operations | $4,146 | $3,967 | $4,809 | 5% | (18%)\nNet income | $2,684 | $2,673 | $3,270 | —% | (18%)\nDiluted earnings per share | $11.85 | $11.74 | $13.88 | 1% | (15%)\nRailway operating ratio (percent) | 65.8 | 67.4 | 62.3 | (2%) | 8%"
+            },
+            {
+              "ref": "2024:188",
+              "file": "702165/nsc-20241231.htm",
+              "page": 27,
+              "section": "Item 7",
+              "text": "On an adjusted basis, income from railway operations in 2024 increased due to lower adjusted railway operating expenses, with lower fuel prices, decreased costs of purchased services, and lower other expenses contributing significantly to the overall decline, and more than offsetting the decline in revenue. Lower other income-net and higher interest expense on debt contributed to net income and diluted earnings per share that were only up slightly compared to the prior year."
+            },
+            {
+              "ref": "2024:189",
+              "file": "702165/nsc-20241231.htm",
+              "page": 27,
+              "section": "Item 7",
+              "text": "In 2023, on a non-GAAP basis excluding the impact of direct costs resulting from the Incident, income from railway operations decreased due to lower railway operating revenues and higher railway operating expenses. Railway operating revenues declined due to decreased fuel surcharge revenue, decreased intermodal storage revenues, and lower volume, partially offset by increased pricing and favorable mix compared to the prior year. Railway operating expenses increased due to inflationary pressures, investments in operational resiliency, and higher service-related costs, partially offset by lower fuel prices."
+            },
+            {
+              "ref": "2024:190",
+              "file": "702165/nsc-20241231.htm",
+              "page": 28,
+              "section": "Item 7",
+              "text": "DETAILED RESULTS OF OPERATIONS\nRailway Operating Revenues\nThe following tables present a three-year comparison of revenues, volumes (units), and average revenue per unit by commodity group."
+            },
+            {
+              "ref": "2024:191",
+              "file": "702165/nsc-20241231.htm",
+              "page": 28,
+              "section": "Item 7",
+              "text": "Revenues | 2024 | 2023\n2024 | 2023 | 2022 | vs. 2023 | vs. 2022\n($ in millions) | (% change)\nMerchandise:\nAgriculture, forest and consumer products | $2,521 | $2,530 | $2,493 | —% | 1%\nChemicals | 2,123 | 2,054 | 2,148 | 3% | (4%)\nMetals and construction | 1,682 | 1,634 | 1,652 | 3% | (1%)\nAutomotive | 1,144 | 1,135 | 1,038 | 1% | 9%\nMerchandise | 7,470 | 7,353 | 7,331 | 2% | —%\nIntermodal | 3,042 | 3,090 | 3,681 | (2%) | (16%)\nCoal | 1,611 | 1,713 | 1,733 | (6%) | (1%)\nTotal | $12,123 | $12,156 | $12,745 | —% | (5%)"
+            },
+            {
+              "ref": "2024:192",
+              "file": "702165/nsc-20241231.htm",
+              "page": 28,
+              "section": "Item 7",
+              "text": "Units | 2024 | 2023\n2024 | 2023 | 2022 | vs. 2023 | vs. 2022\n(in thousands) | (% change)\nMerchandise:\nAgriculture, forest and consumer products | 741.7 | 734.3 | 723.0 | 1% | 2%\nChemicals | 518.3 | 515.0 | 540.1 | 1% | (5%)\nMetals and construction | 641.6 | 634.1 | 634.6 | 1% | —%\nAutomotive | 362.7 | 361.5 | 339.1 | —% | 7%\nMerchandise | 2,264.3 | 2,244.9 | 2,236.8 | 1% | —%\nIntermodal | 4,107.7 | 3,822.4 | 3,913.1 | 7% | (2%)\nCoal | 684.8 | 677.1 | 684.6 | 1% | (1%)\nTotal | 7,056.8 | 6,744.4 | 6,834.5 | 5% | (1%)"
+            },
+            {
+              "ref": "2024:193",
+              "file": "702165/nsc-20241231.htm",
+              "page": 28,
+              "section": "Item 7",
+              "text": "Revenue per Unit | 2024 | 2023\n2024 | 2023 | 2022 | vs. 2023 | vs. 2022\n($ per unit) | (% change)\nMerchandise:\nAgriculture, forest and consumer products | $3,399 | $3,445 | $3,448 | (1%) | —%\nChemicals | 4,096 | 3,989 | 3,978 | 3% | —%\nMetals and construction | 2,621 | 2,577 | 2,604 | 2% | (1%)\nAutomotive | 3,155 | 3,140 | 3,059 | —% | 3%\nMerchandise | 3,299 | 3,275 | 3,277 | 1% | —%\nIntermodal | 740 | 808 | 941 | (8%) | (14%)\nCoal | 2,352 | 2,530 | 2,532 | (7%) | —%\nTotal | 1,718 | 1,802 | 1,865 | (5%) | (3%)"
+            }
+          ],
+          "ok": true,
+          "ms": 1.729
+        }
+      ],
+      "usage": {
+        "totalTokens": 6706,
+        "inputTokens": 6515,
+        "cachedInputTokens": 1619,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 191,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 4,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a288-cfb1-7350-8522-476e2b40c792",
+      "isolated": true,
+      "turn_ms": 9708,
+      "response": {
+        "answer": "Revenues declined from $12.745 billion in 2022 to $12.156 billion in 2023 and $12.123 billion in 2024. Traffic volumes dipped 1% in 2023 to 6.744 million units, then rebounded 5% in 2024 to 7.057 million units. Despite higher 2024 volumes, weaker pricing, traffic mix and fuel surcharges kept revenues slightly lower.",
+        "evidence": [
+          2,
+          3
+        ]
+      },
+      "finished": "2026-12-23T10:53:34.689+00:00",
+      "seconds": 10.316
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-702165-04",
+    "answer": "Revenues declined from $12.745 billion in 2022 to $12.156 billion in 2023 and $12.123 billion in 2024. Traffic volumes dipped 1% in 2023 to 6.744 million units, then rebounded 5% in 2024 to 7.057 million units. Despite higher 2024 volumes, weaker pricing, traffic mix and fuel surcharges kept revenues slightly lower."
+  }
+}

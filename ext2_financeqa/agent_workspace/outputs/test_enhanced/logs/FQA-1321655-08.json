@@ -1,0 +1,258 @@
+{
+  "task": {
+    "question_id": "FQA-1321655-08",
+    "company_cik": "1321655",
+    "question": "How did profitability change over the recent years?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:57:47.029+00:00",
+      "input": {
+        "company": "Palantir Technologies Inc.",
+        "cik": "1321655",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20241231"
+        ],
+        "question": "How did profitability change over the recent years?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "annual",
+          "args": {
+            "names": [
+              "revenue",
+              "operating_income",
+              "net_income",
+              "gross_profit"
+            ],
+            "years": 3
+          },
+          "call_id": "call_3c632492fdc443968333114cc358acfe",
+          "result": {
+            "cik": "1321655",
+            "company": "Palantir Technologies Inc.",
+            "ends": [
+              "2022-12-31",
+              "2023-12-31",
+              "2024-12-31"
+            ],
+            "point_columns": [
+              "end",
+              "value",
+              "fact_id",
+              "frame",
+              "filing_index_0_based"
+            ],
+            "series": [
+              {
+                "tag": "GrossProfit",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2022-12-31",
+                    1497322000,
+                    1584436,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2023-12-31",
+                    1793907000,
+                    1584448,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    2299517000,
+                    1584457,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "NetIncomeLoss",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2022-12-31",
+                    -373705000,
+                    1585656,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2023-12-31",
+                    209825000,
+                    1585668,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    462190000,
+                    1585677,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "OperatingIncomeLoss",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2022-12-31",
+                    -161201000,
+                    1585874,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2023-12-31",
+                    119966000,
+                    1585886,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    310403000,
+                    1585895,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2022-12-31",
+                    1905871000,
+                    1587096,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2023-12-31",
+                    2225012000,
+                    1587108,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    2865507000,
+                    1587117,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              }
+            ],
+            "filings_10K": [
+              [
+                "0001321655-25-000022",
+                "2025-02-18"
+              ]
+            ],
+            "warnings": [
+              "Contract revenue may exclude other sources. Check total revenue in 10-K."
+            ],
+            "sql": [
+              "SELECT c.name, c.fiscal_year_end, MAX(f.report_date) FROM companies c JOIN filings f ON c.cik=f.cik WHERE c.cik='1321655' AND f.form='10-K' GROUP BY c.cik",
+              "SELECT id, fact_category, fact_name, unit, fact_value, end_date, frame, filed_date, accession_number FROM financial_facts WHERE cik='1321655' AND form_type='10-K' AND fiscal_period='FY' AND fact_value IS NOT NULL AND COALESCE(dimension_segment,'')='' AND COALESCE(dimension_geography,'')='' AND fact_name COLLATE NOCASE IN ('GrossProfit','NetIncomeLoss','OperatingIncomeLoss','RevenueFromContractWithCustomerExcludingAssessedTax') ORDER BY fact_category, fact_name, unit, end_date, filed_date DESC"
+            ]
+          },
+          "ok": true,
+          "ms": 13.458
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "results of operations total revenue operating income 2024 2023 2022"
+          },
+          "call_id": "call_c4d951112be54fca8a8ffe74ef1468e1",
+          "result": [
+            {
+              "ref": "2024:776",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 73,
+              "section": "Item 7",
+              "text": "Results of Operations\nThe following table summarizes our consolidated statements of operations data (in thousands):\nYears Ended December 31,\n2024 | 2023 | 2022\nRevenue | $2,865,507 | $2,225,012 | $1,905,871\nCost of revenue | 565,990 | 431,105 | 408,549\nGross profit | 2,299,517 | 1,793,907 | 1,497,322\nOperating expenses:\nSales and marketing | 887,755 | 744,992 | 702,511\nResearch and development | 507,878 | 404,624 | 359,679\nGeneral and administrative | 593,481 | 524,325 | 596,333\nTotal operating expenses | 1,989,114 | 1,673,941 | 1,658,523\nIncome (loss) from operations | 310,403 | 119,966 | (161,201)\nInterest income | 196,792 | 132,572 | 20,309\nOther income (expense), net | (18,022) | (15,447) | (220,135)\nIncome (loss) before provision for income taxes | 489,173 | 237,091 | (361,027)\nProvision for income taxes | 21,255 | 19,716 | 10,067\nNet income (loss) | 467,918 | 217,375 | (371,094)"
+            },
+            {
+              "ref": "2024:778",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 73,
+              "section": "Item 7",
+              "text": "The following table sets forth the components of our consolidated statements of operations data as a percentage of revenue:\nYears Ended December 31,\n2024 | 2023 | 2022\nRevenue | 100% | 100% | 100%\nCost of revenue | 20 | 19 | 21\nGross margin | 80 | 81 | 79\nOperating expenses:\nSales and marketing | 31 | 34 | 37\nResearch and development | 18 | 18 | 19\nGeneral and administrative | 20 | 24 | 31\nTotal operating expenses | 69 | 76 | 87\nIncome (loss) from operations | 11 | 5 | (8)\nInterest income | 7 | 6 | 1\nOther income (expense), net | (1) | — | (12)\nIncome (loss) before provision for income taxes | 17 | 11 | (19)\nProvision for income taxes | 1 | 1 | 1\nNet income (loss) | 16 | 10 | (20)\nLess: Net income attributable to noncontrolling interests | — | 1 | —\nNet income (loss) attributable to common stockholders | 16% | 9% | (20)%"
+            },
+            {
+              "ref": "2024:861",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 85,
+              "section": "Item 8",
+              "text": "Palantir Technologies Inc.\nConsolidated Statements of Operations\n(in thousands, except per share amounts)\nYears Ended December 31,\n2024 | 2023 | 2022\nRevenue | $2,865,507 | $2,225,012 | $1,905,871\nCost of revenue | 565,990 | 431,105 | 408,549\nGross profit | 2,299,517 | 1,793,907 | 1,497,322\nOperating expenses:\nSales and marketing | 887,755 | 744,992 | 702,511\nResearch and development | 507,878 | 404,624 | 359,679\nGeneral and administrative | 593,481 | 524,325 | 596,333\nTotal operating expenses | 1,989,114 | 1,673,941 | 1,658,523\nIncome (loss) from operations | 310,403 | 119,966 | (161,201)\nInterest income | 196,792 | 132,572 | 20,309\nOther income (expense), net | (18,022) | (15,447) | (220,135)\nIncome (loss) before provision for income taxes | 489,173 | 237,091 | (361,027)\nProvision for income taxes | 21,255 | 19,716 | 10,067\nNet income (loss) | 467,918 | 217,375 | (371,094)"
+            },
+            {
+              "ref": "2024:1067",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 112,
+              "section": "Item 8",
+              "text": "The reconciliation of contribution to income (loss) from operations is as follows (in thousands):\nYears Ended December 31,\n2024 | 2023 | 2022\nIncome (loss) from operations | $310,403 | $119,966 | $(161,201)\nResearch and development expenses (1) | 342,813 | 306,560 | 265,808\nGeneral and administrative expenses (1) | 375,094 | 343,126 | 365,768\nTotal stock-based compensation expense | 691,638 | 475,903 | 564,798\nTotal contribution | $1,719,948 | $1,245,555 | $1,035,173"
+            },
+            {
+              "ref": "2024:1070",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 112,
+              "section": "Item 8",
+              "text": "—————\n(1) No other country represented 10% or more of total revenue for the years ended December 31, 2024, 2023, or 2022."
+            }
+          ],
+          "ok": true,
+          "ms": 40.155
+        }
+      ],
+      "usage": {
+        "totalTokens": 6101,
+        "inputTokens": 5913,
+        "cachedInputTokens": 2867,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 188,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28c-d218-7993-be9a-2ff669abcc76",
+      "isolated": true,
+      "turn_ms": 10418,
+      "response": {
+        "answer": "Palantir’s profitability improved substantially from 2022 to 2024. Operating results rose from a $161 million loss in 2022 to profits of $120 million in 2023 and $310 million in 2024, with operating margin improving from −8% to 5% to 11%. Net income attributable to shareholders similarly rose from a $374 million loss to profits of $210 million and $462 million, respectively, reflecting stronger operating profitability and rising interest income.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:57:58.131+00:00",
+      "seconds": 11.101
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1321655-08",
+    "answer": "Palantir’s profitability improved substantially from 2022 to 2024. Operating results rose from a $161 million loss in 2022 to profits of $120 million in 2023 and $310 million in 2024, with operating margin improving from −8% to 5% to 11%. Net income attributable to shareholders similarly rose from a $374 million loss to profits of $210 million and $462 million, respectively, reflecting stronger operating profitability and rising interest income."
+  }
+}

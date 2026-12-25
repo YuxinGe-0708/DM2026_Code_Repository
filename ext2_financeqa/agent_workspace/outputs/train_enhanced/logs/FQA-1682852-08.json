@@ -1,0 +1,144 @@
+{
+  "task": {
+    "question_id": "FQA-1682852-08",
+    "company_cik": "1682852",
+    "question": "Has the company changed its dividend policy in the most recent period?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:56:02.393+00:00",
+      "input": {
+        "company": "Moderna, Inc.",
+        "cik": "1682852",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20231231",
+          "20241231"
+        ],
+        "question": "Has the company changed its dividend policy in the most recent period?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "dividend policy cash dividends"
+          },
+          "call_id": "call_224ddd7b2cb843c4b9ef357d7746f670",
+          "result": [
+            {
+              "ref": "2024:835",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 82,
+              "section": "Item 5",
+              "text": "Dividend Policy\nWe have never declared or paid cash dividends on our common stock and do not expect to pay dividends on our common stock for the foreseeable future. Any future determination to pay dividends will be made at the discretion of our board of directors and will depend on various factors, including applicable laws, our results of operations, financial condition, future prospects, then applicable contractual restrictions and any other factors deemed relevant by our board of directors. Investors should not purchase our common stock with the expectation of receiving cash dividends."
+            },
+            {
+              "ref": "2024:777",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 75,
+              "section": "Item 1A",
+              "text": "Because we do not anticipate paying any cash dividends on our capital stock in the foreseeable future, capital appreciation, if any, will be your sole source of gain.\nWe do not currently intend to declare or pay cash dividends on our capital stock. We currently intend to retain all of our future earnings, if any, to finance the growth and development of our business or to return cash to shareholders through share repurchases. In addition, the terms of any future debt agreements may preclude us from paying dividends. As a result, capital appreciation, if any, of our common stock will be your sole source of gain for the foreseeable future."
+            },
+            {
+              "ref": "2024:1164",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 131,
+              "section": "Item 8",
+              "text": "Weighted Average\nYears Ended December 31,\n2024 | 2023 | 2022\nOptions:\nRisk-free interest rate | 4.28% | 4.13% | 2.46%\nExpected term | 6.10 years | 6.07 years | 6.13 years\nExpected volatility | 50% | 48% | 50%\nExpected dividends | —% | —% | —%\nWeighted average fair value per share | $49.76 | $57.87 | $76.02"
+            },
+            {
+              "ref": "2024:771",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 74,
+              "section": "Item 1A",
+              "text": "•authorize “blank check” preferred stock, which could be authorized for issuance by our board of directors without shareholder approval and may contain voting, liquidation, dividend and other rights superior to our common stock;"
+            },
+            {
+              "ref": "2024:924",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 93,
+              "section": "Item 7",
+              "text": "Our cash, cash equivalents and investments are invested in accordance with our investment policy, primarily with a view to liquidity and capital preservation. Our investments, consisting primarily of government and corporate debt securities, are stated at fair value. Cash, cash equivalents and investments as of December 31, 2024 decreased by $3.8 billion, or 28%, compared to December 31, 2023. For the year ended December 31, 2024, we had a net cash outflow from operations of $3.0 billion, and purchases of property, plant and equipment of $1.1 billion."
+            }
+          ],
+          "ok": true,
+          "ms": 20.465
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "Dividend Policy",
+            "year": 2023
+          },
+          "call_id": "call_1dcf7c8b07dd4cac8cb4688b49245b28",
+          "result": [
+            {
+              "ref": "2023:863",
+              "file": "1682852/mrna-20231231.htm",
+              "page": 82,
+              "section": "Item 5",
+              "text": "Dividend Policy\nWe have never declared or paid cash dividends on our common stock and do not expect to pay dividends on our common stock for the foreseeable future."
+            },
+            {
+              "ref": "2023:816",
+              "file": "1682852/mrna-20231231.htm",
+              "page": 77,
+              "section": "Item 1A",
+              "text": "Because we do not anticipate paying any cash dividends on our capital stock in the foreseeable future, capital appreciation, if any, will be your sole source of gain.\nWe do not currently intend to declare or pay cash dividends on our capital stock. We currently intend to retain all of our future earnings, if any, to finance the growth and development of our business or to return cash to shareholders through share repurchases. In addition, the terms of any future debt agreements may preclude us from paying dividends. As a result, capital appreciation, if any, of our common stock will be your sole source of gain for the foreseeable future."
+            },
+            {
+              "ref": "2023:1201",
+              "file": "1682852/mrna-20231231.htm",
+              "page": 135,
+              "section": "Item 8",
+              "text": "Weighted Average\nYears Ended December 31,\n2023 | 2022 | 2021\nOptions:\nRisk-free interest rate | 4.13% | 2.46% | 0.84%\nExpected term | 6.07 years | 6.13 years | 6.10 years\nExpected volatility | 48% | 50% | 46%\nExpected dividends | —% | —% | —%\nWeighted average fair value per share | $57.87 | $76.02 | $91.84"
+            },
+            {
+              "ref": "2023:810",
+              "file": "1682852/mrna-20231231.htm",
+              "page": 77,
+              "section": "Item 1A",
+              "text": "•authorize “blank check” preferred stock, which could be authorized for issuance by our board of directors without stockholder approval and may contain voting, liquidation, dividend and other rights superior to our common stock;"
+            },
+            {
+              "ref": "2023:864",
+              "file": "1682852/mrna-20231231.htm",
+              "page": 83,
+              "section": "Item 5",
+              "text": "Securities Authorized for Issuance Under Equity Compensation Plans\nInformation about our equity compensation plans in Item 12 of Part III of this Annual Report on Form 10-K is incorporated herein by reference. Any future determination to pay dividends will be made at the discretion of our board of directors and will depend on various factors, including applicable laws, our results of operations, financial condition, future prospects, then applicable contractual restrictions and any other factors deemed relevant by our board of directors. Investors should not purchase our common stock with the expectation of receiving cash dividends."
+            }
+          ],
+          "ok": true,
+          "ms": 11.283
+        }
+      ],
+      "usage": {
+        "totalTokens": 5741,
+        "inputTokens": 5625,
+        "cachedInputTokens": 3071,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 116,
+        "reasoningOutputTokens": 7
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28b-38f8-7a22-ae39-d4e498541c12",
+      "isolated": true,
+      "turn_ms": 9164,
+      "response": {
+        "answer": "No. Moderna’s dividend policy remained unchanged in 2024 versus 2023. It has never declared or paid cash dividends on common stock and does not expect to pay them in the foreseeable future.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:56:12.151+00:00",
+      "seconds": 9.757
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1682852-08",
+    "answer": "No. Moderna’s dividend policy remained unchanged in 2024 versus 2023. It has never declared or paid cash dividends on common stock and does not expect to pay them in the foreseeable future."
+  }
+}

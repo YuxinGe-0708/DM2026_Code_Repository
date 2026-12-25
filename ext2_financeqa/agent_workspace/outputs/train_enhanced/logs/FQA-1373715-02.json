@@ -1,0 +1,142 @@
+{
+  "task": {
+    "question_id": "FQA-1373715-02",
+    "company_cik": "1373715",
+    "question": "Were there any notable accounting matters or adjustments highlighted in the financial statements?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:56:11.583+00:00",
+      "input": {
+        "company": "ServiceNow, Inc.",
+        "cik": "1373715",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20241231"
+        ],
+        "question": "Were there any notable accounting matters or adjustments highlighted in the financial statements?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "critical accounting estimates significant accounting policies income taxes"
+          },
+          "call_id": "call_24fa3dbf1ba84383afcc84d362b84545",
+          "result": [
+            {
+              "ref": "2024:344",
+              "file": "1373715/now-20241231.htm",
+              "page": 42,
+              "section": "Item 7",
+              "text": "While our significant accounting policies are more fully described in Note 2 in the notes to our consolidated financial statements included elsewhere in this Annual Report on Form 10-K, we believe that the following accounting policies are critical to the process of making significant judgments and estimates in the preparation of our audited consolidated financial statements."
+            },
+            {
+              "ref": "2024:342",
+              "file": "1373715/now-20241231.htm",
+              "page": 42,
+              "section": "Item 7",
+              "text": "Critical Accounting Policies and Significant Judgments and Estimates\nOur management’s discussion and analysis of financial condition and results of operations is based on our consolidated financial statements, which have been prepared in accordance with GAAP. The preparation of these consolidated financial statements requires us to make estimates and assumptions that affect the reported amounts of assets and liabilities and the disclosure of contingent assets and liabilities at the date of the consolidated financial statements, as well as the reported revenues and expenses during the reporting periods. These items are monitored and analyzed by us for changes in facts and circumstances, and material changes in these estimates could occur in the future."
+            },
+            {
+              "ref": "2024:360",
+              "file": "1373715/now-20241231.htm",
+              "page": 44,
+              "section": "Item 7",
+              "text": "Change in Accounting Estimate\nIn January 2024, we completed an assessment of the useful life of our data center equipment and determined we should increase the estimated useful life of data center equipment from four to five years. This change in accounting estimate was effective beginning fiscal year 2024. Refer to Note 2 “Summary of Significant Accounting Policies,” in the notes to our consolidated financial statements included elsewhere in this Annual Report on Form 10-K for additional information on our change in estimated useful life of our data center equipment during 2024."
+            },
+            {
+              "ref": "2024:359",
+              "file": "1373715/now-20241231.htm",
+              "page": 44,
+              "section": "Item 7",
+              "text": "We calculate the current and deferred income tax provision based on estimates and assumptions that could differ from the actual results reflected in income tax returns filed in subsequent years and record adjustments based on filed income tax returns when identified. The amount of income taxes paid is subject to examination by U.S. federal, state and foreign tax authorities. The estimate of the potential outcome of any uncertain tax issue is subject to management’s assessment of relevant risks, facts and circumstances existing at that time. To the extent the assessment of such tax position changes, we record the change in estimate in the period in which we make the determination."
+            },
+            {
+              "ref": "2024:519",
+              "file": "1373715/now-20241231.htm",
+              "page": 69,
+              "section": "Item 8",
+              "text": "Income Taxes\nWe use the asset and liability method of accounting for income taxes, in which deferred tax assets and liabilities are recognized for the future tax consequences attributable to differences between the consolidated financial statement carrying amounts of existing assets and liabilities and their respective tax bases. We measure deferred tax assets and liabilities using enacted tax rates expected to apply to taxable income in the years in which those temporary differences are expected to be reversed. We recognize the effect on deferred tax assets and liabilities of a change in tax rates within the provision for income taxes as income and expense in the period that includes the enactment date. A valuation allowance is established if it is more likely than not that all or a portion of the deferred tax asset will not be realized."
+            }
+          ],
+          "ok": true,
+          "ms": 45.27
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "change useful life data center equipment depreciation impact 2024 net income"
+          },
+          "call_id": "call_e793f3f6f4714ba8a150b0e17911ac0d",
+          "result": [
+            {
+              "ref": "2024:476",
+              "file": "1373715/now-20241231.htm",
+              "page": 63,
+              "section": "Item 8",
+              "text": "In January 2024, we completed an assessment of the useful life of our data center equipment and determined we should increase the estimated useful life of data center equipment from four to five years. This change in accounting estimate was effective beginning fiscal year 2024. Based on the carrying amount of data center equipment included in property and equipment, net as of December 31, 2023, the effect of this change in estimate for the year ended December 31, 2024, was a reduction in depreciation expense of $101 million and an increase in net income of $81 million, or $0.39 per share basic and $0.39 per share diluted."
+            },
+            {
+              "ref": "2024:360",
+              "file": "1373715/now-20241231.htm",
+              "page": 44,
+              "section": "Item 7",
+              "text": "Change in Accounting Estimate\nIn January 2024, we completed an assessment of the useful life of our data center equipment and determined we should increase the estimated useful life of data center equipment from four to five years. This change in accounting estimate was effective beginning fiscal year 2024. Refer to Note 2 “Summary of Significant Accounting Policies,” in the notes to our consolidated financial statements included elsewhere in this Annual Report on Form 10-K for additional information on our change in estimated useful life of our data center equipment during 2024."
+            },
+            {
+              "ref": "2024:466",
+              "file": "1373715/now-20241231.htm",
+              "page": 62,
+              "section": "Item 8",
+              "text": "SERVICENOW, INC.\nCONSOLIDATED STATEMENTS OF CASH FLOWS\n(in millions)\nYear Ended December 31,\n2024 | 2023 | 2022\nCash flows from operating activities:\nNet income | $1,425 | $1,731 | $325\nAdjustments to reconcile net income to net cash provided by operating activities:\nDepreciation and amortization | 564 | 562 | 433\nAmortization of deferred commissions | 550 | 459 | 358\nStock-based compensation | 1,746 | 1,604 | 1,401\nDeferred income taxes | 98 | (857) | 15\nOther | (51) | — | 17\nChanges in operating assets and liabilities, net of effect of business combinations:\nAccounts receivable | (254) | (300) | (340)\nDeferred commissions | (713) | (717) | (566)\nPrepaid expenses and other assets | (332) | (203) | (39)\nAccounts payable | (52) | (142) | 172\nDeferred revenue | 1,179 | 1,085 | 904\nAccrued expenses and other liabilities | 107 | 176 | 43"
+            },
+            {
+              "ref": "2024:367",
+              "file": "1373715/now-20241231.htm",
+              "page": 45,
+              "section": "Item 7",
+              "text": "Cost of Revenues\nCost of subscription revenues. Cost of subscription revenues consists primarily of expenses related to hosting our services and providing support to our customers. These expenses are comprised of data center capacity costs, which include colocation costs associated with our data centers as well as interconnectivity between data centers, depreciation related to our infrastructure hardware equipment dedicated for customer use, amortization of intangible assets, expenses associated with software, public cloud service costs, IT services and dedicated customer support, personnel-related costs directly associated with data center operations and customer support, including salaries, benefits, bonuses, stock-based compensation and allocated overhead."
+            },
+            {
+              "ref": "2024:371",
+              "file": "1373715/now-20241231.htm",
+              "page": 46,
+              "section": "Item 7",
+              "text": "Research and Development\nResearch and development expenses consist primarily of personnel-related expenses directly associated with our research and development staff, including salaries, benefits, bonuses, stock-based compensation and allocated overhead. Research and development expenses also include data center capacity costs, costs associated with outside services contracted for research and development purposes and depreciation of infrastructure hardware equipment that is used solely for research and development purposes."
+            }
+          ],
+          "ok": true,
+          "ms": 45.483
+        }
+      ],
+      "usage": {
+        "totalTokens": 6114,
+        "inputTokens": 5983,
+        "cachedInputTokens": 3111,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 131,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28b-5cf9-7112-b534-f590df5c5c8b",
+      "isolated": true,
+      "turn_ms": 8291,
+      "response": {
+        "answer": "Yes. In fiscal 2024, ServiceNow extended the estimated useful life of data center equipment from four to five years. This accounting estimate change reduced depreciation expense by $101 million and increased net income by $81 million ($0.39 per basic and diluted share).",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:56:20.551+00:00",
+      "seconds": 8.968
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1373715-02",
+    "answer": "Yes. In fiscal 2024, ServiceNow extended the estimated useful life of data center equipment from four to five years. This accounting estimate change reduced depreciation expense by $101 million and increased net income by $81 million ($0.39 per basic and diluted share)."
+  }
+}

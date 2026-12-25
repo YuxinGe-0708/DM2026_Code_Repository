@@ -1,0 +1,95 @@
+{
+  "task": {
+    "question_id": "FQA-1682852-09",
+    "company_cik": "1682852",
+    "question": "How would changes in interest rates affect the company's investment portfolio?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:52:58.511+00:00",
+      "input": {
+        "company": "Moderna, Inc.",
+        "cik": "1682852",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20231231",
+          "20241231"
+        ],
+        "question": "How would changes in interest rates affect the company's investment portfolio?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "interest rate risk investment portfolio hypothetical"
+          },
+          "call_id": "call_f4a50bb44b3540209a8132aa4779adbe",
+          "result": [
+            {
+              "ref": "2024:950",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 96,
+              "section": "Item 7A",
+              "text": "Item 7A. Quantitative and Qualitative Disclosures about Market Risk\nInterest Rate Risk\nAs of December 31, 2024 and 2023, we had cash, cash equivalents, restricted cash, and investments in marketable securities of $9.5 billion and $13.3 billion, respectively. Our investment portfolio comprises money market funds and marketable debt securities (including U.S. Treasury securities, debt securities of U.S. government agencies and corporate entities, and commercial paper), which are classified as available-for-sale securities. Our primary investment objectives are the preservation of capital and the maintenance of liquidity, and our investment policy defines allowable investments based on quality of the institutions and financial instruments designed to minimize risk exposure. Our exposure to interest rate sensitivity is affected by changes in the general level of U.S. interest rates."
+            },
+            {
+              "ref": "2024:665",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 65,
+              "section": "Item 1A",
+              "text": "The investment of our cash, cash equivalents and investments is subject to risks which may cause losses and affect the liquidity of these investments.\nAs of December 31, 2024, we had approximately $9.5 billion in cash, cash equivalents and investments, which are subject to general credit, liquidity, market, inflation and interest rate risks. We may realize losses in the fair value of these investments. In addition, if our investments cease paying or reduce the amount of interest paid to us, our interest income would suffer. These and other market risks associated with our investment portfolio may adversely affect our results of operations, liquidity and financial condition."
+            },
+            {
+              "ref": "2024:919",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 92,
+              "section": "Item 7",
+              "text": "Interest income\nInterest income generated from our investments in marketable securities increased by $4 million in 2024, mainly attributable to an overall higher interest rate environment, partially offset by lower average investment balances."
+            },
+            {
+              "ref": "2024:951",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 96,
+              "section": "Item 7A",
+              "text": "Our marketable securities are subject to interest rate risk and will fall in value if market interest rates increase. Due to the short-term maturities and low risk profiles of our investments, we do not anticipate a significant exposure to interest rate risk. If market interest rates were to increase immediately and uniformly by one percentage point from levels at December 31, 2024, the net fair value of our marketable securities would decrease by approximately $53 million."
+            },
+            {
+              "ref": "2024:1017",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 109,
+              "section": "Item 8",
+              "text": "Concentrations of Credit Risk\nFinancial instruments that subject us to significant concentrations of credit risk consist primarily of cash, cash equivalents, restricted cash, marketable debt securities, and accounts receivable, net. Our investment portfolio comprises money market funds and marketable debt securities, including U.S. Treasury securities, debt securities of U.S. government agencies and corporate entities and commercial paper. Our cash management and investment policy limits investment instruments to investment-grade securities with the objective to preserve capital and to maintain liquidity until the funds can be used in business operations. We invest in a variety of financial instruments and limit the amount of credit exposure with any individual financial institution. Bank accounts in the United"
+            }
+          ],
+          "ok": true,
+          "ms": 11.569
+        }
+      ],
+      "usage": {
+        "totalTokens": 2361,
+        "inputTokens": 2243,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 118,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 2,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a288-6ac8-7a90-902d-c308f788d8e6",
+      "isolated": true,
+      "turn_ms": 6980,
+      "response": {
+        "answer": "Higher interest rates would reduce the fair value of Moderna’s marketable securities. An immediate, uniform 1-percentage-point increase at December 31, 2024, would reduce their net fair value by approximately $53 million. Moderna expects limited exposure because of its short-term, low-risk investments. Higher rates can also increase interest income, while lower rates can reduce it.",
+        "evidence": [
+          1
+        ]
+      },
+      "finished": "2026-12-23T10:53:06.101+00:00",
+      "seconds": 7.589
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1682852-09",
+    "answer": "Higher interest rates would reduce the fair value of Moderna’s marketable securities. An immediate, uniform 1-percentage-point increase at December 31, 2024, would reduce their net fair value by approximately $53 million. Moderna expects limited exposure because of its short-term, low-risk investments. Higher rates can also increase interest income, while lower rates can reduce it."
+  }
+}

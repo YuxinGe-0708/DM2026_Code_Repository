@@ -1,0 +1,227 @@
+{
+  "task": {
+    "question_id": "FQA-1800-09",
+    "company_cik": "1800",
+    "question": "What are Abbott’s main business segments and are they balanced or concentrated?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:58:09.645+00:00",
+      "input": {
+        "company": "ABBOTT LABORATORIES",
+        "cik": "1800",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20241231"
+        ],
+        "question": "What are Abbott’s main business segments and are they balanced or concentrated?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "reportable segments net sales 2024 Established Pharmaceutical Diagnostics Medical Devices Nutrition"
+          },
+          "call_id": "call_0e896d9f4c284aea9de43ae887f1248c",
+          "result": [
+            {
+              "ref": "2024:245",
+              "file": "1800/abt-20241231.htm",
+              "page": 28,
+              "section": "Item 7",
+              "text": "Results of Operations\nSales\nThe following table details the components of sales growth by reportable segment for the last two years:\nComponents of % Change\nTotal % Change | Price | Volume | Exchange\nTotal Net Sales\n2024 vs. 2023 | 4.6 | 3.5 | 3.7 | (2.6)\n2023 vs. 2022 | (8.1) | 2.6 | (8.7) | (2.0)\nTotal U.S.\n2024 vs. 2023 | 5.6 | 1.9 | 3.7 | —\n2023 vs. 2022 | (14.8) | 1.1 | (15.9) | —\nTotal International\n2024 vs. 2023 | 3.9 | 4.6 | 3.5 | (4.2)\n2023 vs. 2022 | (3.3) | 3.7 | (3.5) | (3.5)\nEstablished Pharmaceutical Products Segment\n2024 vs. 2023 | 2.5 | 8.2 | 1.0 | (6.7)\n2023 vs. 2022 | 3.1 | 6.0 | 4.9 | (7.8)\nNutritional Products Segment\n2024 vs. 2023 | 3.2 | 7.7 | (1.7) | (2.8)\n2023 vs. 2022 | 9.3 | 11.4 | 0.2 | (2.3)\nDiagnostic Products Segment\n2024 vs. 2023 | (6.5) | 1.4 | (5.3) | (2.6)\n2023 vs. 2022 | (39.4) | (0.9) | (37.3) | (1.2)\nMedical Devices Segment\n2024 vs. 2023 | 12.4 | 1.4 | 12.3 | (1.3)\n2023 vs. 2022 | 14.1 | 1.0 | 14.1 | (1.0)"
+            },
+            {
+              "ref": "2024:246",
+              "file": "1800/abt-20241231.htm",
+              "page": 28,
+              "section": "Item 7",
+              "text": "The increase in total net sales in 2024, excluding the impact of foreign exchange, primarily reflects higher sales in the Medical Devices, Established Pharmaceutical Products and Nutritional Products segments, partially offset by a decrease in demand for Abbott’s rapid diagnostic tests to detect COVID-19. Abbott’s COVID-19 testing-related sales totaled $747 million in 2024, $1.6 billion in 2023 and $8.4 billion in 2022. Excluding the impact of COVID-19 testing-related sales, Abbott’s total net sales increased 7.0 percent in 2024. Excluding the impacts of COVID-19 testing-related sales and foreign exchange, Abbott’s total net sales increased 9.6 percent. Abbott’s net sales in 2024 were unfavorably impacted by changes in foreign exchange rates as the relatively stronger U.S. dollar decreased total international sales by 4.2 percent and total sales by 2.6 percent."
+            },
+            {
+              "ref": "2024:24",
+              "file": "1800/abt-20241231.htm",
+              "page": 3,
+              "section": "Item 1",
+              "text": "NARRATIVE DESCRIPTION OF BUSINESS\nAbbott has four reportable segments: Established Pharmaceutical Products, Diagnostic Products, Nutritional Products, and Medical Devices."
+            },
+            {
+              "ref": "2024:178",
+              "file": "1800/abt-20241231.htm",
+              "page": 19,
+              "section": "Item 2",
+              "text": "Reportable Segments | Manufacturing Sites\nMedical Devices | 32\nDiagnostic Products | 21\nEstablished Pharmaceutical Products | 23\nNutritional Products | 13\nWorldwide Total | 89"
+            },
+            {
+              "ref": "2024:403",
+              "file": "1800/abt-20241231.htm",
+              "page": 51,
+              "section": "Item 8",
+              "text": "Note 3 — Revenue\nAbbott’s revenues are derived primarily from the sale of a broad line of health care products under short-term receivable arrangements. Patent protection and licenses, technological and performance features, and inclusion of Abbott’s products under a contract most impact which products are sold; price controls, competition and rebates most impact the net selling prices of products; and foreign currency translation impacts the measurement of net sales and costs. Abbott’s products are generally sold directly to retailers, wholesalers, distributors, hospitals, health care facilities, laboratories, physicians’ offices and government agencies throughout the world. Abbott has four reportable segments: Established Pharmaceutical Products, Diagnostic Products, Nutritional Products, and Medical Devices."
+            }
+          ],
+          "ok": true,
+          "ms": 37.913
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "2024 2023 2022 net sales segment Medical Devices Nutritional Products Established Pharmaceutical Products Diagnostic Products total net sales"
+          },
+          "call_id": "call_053edea4d7364dafbf17095df3ad9dde",
+          "result": [
+            {
+              "ref": "2024:245",
+              "file": "1800/abt-20241231.htm",
+              "page": 28,
+              "section": "Item 7",
+              "text": "Results of Operations\nSales\nThe following table details the components of sales growth by reportable segment for the last two years:\nComponents of % Change\nTotal % Change | Price | Volume | Exchange\nTotal Net Sales\n2024 vs. 2023 | 4.6 | 3.5 | 3.7 | (2.6)\n2023 vs. 2022 | (8.1) | 2.6 | (8.7) | (2.0)\nTotal U.S.\n2024 vs. 2023 | 5.6 | 1.9 | 3.7 | —\n2023 vs. 2022 | (14.8) | 1.1 | (15.9) | —\nTotal International\n2024 vs. 2023 | 3.9 | 4.6 | 3.5 | (4.2)\n2023 vs. 2022 | (3.3) | 3.7 | (3.5) | (3.5)\nEstablished Pharmaceutical Products Segment\n2024 vs. 2023 | 2.5 | 8.2 | 1.0 | (6.7)\n2023 vs. 2022 | 3.1 | 6.0 | 4.9 | (7.8)\nNutritional Products Segment\n2024 vs. 2023 | 3.2 | 7.7 | (1.7) | (2.8)\n2023 vs. 2022 | 9.3 | 11.4 | 0.2 | (2.3)\nDiagnostic Products Segment\n2024 vs. 2023 | (6.5) | 1.4 | (5.3) | (2.6)\n2023 vs. 2022 | (39.4) | (0.9) | (37.3) | (1.2)\nMedical Devices Segment\n2024 vs. 2023 | 12.4 | 1.4 | 12.3 | (1.3)\n2023 vs. 2022 | 14.1 | 1.0 | 14.1 | (1.0)"
+            },
+            {
+              "ref": "2024:246",
+              "file": "1800/abt-20241231.htm",
+              "page": 28,
+              "section": "Item 7",
+              "text": "The increase in total net sales in 2024, excluding the impact of foreign exchange, primarily reflects higher sales in the Medical Devices, Established Pharmaceutical Products and Nutritional Products segments, partially offset by a decrease in demand for Abbott’s rapid diagnostic tests to detect COVID-19. Abbott’s COVID-19 testing-related sales totaled $747 million in 2024, $1.6 billion in 2023 and $8.4 billion in 2022. Excluding the impact of COVID-19 testing-related sales, Abbott’s total net sales increased 7.0 percent in 2024. Excluding the impacts of COVID-19 testing-related sales and foreign exchange, Abbott’s total net sales increased 9.6 percent. Abbott’s net sales in 2024 were unfavorably impacted by changes in foreign exchange rates as the relatively stronger U.S. dollar decreased total international sales by 4.2 percent and total sales by 2.6 percent."
+            },
+            {
+              "ref": "2024:247",
+              "file": "1800/abt-20241231.htm",
+              "page": 28,
+              "section": "Item 7",
+              "text": "The decrease in total net sales in 2023 reflects the decline in demand for Abbott’s rapid diagnostic tests to detect COVID-19, partially offset by higher sales in the Medical Devices, Established Pharmaceutical Products and Nutritional Products segments. Excluding the impact of COVID-19 testing-related sales, Abbott’s total net sales increased 9.2 percent in 2023. Excluding the impacts of COVID-19 testing-related sales and foreign exchange, Abbott’s total net sales increased 11.7 percent. Abbott’s net sales in 2023 were unfavorably impacted by changes in foreign exchange rates as the relatively stronger U.S. dollar decreased total international sales by 3.5 percent and total sales by 2.0 percent."
+            },
+            {
+              "ref": "2024:248",
+              "file": "1800/abt-20241231.htm",
+              "page": 29,
+              "section": "Item 7",
+              "text": "The table below provides detail by sales category for the years ended December 31. Percent changes are versus the prior year and are based on unrounded numbers.\n2024 | 2023 | Total Change | Impact of Exchange | Total Change Excl. Exchange\n(dollars in millions)\nEstablished Pharmaceutical Products—\nKey Emerging Markets | $3,858 | $3,807 | 1.3% | (8.2)% | 9.5%\nOther | 1,336 | 1,259 | 6.1 | (2.3) | 8.4\nNutritional Products —\nInternational Pediatric Nutritionals | 1,815 | 1,957 | (7.3) | (3.0) | (4.3)\nU.S. Pediatric Nutritionals | 2,208 | 1,977 | 11.7 | — | 11.7\nInternational Adult Nutritionals | 2,909 | 2,784 | 4.5 | (6.0) | 10.5\nU.S. Adult Nutritionals | 1,481 | 1,436 | 3.2 | — | 3.2\nDiagnostic Products —\nCore Laboratory | 5,235 | 5,159 | 1.5 | (4.1) | 5.6\nMolecular | 521 | 574 | (9.2) | (0.7) | (8.5)\nPoint of Care | 588 | 565 | 4.1 | — | 4.1\nRapid Diagnostics | 2,997 | 3,690 | (18.8) | (1.0) | (17.8)\nMedical Devices —\nRhythm Management | 2,390 | 2,255 | 6.0 | (0.9) | 6.9"
+            },
+            {
+              "ref": "2024:571",
+              "file": "1800/abt-20241231.htm",
+              "page": 76,
+              "section": "Item 8",
+              "text": "________________________________________________________\n(a) | In 2024, 2023 and 2022, foreign exchange unfavorably impacted net sales and operating earnings.\n(b) | 2022 Sales and Operating Earnings for the Diagnostic Products and Medical Devices reportable segments have been updated to reflect the internal transfer of the Acelis Connected Health business from Diagnostic Products to Medical Devices on January 1, 2023."
+            }
+          ],
+          "ok": true,
+          "ms": 41.855
+        },
+        {
+          "number": 3,
+          "tool": "read",
+          "args": {
+            "ref": "2024:248",
+            "radius": 1
+          },
+          "call_id": "call_6aef878557d540c6b1ac721e637f8936",
+          "result": [
+            {
+              "ref": "2024:247",
+              "file": "1800/abt-20241231.htm",
+              "page": 28,
+              "section": "Item 7",
+              "text": "The decrease in total net sales in 2023 reflects the decline in demand for Abbott’s rapid diagnostic tests to detect COVID-19, partially offset by higher sales in the Medical Devices, Established Pharmaceutical Products and Nutritional Products segments. Excluding the impact of COVID-19 testing-related sales, Abbott’s total net sales increased 9.2 percent in 2023. Excluding the impacts of COVID-19 testing-related sales and foreign exchange, Abbott’s total net sales increased 11.7 percent. Abbott’s net sales in 2023 were unfavorably impacted by changes in foreign exchange rates as the relatively stronger U.S. dollar decreased total international sales by 3.5 percent and total sales by 2.0 percent."
+            },
+            {
+              "ref": "2024:248",
+              "file": "1800/abt-20241231.htm",
+              "page": 29,
+              "section": "Item 7",
+              "text": "The table below provides detail by sales category for the years ended December 31. Percent changes are versus the prior year and are based on unrounded numbers.\n2024 | 2023 | Total Change | Impact of Exchange | Total Change Excl. Exchange\n(dollars in millions)\nEstablished Pharmaceutical Products—\nKey Emerging Markets | $3,858 | $3,807 | 1.3% | (8.2)% | 9.5%\nOther | 1,336 | 1,259 | 6.1 | (2.3) | 8.4\nNutritional Products —\nInternational Pediatric Nutritionals | 1,815 | 1,957 | (7.3) | (3.0) | (4.3)\nU.S. Pediatric Nutritionals | 2,208 | 1,977 | 11.7 | — | 11.7\nInternational Adult Nutritionals | 2,909 | 2,784 | 4.5 | (6.0) | 10.5\nU.S. Adult Nutritionals | 1,481 | 1,436 | 3.2 | — | 3.2\nDiagnostic Products —\nCore Laboratory | 5,235 | 5,159 | 1.5 | (4.1) | 5.6\nMolecular | 521 | 574 | (9.2) | (0.7) | (8.5)\nPoint of Care | 588 | 565 | 4.1 | — | 4.1\nRapid Diagnostics | 2,997 | 3,690 | (18.8) | (1.0) | (17.8)\nMedical Devices —\nRhythm Management | 2,390 | 2,255 | 6.0 | (0.9) | 6.9"
+            },
+            {
+              "ref": "2024:249",
+              "file": "1800/abt-20241231.htm",
+              "page": 29,
+              "section": "Item 7",
+              "text": "2024 | 2023 | Total Change | Impact of Exchange | Total Change Excl. Exchange\n(dollars in millions)\nElectrophysiology | 2,467 | 2,195 | 12.3 | (2.1) | 14.4\nHeart Failure | 1,279 | 1,161 | 10.2 | (0.1) | 10.3\nVascular | 2,837 | 2,681 | 5.8 | (0.9) | 6.7\nStructural Heart | 2,246 | 1,944 | 15.5 | (1.5) | 17.0\nNeuromodulation | 962 | 890 | 8.2 | (1.3) | 9.5\nDiabetes Care | 6,805 | 5,761 | 18.1 | (1.6) | 19.7"
+            }
+          ],
+          "ok": true,
+          "ms": 2.348
+        },
+        {
+          "number": 4,
+          "tool": "calculate",
+          "args": {
+            "expressions": [
+              "(2390+2467+1279+2837+2246+962+6805)",
+              "(5235+521+588+2997)",
+              "(1815+2208+2909+1481)",
+              "18986/41934*100",
+              "9341/41934*100",
+              "8413/41934*100",
+              "5194/41934*100"
+            ]
+          },
+          "call_id": "call_ff71a5c8d1584360975680a40b38a094",
+          "result": {
+            "results": [
+              {
+                "expression": "(2390+2467+1279+2837+2246+962+6805)",
+                "value": 18986
+              },
+              {
+                "expression": "(5235+521+588+2997)",
+                "value": 9341
+              },
+              {
+                "expression": "(1815+2208+2909+1481)",
+                "value": 8413
+              },
+              {
+                "expression": "18986/41934*100",
+                "value": 45.27590976296084
+              },
+              {
+                "expression": "9341/41934*100",
+                "value": 22.275480517002908
+              },
+              {
+                "expression": "8413/41934*100",
+                "value": 20.062479133877044
+              },
+              {
+                "expression": "5194/41934*100",
+                "value": 12.386130586159203
+              }
+            ]
+          },
+          "ok": true,
+          "ms": 0.891
+        }
+      ],
+      "usage": {
+        "totalTokens": 17287,
+        "inputTokens": 16967,
+        "cachedInputTokens": 11951,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 320,
+        "reasoningOutputTokens": 28
+      },
+      "model_requests": 5,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28d-2a12-7310-90b4-5539062b19d7",
+      "isolated": true,
+      "turn_ms": 12645,
+      "response": {
+        "answer": "Abbott has four reportable segments. In 2024, Medical Devices led with approximately 45% of sales, followed by Diagnostic Products (22%), Nutritional Products (20%), and Established Pharmaceutical Products (12%). The business is diversified but moderately concentrated in Medical Devices, which is also growing fastest, with 12.4% sales growth in 2024.",
+        "evidence": [
+          1,
+          3,
+          4
+        ]
+      },
+      "finished": "2026-12-23T10:58:22.894+00:00",
+      "seconds": 13.249
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1800-09",
+    "answer": "Abbott has four reportable segments. In 2024, Medical Devices led with approximately 45% of sales, followed by Diagnostic Products (22%), Nutritional Products (20%), and Established Pharmaceutical Products (12%). The business is diversified but moderately concentrated in Medical Devices, which is also growing fastest, with 12.4% sales growth in 2024."
+  }
+}

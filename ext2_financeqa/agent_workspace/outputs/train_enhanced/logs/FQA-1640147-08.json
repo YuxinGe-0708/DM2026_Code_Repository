@@ -1,0 +1,326 @@
+{
+  "task": {
+    "question_id": "FQA-1640147-08",
+    "company_cik": "1640147",
+    "question": "What notable operational changes, acquisitions, or restructuring actions occurred during the year?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:55:44.240+00:00",
+      "input": {
+        "company": "Snowflake Inc.",
+        "cik": "1640147",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20240131",
+          "20250131"
+        ],
+        "question": "What notable operational changes, acquisitions, or restructuring actions occurred during the year?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "acquisitions business combinations restructuring",
+            "year": 2025
+          },
+          "call_id": "call_59c6a9b59a9948f49997cc0c6c9665e2",
+          "result": [
+            {
+              "ref": "2025:527",
+              "file": "1640147/snow-20250131.htm",
+              "page": 58,
+              "section": "Item 7",
+              "text": "The results of operations of this business combination have been included in our consolidated financial statements from the date of acquisition. See Note 7, “Business Combinations,” to our consolidated financial statements included elsewhere in this Annual Report on Form 10-K for details regarding this business combination."
+            },
+            {
+              "ref": "2025:999",
+              "file": "1640147/snow-20250131.htm",
+              "page": 127,
+              "section": "Item 8",
+              "text": "Liability-Classified RSUs—During the fiscal year ended January 31, 2024, in connection with the Samooha business combination as discussed in Note 7, “Business Combinations,” the Company agreed to grant, under the 2020 Plan, RSUs that contain both post-combination service-based and performance-based vesting conditions (Acquisition PRSUs) to eligible existing or future employees, subject to a maximum total number of approximately 1.7 million shares. The post-combination service-based vesting condition for these Acquisition PRSUs is satisfied over four years with a cliff vesting period of one year and continued vesting quarterly thereafter. The performance-based vesting condition is contingent on the achievement of certain performance metric over the twelve-month period ending January 31, 2027. Acquisition PRSUs will vest when both service-based and performance-based conditions are satisfied."
+            },
+            {
+              "ref": "2025:860",
+              "file": "1640147/snow-20250131.htm",
+              "page": 108,
+              "section": "Item 8",
+              "text": "Acquisition-related costs, recorded as general and administrative expenses, associated with each of the fiscal 2025 business combinations were not material during the fiscal year ended January 31, 2025."
+            },
+            {
+              "ref": "2025:893",
+              "file": "1640147/snow-20250131.htm",
+              "page": 112,
+              "section": "Item 8",
+              "text": "Acquisition-related costs, recorded as general and administrative expenses, associated with each of the fiscal 2024 business combinations were not material during the fiscal year ended January 31, 2024."
+            },
+            {
+              "ref": "2025:896",
+              "file": "1640147/snow-20250131.htm",
+              "page": 113,
+              "section": "Item 8",
+              "text": "The pro forma financial information for all periods presented above has been calculated after adjusting the results of operations of Samooha and Neeva to reflect certain business combination effects, including the amortization of the acquired intangible asset, stock-based compensation, income tax impact, and acquisition-related costs incurred by the Company, Samooha, and Neeva as though these business combinations occurred as of February 1, 2022, the beginning of the Company’s fiscal 2023. The historical consolidated financial information in the unaudited pro forma table above has been adjusted in the pro forma combined financial results to give effect to pro forma events that are directly attributable to these business combinations, reasonably estimable, and factually supportable."
+            }
+          ],
+          "ok": true,
+          "ms": 30.95
+        },
+        {
+          "number": 2,
+          "tool": "read",
+          "args": {
+            "ref": "2025:860",
+            "radius": 5
+          },
+          "call_id": "call_36adec2cf04d479c80dcff904ef25521",
+          "result": [
+            {
+              "ref": "2025:855",
+              "file": "1640147/snow-20250131.htm",
+              "page": 108,
+              "section": "Item 8",
+              "text": "The excess of purchase consideration over the preliminary fair values of identifiable net assets acquired was recorded as goodwill, which is not deductible for income tax purposes. The Company believes the goodwill balance associated with this business combination represents the synergies expected from expanded market opportunities when integrating the acquired developed technologies with the Company’s offerings."
+            },
+            {
+              "ref": "2025:856",
+              "file": "1640147/snow-20250131.htm",
+              "page": 108,
+              "section": "Item 8",
+              "text": "From the date of acquisition through January 31, 2025, revenue attributable to Datavolo, included in the Company’s consolidated statements of operations for the fiscal year ended January 31, 2025, was not material. It was impracticable to determine the effect on the Company’s net loss attributable to Datavolo as its operations have been integrated into the Company’s ongoing operations since the date of acquisition."
+            },
+            {
+              "ref": "2025:857",
+              "file": "1640147/snow-20250131.htm",
+              "page": 108,
+              "section": "Item 8",
+              "text": "Other Fiscal 2025 Business Combinations\nDuring the fiscal year ended January 31, 2025, the Company completed acquisitions of two privately-held companies for an aggregate of $19.2 million in cash. The Company has accounted for these transactions as business combinations. As a result of the preliminary allocation of the aggregate purchase consideration, based on the estimated fair values, the Company recorded a total of $4.4 million of a customer relationships intangible asset (to be amortized over an estimated useful life of five years), $4.1 million of developed technology intangible assets (to be amortized over estimated useful lives of five years), $3.5 million of net liabilities acquired, $0.6 million of deferred tax liabilities, and $14.8 million of goodwill, of which $8.3 million is deductible and $6.5 million is not deductible for income tax purposes."
+            },
+            {
+              "ref": "2025:858",
+              "file": "1640147/snow-20250131.htm",
+              "page": 108,
+              "section": "Item 8",
+              "text": "The excess of purchase consideration over the fair values of net tangible and identifiable assets acquired was recorded as goodwill. The Company believes the goodwill balances associated with these business combinations are primarily attributed to the assembled workforce and expected synergies arising from the acquisition."
+            },
+            {
+              "ref": "2025:859",
+              "file": "1640147/snow-20250131.htm",
+              "page": 108,
+              "section": "Item 8",
+              "text": "Revenue and net loss attributable to each of the other fiscal 2025 business combinations, from their respective acquisition dates through January 31, 2025, were included in the Company’s consolidated statements of operations for the fiscal year ended January 31, 2025, and were not material."
+            },
+            {
+              "ref": "2025:860",
+              "file": "1640147/snow-20250131.htm",
+              "page": 108,
+              "section": "Item 8",
+              "text": "Acquisition-related costs, recorded as general and administrative expenses, associated with each of the fiscal 2025 business combinations were not material during the fiscal year ended January 31, 2025."
+            },
+            {
+              "ref": "2025:861",
+              "file": "1640147/snow-20250131.htm",
+              "page": 109,
+              "section": "Item 8",
+              "text": "Unaudited Pro Forma Financial Information\nThe following unaudited pro forma financial information summarizes the combined results of operations of the Company and Datavolo, as if Datavolo had been acquired as of February 1, 2023 (in thousands):"
+            },
+            {
+              "ref": "2025:862",
+              "file": "1640147/snow-20250131.htm",
+              "page": 109,
+              "section": "Item 8",
+              "text": "Pro Forma\nFiscal Year Ended January 31,\n2025 | 2024\n(unaudited)\nRevenue | $3,626,424 | $2,806,489\nNet loss | $(1,324,805) | $(844,814)"
+            },
+            {
+              "ref": "2025:863",
+              "file": "1640147/snow-20250131.htm",
+              "page": 109,
+              "section": "Item 8",
+              "text": "The pro forma financial information for all periods presented above has been calculated after adjusting the results of operations of Datavolo to reflect certain business combination effects, including the amortization of the acquired intangible asset, stock-based compensation, income tax impact, and acquisition-related costs incurred by the Company and Datavolo as though this business combination occurred as of February 1, 2023, the beginning of the Company’s fiscal 2024. The historical consolidated financial information in the unaudited pro forma table above has been adjusted in the pro forma combined financial results to give effect to pro forma events that are directly attributable to this business combination, reasonably estimable, and factually supportable."
+            },
+            {
+              "ref": "2025:864",
+              "file": "1640147/snow-20250131.htm",
+              "page": 109,
+              "section": "Item 8",
+              "text": "The pro forma financial information is for informational purposes only and is not indicative of the results of operations that would have been achieved if this business combination had taken place as of February 1, 2023."
+            },
+            {
+              "ref": "2025:865",
+              "file": "1640147/snow-20250131.htm",
+              "page": 109,
+              "section": "Item 8",
+              "text": "Pro forma financial information for the other fiscal 2025 business combinations has not been presented, as the effects of each were not material to the Company’s consolidated financial statements."
+            }
+          ],
+          "ok": true,
+          "ms": 1.62
+        },
+        {
+          "number": 3,
+          "tool": "search",
+          "args": {
+            "query": "Datavolo purchase consideration acquisition",
+            "year": 2025
+          },
+          "call_id": "call_dbb49ed841644a9c93915d90ad7c6bbd",
+          "result": [
+            {
+              "ref": "2025:525",
+              "file": "1640147/snow-20250131.htm",
+              "page": 58,
+              "section": "Item 7",
+              "text": "Business Combination\nOn November 25, 2024, we acquired all of the outstanding capital stock of Datavolo, Inc. (Datavolo), a privately-held company that built a dataflow infrastructure to support the creation, management, and observability of multimodal data pipelines for enterprise AI. The acquisition date fair value of the preliminary purchase consideration was $106.8 million, which was comprised of 0.5 million shares of our common stock valued at $87.7 million as of the acquisition date and $19.1 million in cash. In addition, we issued to certain of Datavolo’s employees a total of 0.4 million shares of our common stock in exchange for a portion of their Datavolo stock. These shares are subject to vesting agreements pursuant to which the shares will vest over four years, subject to each of these employees’ continued employment with us or our affiliates."
+            },
+            {
+              "ref": "2025:498",
+              "file": "1640147/snow-20250131.htm",
+              "page": 55,
+              "section": "Item 5",
+              "text": "Recent Sales of Unregistered Equity Securities\nOn November 25, 2024, we issued approximately 0.9 million shares of our Class A common stock (Equity Consideration) to certain securityholders of Datavolo, Inc. (Datavolo), pursuant to the terms of an agreement and plan of merger and reorganization (Merger Agreement), dated as of November 19, 2024, as partial consideration for our acquisition of all of the outstanding capital stock and certain other securities of Datavolo. A portion of the Equity Consideration that was issued to continuing Datavolo employees is subject to forfeiture upon the occurrence of certain events. See Note 12, “Equity,” in the notes to our consolidated financial statements included elsewhere in this Annual Report on Form 10-K for further details."
+            },
+            {
+              "ref": "2025:872",
+              "file": "1640147/snow-20250131.htm",
+              "page": 110,
+              "section": "Item 8",
+              "text": "The purchase consideration was allocated to assets acquired and liabilities assumed based on their respective estimated fair values as of the date of acquisition. During the fiscal year ended January 31, 2025, the Company recorded measurement period adjustments which did not have material impacts on goodwill. The allocation of purchase consideration, inclusive of measurement period adjustments, was as follows:"
+            },
+            {
+              "ref": "2025:852",
+              "file": "1640147/snow-20250131.htm",
+              "page": 108,
+              "section": "Item 8",
+              "text": "The following table summarizes the preliminary allocation of purchase consideration to assets acquired and liabilities assumed based on their respective estimated fair values as of the date of acquisition:"
+            },
+            {
+              "ref": "2025:877",
+              "file": "1640147/snow-20250131.htm",
+              "page": 110,
+              "section": "Item 8",
+              "text": "The purchase consideration was allocated to assets acquired and liabilities assumed based on their respective estimated fair values as of the date of acquisition. During each of the fiscal years ended January 31, 2025 and 2024, the Company recorded measurement period adjustments which did not have material impacts on goodwill. The allocation of purchase consideration, inclusive of measurement period adjustments, was as follows:"
+            }
+          ],
+          "ok": true,
+          "ms": 43.067
+        },
+        {
+          "number": 4,
+          "tool": "search",
+          "args": {
+            "query": "restructuring workforce headcount",
+            "year": 2025
+          },
+          "call_id": "call_008b3d1feb16483ab3de0c4e0f617b52",
+          "result": [
+            {
+              "ref": "2025:616",
+              "file": "1640147/snow-20250131.htm",
+              "page": 71,
+              "section": "Item 7",
+              "text": "General and Administrative\nFiscal Year Ended January 31,\n2025 | 2024% Change\n(dollars in thousands)\nGeneral and administrative | $412,262 | $323,008 | 28%\nPercentage of revenue | 12% | 11%\nHeadcount (at period end) | 1,183 | 1,055"
+            },
+            {
+              "ref": "2025:609",
+              "file": "1640147/snow-20250131.htm",
+              "page": 70,
+              "section": "Item 7",
+              "text": "Sales and Marketing\nFiscal Year Ended January 31,\n2025 | 2024% Change\n(dollars in thousands)\nSales and marketing | $1,672,092 | $1,391,747 | 20%\nPercentage of revenue | 46% | 50%\nHeadcount (at period end) | 3,310 | 3,008"
+            },
+            {
+              "ref": "2025:612",
+              "file": "1640147/snow-20250131.htm",
+              "page": 70,
+              "section": "Item 7",
+              "text": "Research and Development\nFiscal Year Ended January 31,\n2025 | 2024% Change\n(dollars in thousands)\nResearch and development | $1,783,379 | $1,287,949 | 38%\nPercentage of revenue | 49% | 46%\nHeadcount (at period end) | 2,257 | 2,002"
+            },
+            {
+              "ref": "2025:603",
+              "file": "1640147/snow-20250131.htm",
+              "page": 69,
+              "section": "Item 7",
+              "text": "Cost of Revenue, Gross Profit (Loss), and Gross Margin\nFiscal Year Ended January 31,\n2025 | 2024% Change\n(dollars in thousands)\nCost of revenue:\nProduct | $992,069 | $701,200 | 41%\nProfessional services and other | 222,604 | 197,358 | 13%\nTotal cost of revenue | $1,214,673 | $898,558 | 35%\nGross profit (loss):\nProduct | $2,470,353 | $1,965,649 | 26%\nProfessional services and other | (58,630) | (57,718) | 2%\nTotal gross profit | $2,411,723 | $1,907,931 | 26%\nGross margin:\nProduct | 71% | 74%\nProfessional services and other | (36%) | (41%)\nTotal gross margin | 67% | 68%\nHeadcount (at period end)\nProduct | 453 | 414\nProfessional services and other | 631 | 525\nTotal headcount | 1,084 | 939"
+            },
+            {
+              "ref": "2025:419",
+              "file": "1640147/snow-20250131.htm",
+              "page": 45,
+              "section": "Item 1A",
+              "text": "•the outcome of current and future tax audits, examinations, or administrative appeals; and\n•the effects of acquisitions, divestitures, and restructurings.\nAny of these developments could adversely affect our results of operations."
+            }
+          ],
+          "ok": true,
+          "ms": 7.597
+        },
+        {
+          "number": 5,
+          "tool": "search",
+          "args": {
+            "query": "fiscal 2025 operational highlights product launches Snowflake Cortex",
+            "year": 2025,
+            "limit": 4
+          },
+          "call_id": "call_de2134df7a2540aaaca19753c11b4cc9",
+          "result": [
+            {
+              "ref": "2025:81",
+              "file": "1640147/snow-20250131.htm",
+              "page": 9,
+              "section": "Item 1",
+              "text": "During the fiscal year ended January 31, 2025, capabilities like Iceberg tables, hybrid tables, notebooks, Internal Marketplace, Universal Search, Document AI, Snowflake Cortex AI, and Snowflake ML became generally available, while capabilities like lineage visualization interface, Snowflake Open Catalog, ML Operations, AI model sharing and model explainability became available in public preview, and are expected to become generally available in the fiscal year ending January 31, 2026."
+            },
+            {
+              "ref": "2025:591",
+              "file": "1640147/snow-20250131.htm",
+              "page": 66,
+              "section": "Item 7",
+              "text": "Fiscal Year Ended January 31,\n2025 | 2024 | 2023\nLess: net loss attributable to noncontrolling interest | (3,572) | (1,893) | (821)\nNet loss attributable to Snowflake Inc. | $(1,285,640) | $(836,097) | $(796,705)"
+            },
+            {
+              "ref": "2025:719",
+              "file": "1640147/snow-20250131.htm",
+              "page": 89,
+              "section": "Item 8",
+              "text": "________________\n(1)For the fiscal years ended January 31, 2025, 2024, and 2023, respectively, approximately 65%, 67%, and 71% of cost of product revenue represented third-party cloud infrastructure expenses incurred in connection with the customers’ use of the Snowflake platform and the deployment and maintenance of the platform on public clouds, including different regional deployments."
+            },
+            {
+              "ref": "2025:606",
+              "file": "1640147/snow-20250131.htm",
+              "page": 69,
+              "section": "Item 7",
+              "text": "Our product gross margin was 71% for the fiscal year ended January 31, 2025, compared to 74% for the prior fiscal year. This decline is primarily attributable to newly launched product capabilities and features that have not yet reached economies of scale. We expect our product gross margin to fluctuate from period to period due to a number of factors, including, but not limited to: (i) fluctuations in the mix and timing of customers’ consumption, which is inherently variable at our customers’ discretion, (ii) our pricing model and discounting practices, (iii) the extent of our investments in new product capabilities, features, and operations, such as investments in AI Technology and performance improvements that may make our platform or the underlying cloud infrastructure more efficient, and (iv) stock-based compensation."
+            }
+          ],
+          "ok": true,
+          "ms": 43.455
+        }
+      ],
+      "usage": {
+        "totalTokens": 19864,
+        "inputTokens": 19586,
+        "cachedInputTokens": 14411,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 278,
+        "reasoningOutputTokens": 15
+      },
+      "model_requests": 6,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28a-f1e8-78c3-8d09-267478ec290c",
+      "isolated": true,
+      "turn_ms": 13093,
+      "response": {
+        "answer": "In fiscal 2025 (ended January 31, 2025), Snowflake acquired Datavolo on November 25 for $106.8 million in preliminary consideration, expanding its multimodal AI data pipeline capabilities. It also acquired two private companies for $19.2 million in cash. Operationally, Snowflake launched Cortex AI, Snowflake ML, Iceberg tables and other capabilities into general availability. No major restructuring was identified in the reviewed disclosures.",
+        "evidence": [
+          2,
+          3,
+          5
+        ]
+      },
+      "finished": "2026-12-23T10:55:57.883+00:00",
+      "seconds": 13.642
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1640147-08",
+    "answer": "In fiscal 2025 (ended January 31, 2025), Snowflake acquired Datavolo on November 25 for $106.8 million in preliminary consideration, expanding its multimodal AI data pipeline capabilities. It also acquired two private companies for $19.2 million in cash. Operationally, Snowflake launched Cortex AI, Snowflake ML, Iceberg tables and other capabilities into general availability. No major restructuring was identified in the reviewed disclosures."
+  }
+}

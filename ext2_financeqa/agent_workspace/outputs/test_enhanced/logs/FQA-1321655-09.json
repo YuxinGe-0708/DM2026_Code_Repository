@@ -1,0 +1,94 @@
+{
+  "task": {
+    "question_id": "FQA-1321655-09",
+    "company_cik": "1321655",
+    "question": "How concentrated is the company’s customer base and why is that a risk?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:57:48.593+00:00",
+      "input": {
+        "company": "Palantir Technologies Inc.",
+        "cik": "1321655",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20241231"
+        ],
+        "question": "How concentrated is the company’s customer base and why is that a risk?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "customer concentration largest customers revenue"
+          },
+          "call_id": "call_45e0364f4a054e588a7d4ad20bf67498",
+          "result": [
+            {
+              "ref": "2024:153",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 14,
+              "section": "Item 1A",
+              "text": "Historically, existing customers have expanded their relationships with us, which has resulted in a limited number of customers accounting for a substantial portion of our revenue. If existing customers do not make subsequent purchases from us or renew their contracts with us, or if our relationships with our largest customers are impaired or terminated, our revenue could decline, and our results of operations would be adversely impacted."
+            },
+            {
+              "ref": "2024:721",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 67,
+              "section": "Item 7",
+              "text": "Our U.S. customers have been a meaningful source of revenue growth for our business. In the year ended December 31, 2024, we generated 66% of our revenue from customers in the United States and the remaining 34% from non-U.S. customers. Revenue from our U.S. customers during the trailing twelve months ended December 31, 2024 was $1.9 billion, which grew 38% from the prior twelve-month period. We expect that U.S. customers will continue to be a source of significant revenue growth for us."
+            },
+            {
+              "ref": "2024:24",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 3,
+              "section": "",
+              "text": "•our ability to increase our number of customers and revenue generated from customers;\n•our expectations regarding the future contribution margin of our existing and future customers;"
+            },
+            {
+              "ref": "2024:813",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 77,
+              "section": "Item 7",
+              "text": "Our deferred revenue and deferred revenue, noncurrent as of December 31, 2024 were $259.6 million and $39.9 million, respectively. Our customer deposits and customer deposits, noncurrent as of December 31, 2024 were $265.3 million and $1.7 million, respectively. Our deferred revenue and deferred revenue, noncurrent as of December 31, 2023 were $246.9 million and $28.0 million, respectively. Our customer deposits and customer deposits, noncurrent as of December 31, 2023 were $209.8 million and $1.5 million, respectively."
+            },
+            {
+              "ref": "2024:155",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 14,
+              "section": "Item 1A",
+              "text": "Our top three customers together accounted for 17% and 18% of our revenue for the years ended December 31, 2024 and 2023, respectively. Our top three customers by revenue for the year ended December 31, 2024, have been with us for an average of nine years as of December 31, 2024. Certain of our customers, including customers that represent a significant portion of our business, have in the past reduced, and others may choose in the future to reduce, their spend with us or terminated their agreements with us, which has reduced our anticipated future payments or revenue from these customers, and which has required us to refund some previously paid amounts to these customers. It is not possible for us to predict the future level of demand from our larger customers for our platforms and applications."
+            }
+          ],
+          "ok": true,
+          "ms": 37.326
+        }
+      ],
+      "usage": {
+        "totalTokens": 3203,
+        "inputTokens": 3081,
+        "cachedInputTokens": 2198,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 122,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 2,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28c-d7dd-7533-9c78-2490e3fd74eb",
+      "isolated": true,
+      "turn_ms": 7017,
+      "response": {
+        "answer": "Palantir’s top three customers accounted for 17% of 2024 revenue, down slightly from 18% in 2023. They had been customers for an average of nine years. This concentration creates risk because reduced spending, nonrenewals or terminations by major customers could materially lower revenue and hurt operating results. Some significant customers have already reduced spending or terminated agreements, requiring refunds.",
+        "evidence": [
+          1
+        ]
+      },
+      "finished": "2026-12-23T10:57:56.211+00:00",
+      "seconds": 7.619
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1321655-09",
+    "answer": "Palantir’s top three customers accounted for 17% of 2024 revenue, down slightly from 18% in 2023. They had been customers for an average of nine years. This concentration creates risk because reduced spending, nonrenewals or terminations by major customers could materially lower revenue and hurt operating results. Some significant customers have already reduced spending or terminated agreements, requiring refunds."
+  }
+}

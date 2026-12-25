@@ -1,0 +1,125 @@
+{
+  "task": {
+    "question_id": "FQA-1321655-02",
+    "company_cik": "1321655",
+    "question": "How are the company's primary revenue sources shifting between government and commercial customers?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:57:37.696+00:00",
+      "input": {
+        "company": "Palantir Technologies Inc.",
+        "cik": "1321655",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20241231"
+        ],
+        "question": "How are the company's primary revenue sources shifting between government and commercial customers?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "government commercial revenue 2024 2023 2022"
+          },
+          "call_id": "call_96750d70ebbd4ca7ab304cfea49fcc82",
+          "result": [
+            {
+              "ref": "2024:1066",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 112,
+              "section": "Item 8",
+              "text": "Palantir Technologies Inc.\nNotes to Consolidated Financial Statements (continued)\nFinancial information for each reportable segment was as follows (in thousands):\nYears Ended December 31,\n2024 | 2023 | 2022\nAmount% | Amount% | Amount%\nContribution:\nGovernment revenue | $1,569,605 | $1,222,215 | $1,071,776\nExpenses attributable to government segment | (621,165) | (497,245) | (451,099)\nGovernment contribution | 948,440 | 60% | 724,970 | 59% | 620,677 | 58%\nCommercial revenue | 1,295,902 | 1,002,797 | 834,095\nExpenses attributable to commercial segment | (524,394) | (482,212) | (419,599)\nCommercial contribution | 771,508 | 60% | 520,585 | 52% | 414,496 | 50%\nTotal contribution | $1,719,948 | 60% | $1,245,555 | 56% | $1,035,173 | 54%"
+            },
+            {
+              "ref": "2024:779",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 74,
+              "section": "Item 7",
+              "text": "Comparison of the Years Ended December 31, 2024 and 2023\nRevenue\nYears Ended December 31, | Change\n2024 | 2023 | Amount%\nRevenue:\nGovernment | $1,569,605 | $1,222,215 | $347,390 | 28%\nCommercial | 1,295,902 | 1,002,797 | 293,105 | 29%\nTotal revenue | $2,865,507 | $2,225,012 | $640,495 | 29%"
+            },
+            {
+              "ref": "2024:971",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 99,
+              "section": "Item 8",
+              "text": "During the years ended December 31, 2024, 2023, and 2022, revenue recognized from Strategic Commercial Contracts was $52.3 million, $87.3 million, and $118.4 million, respectively."
+            },
+            {
+              "ref": "2024:780",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 74,
+              "section": "Item 7",
+              "text": "Revenue increased by $640.5 million, or 29%, for the year ended December 31, 2024 compared to 2023. Revenue from government customers increased by $347.4 million, or 28%, for the year ended December 31, 2024 compared to 2023. Of the increase, $280.7 million was from government customers existing as of December 31, 2023. Revenue from U.S. government customers was $1.2 billion for the year ended December 31, 2024 compared to $921.2 million for the same period in 2023. Revenue from commercial customers increased by $293.1 million, or 29%, for the year ended December 31, 2024 compared to 2023. Of the increase, $190.7 million was from commercial customers existing as of December 31, 2023, including a decrease of $35.0 million of revenue from Strategic Commercial Contracts. Revenue from U.S. commercial customers was $702.3 million for the year ended December 31, 2024 compared to $457.1 million for the same period in 2023, a 54% increase."
+            },
+            {
+              "ref": "2024:716",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 66,
+              "section": "Item 7",
+              "text": "Our Customers\nWe define a customer as an organization from which we have recognized revenue during the trailing twelve-month period. During the period ended December 31, 2024, we had 711 customers, including companies in various commercial sectors and government agencies around the world. During the period ended December 31, 2023, we had 497 customers."
+            }
+          ],
+          "ok": true,
+          "ms": 34.147
+        },
+        {
+          "number": 2,
+          "tool": "calculate",
+          "args": {
+            "expressions": [
+              "1569605/2865507*100",
+              "1222215/2225012*100",
+              "1071776/(1071776+834095)*100"
+            ]
+          },
+          "call_id": "call_24ac3afb03c94f89bbffaab004000833",
+          "result": {
+            "results": [
+              {
+                "expression": "1569605/2865507*100",
+                "value": 54.775821521287504
+              },
+              {
+                "expression": "1222215/2225012*100",
+                "value": 54.93071498041359
+              },
+              {
+                "expression": "1071776/(1071776+834095)*100",
+                "value": 56.23549547687121
+              }
+            ]
+          },
+          "ok": true,
+          "ms": 0.396
+        }
+      ],
+      "usage": {
+        "totalTokens": 5796,
+        "inputTokens": 5591,
+        "cachedInputTokens": 3301,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 205,
+        "reasoningOutputTokens": 7
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28c-ade3-7262-944d-93b064b2c3b7",
+      "isolated": true,
+      "turn_ms": 10064,
+      "response": {
+        "answer": "Palantir is gradually shifting toward commercial customers, although government remains its largest revenue source. In 2024, government revenue rose 28% to $1.57 billion, while commercial revenue rose 29% to $1.30 billion. Government’s revenue share declined from 56.2% in 2022 to 54.8% in 2024, with U.S. commercial revenue growing particularly strongly, up 54% in 2024.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:57:48.588+00:00",
+      "seconds": 10.893
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1321655-02",
+    "answer": "Palantir is gradually shifting toward commercial customers, although government remains its largest revenue source. In 2024, government revenue rose 28% to $1.57 billion, while commercial revenue rose 29% to $1.30 billion. Government’s revenue share declined from 56.2% in 2022 to 54.8% in 2024, with U.S. commercial revenue growing particularly strongly, up 54% in 2024."
+  }
+}

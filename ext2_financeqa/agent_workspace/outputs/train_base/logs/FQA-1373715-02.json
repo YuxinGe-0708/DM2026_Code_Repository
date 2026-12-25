@@ -1,0 +1,190 @@
+{
+  "task": {
+    "question_id": "FQA-1373715-02",
+    "company_cik": "1373715",
+    "question": "Were there any notable accounting matters or adjustments highlighted in the financial statements?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:53:03.729+00:00",
+      "input": {
+        "company": "ServiceNow, Inc.",
+        "cik": "1373715",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20241231"
+        ],
+        "question": "Were there any notable accounting matters or adjustments highlighted in the financial statements?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "critical accounting estimates"
+          },
+          "call_id": "call_e4fe933717184acaab3cbe0336eca049",
+          "result": [
+            {
+              "ref": "2024:344",
+              "file": "1373715/now-20241231.htm",
+              "page": 42,
+              "section": "Item 7",
+              "text": "While our significant accounting policies are more fully described in Note 2 in the notes to our consolidated financial statements included elsewhere in this Annual Report on Form 10-K, we believe that the following accounting policies are critical to the process of making significant judgments and estimates in the preparation of our audited consolidated financial statements."
+            },
+            {
+              "ref": "2024:342",
+              "file": "1373715/now-20241231.htm",
+              "page": 42,
+              "section": "Item 7",
+              "text": "Critical Accounting Policies and Significant Judgments and Estimates\nOur management’s discussion and analysis of financial condition and results of operations is based on our consolidated financial statements, which have been prepared in accordance with GAAP. The preparation of these consolidated financial statements requires us to make estimates and assumptions that affect the reported amounts of assets and liabilities and the disclosure of contingent assets and liabilities at the date of the consolidated financial statements, as well as the reported revenues and expenses during the reporting periods. These items are monitored and analyzed by us for changes in facts and circumstances, and material changes in these estimates could occur in the future."
+            },
+            {
+              "ref": "2024:350",
+              "file": "1373715/now-20241231.htm",
+              "page": 43,
+              "section": "Item 7",
+              "text": "Business Combinations\nThe allocation of the purchase price in a business combination requires management to make significant estimates in determining the fair value of acquired assets and assumed liabilities, especially with respect to intangible assets. The excess of the purchase price in a business combination over the fair value of these tangible and intangible assets acquired and liabilities assumed is recorded as goodwill. Critical estimates in valuing certain intangible assets include, but are not limited to, future expected cash flows, discount rates, revenue growth rates, the time and expense to recreate the assets and profit margin a market participant would receive. These estimates are inherently uncertain and unpredictable and, as a result, actual results may differ from estimates."
+            },
+            {
+              "ref": "2024:507",
+              "file": "1373715/now-20241231.htm",
+              "page": 67,
+              "section": "Item 8",
+              "text": "Business Combinations\nWe allocate the acquisition purchase price to the tangible and intangible assets acquired and liabilities assumed, based on their estimated fair values. The excess of the purchase price over the fair value of these assets acquired and liabilities assumed is recorded as goodwill. Allocation of the purchase price requires significant estimates in determining the fair value of acquired assets and assumed liabilities, especially with respect to intangible assets. Critical estimates include, but are not limited to, future expected cash flows, discount rates, revenue growth rates, the time and expense to recreate the assets and profit margin a market participant would receive. These estimates are inherently uncertain and unpredictable and, as a result, actual results may differ from estimates."
+            },
+            {
+              "ref": "2024:449",
+              "file": "1373715/now-20241231.htm",
+              "page": 58,
+              "section": "Item 8",
+              "text": "Critical Audit Matters\nThe critical audit matter communicated below is a matter arising from the current period audit of the consolidated financial statements that was communicated or required to be communicated to the audit committee and that (i) relates to accounts or disclosures that are material to the consolidated financial statements and (ii) involved our especially challenging, subjective, or complex judgments. The communication of critical audit matters does not alter in any way our opinion on the consolidated financial statements, taken as a whole, and we are not, by communicating the critical audit matter below, providing a separate opinion on the critical audit matter or on the accounts or disclosures to which it relates."
+            }
+          ],
+          "ok": true,
+          "ms": 8.923
+        },
+        {
+          "number": 2,
+          "tool": "read",
+          "args": {
+            "ref": "2024:449",
+            "radius": 2
+          },
+          "call_id": "call_db97387c62df4cb790e148d6e3c89933",
+          "result": [
+            {
+              "ref": "2024:447",
+              "file": "1373715/now-20241231.htm",
+              "page": 57,
+              "section": "Item 8",
+              "text": "company; and (iii) provide reasonable assurance regarding prevention or timely detection of unauthorized acquisition, use, or disposition of the company’s assets that could have a material effect on the financial statements."
+            },
+            {
+              "ref": "2024:448",
+              "file": "1373715/now-20241231.htm",
+              "page": 58,
+              "section": "Item 8",
+              "text": "Because of its inherent limitations, internal control over financial reporting may not prevent or detect misstatements. Also, projections of any evaluation of effectiveness to future periods are subject to the risk that controls may become inadequate because of changes in conditions, or that the degree of compliance with the policies or procedures may deteriorate."
+            },
+            {
+              "ref": "2024:449",
+              "file": "1373715/now-20241231.htm",
+              "page": 58,
+              "section": "Item 8",
+              "text": "Critical Audit Matters\nThe critical audit matter communicated below is a matter arising from the current period audit of the consolidated financial statements that was communicated or required to be communicated to the audit committee and that (i) relates to accounts or disclosures that are material to the consolidated financial statements and (ii) involved our especially challenging, subjective, or complex judgments. The communication of critical audit matters does not alter in any way our opinion on the consolidated financial statements, taken as a whole, and we are not, by communicating the critical audit matter below, providing a separate opinion on the critical audit matter or on the accounts or disclosures to which it relates."
+            },
+            {
+              "ref": "2024:450",
+              "file": "1373715/now-20241231.htm",
+              "page": 58,
+              "section": "Item 8",
+              "text": "Revenue Recognition – Subscription Revenue\nAs described in Note 2 to the consolidated financial statements, subscription revenues are primarily comprised of subscription fees that give customers access to the ordered subscription service, related support and updates, if any, to the subscribed service during the subscription term. The Company recognizes subscription revenues ratably over the contract term beginning on the commencement date of each contract, which is the date the Company makes their services available to their customers. The Company’s contracts with customers typically include a fixed amount of consideration and are generally non-cancellable and without any refund-type provisions. The Company recognized subscription revenues of $10.6 billion for the year ended December 31, 2024."
+            },
+            {
+              "ref": "2024:451",
+              "file": "1373715/now-20241231.htm",
+              "page": 58,
+              "section": "Item 8",
+              "text": "The principal considerations for our determination that performing procedures relating to revenue recognition for subscription revenue is a critical audit matter are a high degree of auditor effort in performing procedures and evaluating audit evidence related to the Company’s subscription revenue recognition."
+            }
+          ],
+          "ok": true,
+          "ms": 1.676
+        },
+        {
+          "number": 3,
+          "tool": "search",
+          "args": {
+            "query": "valuation allowance release deferred tax assets 2024"
+          },
+          "call_id": "call_c5c6d6dbc4be494381989e9f892c73b7",
+          "result": [
+            {
+              "ref": "2024:354",
+              "file": "1373715/now-20241231.htm",
+              "page": 43,
+              "section": "Item 7",
+              "text": "To the extent sufficient positive evidence becomes available, we may release all or a portion of our valuation allowance in one or more future periods. A release of the valuation allowance, if any, would result in the recognition of certain deferred tax assets and a material income tax benefit for the period in which such release is recorded."
+            },
+            {
+              "ref": "2024:410",
+              "file": "1373715/now-20241231.htm",
+              "page": 51,
+              "section": "Item 7",
+              "text": "The income tax benefit was $723 million for the year ended December 31, 2023. The income tax benefit was primarily attributable to the release of the valuation allowance of certain U.S. federal and state deferred tax assets. We regularly assess the need for a valuation allowance against our deferred tax assets. In making that assessment, we consider both positive and negative evidence related to the likelihood of realization of the deferred tax assets to determine, based on the weight of available evidence, whether it is more likely than not that some or all of the deferred tax assets will not be realized. As of June 30, 2023, we achieved cumulative U.S. income during the prior twelve quarters when considering pre-tax income adjusted for permanent differences and other comprehensive losses."
+            },
+            {
+              "ref": "2024:620",
+              "file": "1373715/now-20241231.htm",
+              "page": 85,
+              "section": "Item 8",
+              "text": "The income tax benefit was $723 million for the year ended December 31, 2023. The income tax benefit was primarily attributable to the release of the valuation allowance of certain U.S. federal and state deferred tax assets. We regularly assess the need for a valuation allowance against our deferred tax assets. In making that assessment, we consider both positive and negative evidence related to the likelihood of realization of the deferred tax assets to determine, based on the weight of available evidence, whether it is more likely than not that some or all of the deferred tax assets will not be realized. As of June 30, 2023, we achieved cumulative U.S. income during the prior twelve quarters when considering pre-tax income adjusted for permanent differences and other comprehensive losses."
+            },
+            {
+              "ref": "2024:356",
+              "file": "1373715/now-20241231.htm",
+              "page": 44,
+              "section": "Item 7",
+              "text": "We released $1.05 billion of our valuation allowance during the year ended December 31, 2023. As of December 31, 2024 and 2023, we maintained a valuation allowance of $220 million and $196 million, respectively, against our California deferred tax assets due to the uncertainty regarding realizability of these deferred tax assets as they have not met the “more likely than not” realization criteria, particularly as we expect research and development tax credit generation to exceed our ability to use the credits in future years. We will continue to monitor the need for a valuation allowance against our deferred tax assets on a quarterly basis. Refer to Note 16 “Provision for (Benefit from) Income Taxes,” in the notes to our consolidated financial statements included elsewhere in this Annual Report on Form 10-K for additional information on our valuation allowance."
+            },
+            {
+              "ref": "2024:411",
+              "file": "1373715/now-20241231.htm",
+              "page": 51,
+              "section": "Item 7",
+              "text": "Based on all available positive and negative evidence, having demonstrated sustained profitability which is objective and verifiable, and taking into account anticipated future earnings, we concluded it is more likely than not that our U.S. federal and state deferred tax assets will be realizable, with the exception of California. We released $1.05 billion of our valuation allowance during the year ended December 31, 2023. As of December 31, 2024, we continue to maintain a valuation allowance against our California deferred tax assets due to the uncertainty regarding realizability of these deferred tax assets as they have not met the “more likely than not” realization criteria, particularly as we expect research and development tax credit generation to exceed our ability to use the credits in future years. We will continue to monitor the need for a valuation allowance against our deferred tax assets on a quarterly basis."
+            }
+          ],
+          "ok": true,
+          "ms": 12.634
+        }
+      ],
+      "usage": {
+        "totalTokens": 7655,
+        "inputTokens": 7452,
+        "cachedInputTokens": 3645,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 203,
+        "reasoningOutputTokens": 13
+      },
+      "model_requests": 4,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a288-7f2f-7413-9f06-fa7cef64fb6c",
+      "isolated": true,
+      "turn_ms": 9938,
+      "response": {
+        "answer": "Yes. The most notable adjustment was the $1.05 billion deferred tax valuation allowance release in 2023, which drove much of the $723 million income tax benefit. At December 31, 2024, ServiceNow retained a $220 million allowance against California deferred tax assets, up from $196 million in 2023, reflecting uncertainty over realization. Subscription revenue recognition was also a critical audit matter, with $10.6 billion recognized in 2024.",
+        "evidence": [
+          2,
+          3
+        ]
+      },
+      "finished": "2026-12-23T10:53:14.310+00:00",
+      "seconds": 10.582
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1373715-02",
+    "answer": "Yes. The most notable adjustment was the $1.05 billion deferred tax valuation allowance release in 2023, which drove much of the $723 million income tax benefit. At December 31, 2024, ServiceNow retained a $220 million allowance against California deferred tax assets, up from $196 million in 2023, reflecting uncertainty over realization. Subscription revenue recognition was also a critical audit matter, with $10.6 billion recognized in 2024."
+  }
+}

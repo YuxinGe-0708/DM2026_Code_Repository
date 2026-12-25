@@ -1,0 +1,158 @@
+{
+  "task": {
+    "question_id": "FQA-702165-02",
+    "company_cik": "702165",
+    "question": "Which market risks are most important for Norfolk Southern in the period covered?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:53:19.368+00:00",
+      "input": {
+        "company": "NORFOLK SOUTHERN CORP",
+        "cik": "702165",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20231231",
+          "20241231"
+        ],
+        "question": "Which market risks are most important for Norfolk Southern in the period covered?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "market risk interest rates fuel prices commodity"
+          },
+          "call_id": "call_0a63c62f744748d198baf1a8e46a3c90",
+          "result": [
+            {
+              "ref": "2024:196",
+              "file": "702165/nsc-20241231.htm",
+              "page": 29,
+              "section": "Item 7",
+              "text": "Approximately 95% of our revenue base is covered by contracts that include negotiated fuel surcharges. Fuel surcharge revenues totaled $962 million, $1.2 billion, and $1.6 billion in 2024, 2023, and 2022, respectively. The decline in fuel surcharge revenues in each period was primarily driven by fluctuations in fuel commodity prices."
+            },
+            {
+              "ref": "2024:264",
+              "file": "702165/nsc-20241231.htm",
+              "page": 39,
+              "section": "Item 7",
+              "text": "Market Risks\nWe manage overall exposure to fluctuations in interest rates by issuing both fixed- and floating- rate debt instruments. At December 31, 2024, we have no outstanding debt subject to interest rate fluctuations. Market risk for fixed-rate debt is estimated as the potential increase in fair value resulting from a one-percentage point decrease in interest rates as of December 31, 2024 and amounts to an increase of approximately $1.5 billion to the fair value of our debt at December 31, 2024. We consider it unlikely that interest rate fluctuations applicable to these instruments will result in a material adverse effect on our financial position, results of operations, or liquidity."
+            },
+            {
+              "ref": "2024:38",
+              "file": "702165/nsc-20241231.htm",
+              "page": 6,
+              "section": "Item 1",
+              "text": "FREIGHT RATES – Our predominant pricing mechanisms, private contracts and exempt price quotes, are not subject to regulation. In general, market forces are the primary determinant of rail service prices."
+            },
+            {
+              "ref": "2024:222",
+              "file": "702165/nsc-20241231.htm",
+              "page": 33,
+              "section": "Item 7",
+              "text": "Fuel expense, which includes the cost of locomotive fuel as well as other fuel used in railway operations, decreased in both 2024 and 2023. The decrease in both periods was due to lower locomotive fuel prices (down 15% in 2024 and 20% in 2023), which decreased fuel expense by $159 million and $275 million in 2024 and 2023, respectively. Locomotive fuel consumption was down in 2024 and nearly flat in 2023 compared to prior periods. We consumed 373 million gallons of diesel fuel in 2024, compared with 377 million gallons in 2023 and 376 million gallons in 2022."
+            },
+            {
+              "ref": "2024:117",
+              "file": "702165/nsc-20241231.htm",
+              "page": 16,
+              "section": "Item 1A",
+              "text": "We may be negatively affected by energy prices. Fuel and energy costs have a significant impact on our operations. Volatility in energy prices could have a significant effect on a variety of items including, but not limited to: the economy; demand for transportation services; business related to the energy sector, including crude oil, natural gas, and coal; fuel prices; and, fuel surcharges, each of which could have a material impact on our business and results of operations. In addition, we may also experience a disruption in energy supplies as a result of new or increased regulation, as a result of war or geopolitical conflicts, weather-related events or natural disasters, or other factors beyond our control, which could have a material adverse effect on our business."
+            }
+          ],
+          "ok": true,
+          "ms": 17.621
+        },
+        {
+          "number": 2,
+          "tool": "read",
+          "args": {
+            "ref": "2024:264",
+            "radius": 3
+          },
+          "call_id": "call_fa948732a9904ae5b860db736015503c",
+          "result": [
+            {
+              "ref": "2024:261",
+              "file": "702165/nsc-20241231.htm",
+              "page": 38,
+              "section": "Item 7",
+              "text": "Under current moratorium provisions, neither party was permitted to serve notice to compel a new round of mandatory collective bargaining until November 1, 2024. In the months prior to the opening of the current national bargaining round, we engaged in voluntary local discussions with our labor unions and, as a result, reached local tentative agreements with ten of our thirteen unions. A majority of those tentative agreements were subsequently ratified by union membership and became effective January 1, 2025, foreclosing the parties from serving new notices to compel mandatory bargaining until November 1, 2029."
+            },
+            {
+              "ref": "2024:262",
+              "file": "702165/nsc-20241231.htm",
+              "page": 38,
+              "section": "Item 7",
+              "text": "For those unions with whom we have not yet reached a ratified agreement, the NCCC, on behalf of Norfolk Southern, sent bargaining notices on November 1, 2024, to commence mandatory direct negotiations as prescribed under the RLA. Even if the parties are unable to reach voluntary agreement during this first phase of RLA"
+            },
+            {
+              "ref": "2024:263",
+              "file": "702165/nsc-20241231.htm",
+              "page": 39,
+              "section": "Item 7",
+              "text": "bargaining, self-help (e.g., a strike or other work stoppage) related to this collective-bargaining process remains prohibited by law until a lengthy series of additional procedures mandated by the RLA, including federal mediation, are exhausted."
+            },
+            {
+              "ref": "2024:264",
+              "file": "702165/nsc-20241231.htm",
+              "page": 39,
+              "section": "Item 7",
+              "text": "Market Risks\nWe manage overall exposure to fluctuations in interest rates by issuing both fixed- and floating- rate debt instruments. At December 31, 2024, we have no outstanding debt subject to interest rate fluctuations. Market risk for fixed-rate debt is estimated as the potential increase in fair value resulting from a one-percentage point decrease in interest rates as of December 31, 2024 and amounts to an increase of approximately $1.5 billion to the fair value of our debt at December 31, 2024. We consider it unlikely that interest rate fluctuations applicable to these instruments will result in a material adverse effect on our financial position, results of operations, or liquidity."
+            },
+            {
+              "ref": "2024:265",
+              "file": "702165/nsc-20241231.htm",
+              "page": 39,
+              "section": "Item 7",
+              "text": "New Accounting Pronouncements\nFor a detailed discussion of new accounting pronouncements, see Note 1.\nInflation\nIn preparing financial statements, GAAP requires the use of historical cost that disregards the effects of inflation on the replacement cost of property. As a capital-intensive company, we have most of our capital invested in long-lived assets. The replacement cost of these assets, as well as the related depreciation expense, would be substantially greater than the amounts reported on the basis of historical cost."
+            },
+            {
+              "ref": "2024:266",
+              "file": "702165/nsc-20241231.htm",
+              "page": 39,
+              "section": "Item 7",
+              "text": "FORWARD-LOOKING STATEMENTS\nCertain statements in this report, including in Management’s Discussion and Analysis of Financial Condition and Results of Operations, are “forward-looking statements” within the meaning of the “safe harbor” provisions of the Private Securities Litigation Reform Act of 1995, as amended. These statements relate to future events or our future financial performance and involve known and unknown risks, uncertainties, and other factors that may cause our actual results, levels of activity, performance, or our achievements or those of our industry to be materially different from those expressed or implied by any forward-looking statements. In some cases, forward-looking statements can be identified by terminology such as “may,” “will,” “could,” “would,” “should,” “expect,” “plan,” “anticipate,” “intend,” “believe,” “estimate,” “project,” “consider,” “predict,” “potential,” “feel,” or other comparable terminology."
+            },
+            {
+              "ref": "2024:267",
+              "file": "702165/nsc-20241231.htm",
+              "page": 39,
+              "section": "Item 7",
+              "text": "We have based these forward-looking statements on our current expectations, assumptions, estimates, beliefs, and projections. While we believe these expectations, assumptions, estimates, beliefs, and projections are reasonable, such forward-looking statements are only predictions and involve known and unknown risks and uncertainties, many of which involve factors or circumstances that are beyond our control. The following important"
+            }
+          ],
+          "ok": true,
+          "ms": 1.989
+        }
+      ],
+      "usage": {
+        "totalTokens": 4879,
+        "inputTokens": 4705,
+        "cachedInputTokens": 1481,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 174,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a288-bc45-7fd0-a218-af7921ceee56",
+      "isolated": true,
+      "turn_ms": 8553,
+      "response": {
+        "answer": "Norfolk Southern’s most significant market risks are fuel-price volatility and cyclical freight demand. Fuel surcharges cover approximately 95% of its revenue base, mitigating exposure, but surcharge revenue fell from $1.6 billion in 2022 to $962 million in 2024. Interest-rate risk is less material: at year-end 2024, no outstanding debt was subject to rate fluctuations, although a one-percentage-point rate decline would increase fixed-rate debt’s fair value by approximately $1.5 billion.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:53:28.538+00:00",
+      "seconds": 9.17
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-702165-02",
+    "answer": "Norfolk Southern’s most significant market risks are fuel-price volatility and cyclical freight demand. Fuel surcharges cover approximately 95% of its revenue base, mitigating exposure, but surcharge revenue fell from $1.6 billion in 2022 to $962 million in 2024. Interest-rate risk is less material: at year-end 2024, no outstanding debt was subject to rate fluctuations, although a one-percentage-point rate decline would increase fixed-rate debt’s fair value by approximately $1.5 billion."
+  }
+}

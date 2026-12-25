@@ -1,0 +1,208 @@
+{
+  "task": {
+    "question_id": "FQA-1373715-06",
+    "company_cik": "1373715",
+    "question": "What is the general picture of the company’s debt levels and structure?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:56:18.696+00:00",
+      "input": {
+        "company": "ServiceNow, Inc.",
+        "cik": "1373715",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20241231"
+        ],
+        "question": "What is the general picture of the company’s debt levels and structure?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "debt convertible senior notes outstanding 2024"
+          },
+          "call_id": "call_74702468e9904702a217949ce828516d",
+          "result": [
+            {
+              "ref": "2024:568",
+              "file": "1373715/now-20241231.htm",
+              "page": 77,
+              "section": "Item 8",
+              "text": "2022 Notes, Note Hedge and Warrants\nIn May and June 2017, we issued an aggregate of $782.5 million of 0% convertible senior notes (the “2022 Notes”), which were converted prior to or settled on June 1, 2022, in accordance with their terms."
+            },
+            {
+              "ref": "2024:335",
+              "file": "1373715/now-20241231.htm",
+              "page": 41,
+              "section": "Item 7",
+              "text": "Free cash flow. We define free cash flow, a non-GAAP financial measure, as GAAP net cash provided by operating activities plus cash outflows for legal settlements, repayments of convertible senior notes attributable to debt discount and business combination and other related costs including compensation expense, reduced by purchases of property and equipment. Purchases of property and equipment are otherwise included in cash used in investing activities under GAAP. We believe information regarding free cash flow provides useful information to investors because it is an indicator of the strength and performance of our business operations. However, our calculation of free cash flow may not be comparable to similar measures used by other companies. A calculation of free cash flow is provided below:"
+            },
+            {
+              "ref": "2024:467",
+              "file": "1373715/now-20241231.htm",
+              "page": 62,
+              "section": "Item 8",
+              "text": "Year Ended December 31,\n2024 | 2023 | 2022\nNet cash provided by operating activities | 4,267 | 3,398 | 2,723\nCash flows from investing activities:\nPurchases of property and equipment | (852) | (694) | (550)\nBusiness combinations, net of cash acquired | (113) | (279) | (91)\nPurchases of other intangibles | (40) | (3) | —\nPurchases of investments | (5,031) | (4,634) | (4,038)\nPurchases of non-marketable investments | (181) | (75) | (167)\nSales and maturities of investments | 3,752 | 3,522 | 2,245\nOther | (36) | (4) | 18\nNet cash used in investing activities | (2,501) | (2,167) | (2,583)\nCash flows from financing activities:\nRepayments of convertible senior notes attributable to principal | — | — | (94)\nProceeds from employee stock plans | 237 | 194 | 177\nRepurchases of common stock | (696) | (538) | —"
+            },
+            {
+              "ref": "2024:566",
+              "file": "1373715/now-20241231.htm",
+              "page": 77,
+              "section": "Item 8",
+              "text": "2030 Notes\nIn August 2020, we issued 1.40% fixed rate ten-year notes with an aggregate principal amount of $1.5 billion due on September 1, 2030 (the “2030 Notes”). The 2030 Notes were issued at 99.63% of principal and we incurred $13 million for debt issuance costs. The effective interest rate for the 2030 Notes was 1.53% and included interest payable, amortization of debt issuance cost and amortization of debt discount. Interest is payable semi-annually in arrears on March 1 and September 1 of each year, beginning on March 1, 2021, and the entire outstanding principal amount is due at maturity on September 1, 2030."
+            },
+            {
+              "ref": "2024:564",
+              "file": "1373715/now-20241231.htm",
+              "page": 77,
+              "section": "Item 8",
+              "text": "(11) Debt\nFor the periods ended December 31, 2024 and 2023, the carrying value of our outstanding debt was $1,489 million and $1,488 million, respectively, net of unamortized debt discount and issuance costs of $11 million and $12 million, respectively."
+            }
+          ],
+          "ok": true,
+          "ms": 29.506
+        },
+        {
+          "number": 2,
+          "tool": "annual",
+          "args": {
+            "names": [
+              "cash",
+              "debt_current",
+              "debt_noncurrent",
+              "assets",
+              "interest"
+            ],
+            "years": 2
+          },
+          "call_id": "call_f0e822b31af24de1a331167c42f24f4e",
+          "result": {
+            "cik": "1373715",
+            "company": "ServiceNow, Inc.",
+            "ends": [
+              "2023-12-31",
+              "2024-12-31"
+            ],
+            "point_columns": [
+              "end",
+              "value",
+              "fact_id",
+              "frame",
+              "filing_index_0_based"
+            ],
+            "series": [
+              {
+                "tag": "Assets",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "instant",
+                "points": [
+                  [
+                    "2023-12-31",
+                    17387000000,
+                    1335156,
+                    "CY2023Q4I",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    20383000000,
+                    1335160,
+                    null,
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "CashAndCashEquivalentsAtCarryingValue",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "instant",
+                "points": [
+                  [
+                    "2023-12-31",
+                    1897000000,
+                    1336640,
+                    "CY2023Q4I",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    2304000000,
+                    1336646,
+                    null,
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "ConvertibleLongTermNotesPayable",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "instant",
+                "points": [
+                  [
+                    "2023-12-31",
+                    1488000000,
+                    1337966,
+                    "CY2023Q4I",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    1489000000,
+                    1337970,
+                    null,
+                    0
+                  ]
+                ]
+              }
+            ],
+            "filings_10K": [
+              [
+                "0001373715-25-000010",
+                "2025-01-30"
+              ]
+            ],
+            "warnings": [
+              "No verified rows for ['debt_current', 'interest']. Missing is not zero. Try metrics or 10-K."
+            ],
+            "sql": [
+              "SELECT c.name, c.fiscal_year_end, MAX(f.report_date) FROM companies c JOIN filings f ON c.cik=f.cik WHERE c.cik='1373715' AND f.form='10-K' GROUP BY c.cik",
+              "SELECT id, fact_category, fact_name, unit, fact_value, end_date, frame, filed_date, accession_number FROM financial_facts WHERE cik='1373715' AND form_type='10-K' AND fiscal_period='FY' AND fact_value IS NOT NULL AND COALESCE(dimension_segment,'')='' AND COALESCE(dimension_geography,'')='' AND fact_name COLLATE NOCASE IN ('Assets','CashAndCashEquivalentsAtCarryingValue','ConvertibleDebtNoncurrent','ConvertibleLongTermNotesPayable','DebtCurrent','InterestExpense','InterestExpenseNonoperating','LongTermDebtAndCapitalLeaseObligations','LongTermDebtCurrent','LongTermDebtNoncurrent') ORDER BY fact_category, fact_name, unit, end_date, filed_date DESC"
+            ]
+          },
+          "ok": true,
+          "ms": 21.228
+        }
+      ],
+      "usage": {
+        "totalTokens": 5887,
+        "inputTokens": 5716,
+        "cachedInputTokens": 3249,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 171,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28b-78d9-7b13-bfe1-fe3159d168d8",
+      "isolated": true,
+      "turn_ms": 8398,
+      "response": {
+        "answer": "ServiceNow’s debt is modest and stable: $1.489 billion at December 31, 2024, versus $1.488 billion in 2023. It consists of $1.5 billion principal of fixed-rate 1.40% notes due September 2030, with semiannual interest payments and principal due at maturity. Cash and equivalents of $2.304 billion exceeded debt, indicating a comfortable debt position.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:56:27.723+00:00",
+      "seconds": 9.028
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1373715-06",
+    "answer": "ServiceNow’s debt is modest and stable: $1.489 billion at December 31, 2024, versus $1.488 billion in 2023. It consists of $1.5 billion principal of fixed-rate 1.40% notes due September 2030, with semiannual interest payments and principal due at maturity. Cash and equivalents of $2.304 billion exceeded debt, indicating a comfortable debt position."
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "task": {
+    "question_id": "FQA-702165-05",
+    "company_cik": "702165",
+    "question": "What happened to the company's operating efficiency (railway operating ratio) in the recent period?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:53:27.946+00:00",
+      "input": {
+        "company": "NORFOLK SOUTHERN CORP",
+        "cik": "702165",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20231231",
+          "20241231"
+        ],
+        "question": "What happened to the company's operating efficiency (railway operating ratio) in the recent period?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "railway operating ratio",
+            "year": 2024
+          },
+          "call_id": "call_84aa2c73743347cb9d9edc1b945fa231",
+          "result": [
+            {
+              "ref": "2024:178",
+              "file": "702165/nsc-20241231.htm",
+              "page": 25,
+              "section": "Item 7",
+              "text": "Our operational improvements during the year, while handling 5% higher volumes, helped drive improvements to income from railway operations, diluted earnings per share, and railway operating ratio (a measure of the amount of operating revenues consumed by operating expenses). For the full year, we achieved an operating ratio of 66.4%, and an adjusted operating ratio of 65.8% (see our non-GAAP reconciliations beginning on page K26), both of which improved on a year-over-year basis. We remain committed to being a safe, productive, resilient, and efficient railroad with industry-competitive margins."
+            },
+            {
+              "ref": "2024:30",
+              "file": "702165/nsc-20241231.htm",
+              "page": 5,
+              "section": "Item 1",
+              "text": "The following table sets forth certain statistics relating to our operations for the past five years:\nYears ended December 31,\n2024 | 2023 | 2022 | 2021 | 2020\nRevenue ton miles (billions) | 178 | 176 | 179 | 178 | 164\nRevenue per thousand revenue ton miles | $68.09 | $69.05 | $71.35 | $62.56 | $59.67\nRevenue ton miles (thousands) per railroad employee | 8,846 | 8,719 | 9,513 | 9,694 | 8,191\nRatio of railway operating expenses to railway\noperating revenues (railway operating ratio) | 66.4% | 76.5% | 62.3% | 60.1% | 69.3%"
+            },
+            {
+              "ref": "2024:180",
+              "file": "702165/nsc-20241231.htm",
+              "page": 25,
+              "section": "Item 7",
+              "text": "Income from railway operations, net income and diluted earnings per share increased in 2024 compared to 2023, primarily as a result of lower railway operating expenses. The reduction in our operating expenses includes lower net expenses related to the Eastern Ohio Incident and $433 million of gains on the sale of railway lines. Railway operating revenues were slightly lower as decreased fuel surcharge revenue, an adverse mix of traffic, and decreased pricing were nearly offset by increased volumes. Our railway operating ratio improved to 66.4 percent."
+            },
+            {
+              "ref": "2024:186",
+              "file": "702165/nsc-20241231.htm",
+              "page": 27,
+              "section": "Item 7",
+              "text": "Non-GAAP Reconciliation for 2023\nReported (GAAP) | Eastern Ohio Incident | Adjusted (non-GAAP)\n($ in millions, except per share amounts)\nRailway operating expenses | $9,305 | $(1,116) | $8,189\nIncome from railway operations | $2,851 | $1,116 | $3,967\nNet income | $1,827 | $846 | $2,673\nDiluted earnings per share | $8.02 | $3.72 | $11.74\nRailway operating ratio (percent) | 76.5 | (9.1) | 67.4"
+            },
+            {
+              "ref": "2024:179",
+              "file": "702165/nsc-20241231.htm",
+              "page": 25,
+              "section": "Item 7",
+              "text": "SUMMARIZED RESULTS OF OPERATIONS\n2024 | 2023\n2024 | 2023 | 2022 | vs. 2023 | vs. 2022\n($ in millions, except per share amounts) | (% change)\nRailway operating revenues | $12,123 | $12,156 | $12,745 | —% | (5%)\nRailway operating expenses | $8,052 | $9,305 | $7,936 | (13%) | 17%\nIncome from railway operations | $4,071 | $2,851 | $4,809 | 43% | (41%)\nNet income | $2,622 | $1,827 | $3,270 | 44% | (44%)\nDiluted earnings per share | $11.57 | $8.02 | $13.88 | 44% | (42%)\nRailway operating ratio (percent) | 66.4 | 76.5 | 62.3 | (13%) | 23%"
+            }
+          ],
+          "ok": true,
+          "ms": 7.985
+        }
+      ],
+      "usage": {
+        "totalTokens": 2580,
+        "inputTokens": 2460,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 120,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 2,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a288-dd9f-7983-a931-46264dc9ac26",
+      "isolated": true,
+      "turn_ms": 6556,
+      "response": {
+        "answer": "Operating efficiency improved significantly in 2024. The railway operating ratio fell from 76.5% in 2023 to 66.4% in 2024, a 10.1-percentage-point improvement. Lower Eastern Ohio Incident expenses and $433 million in railway line sale gains contributed. The adjusted 2024 ratio was 65.8%.",
+        "evidence": [
+          1
+        ]
+      },
+      "finished": "2026-12-23T10:53:35.075+00:00",
+      "seconds": 7.129
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-702165-05",
+    "answer": "Operating efficiency improved significantly in 2024. The railway operating ratio fell from 76.5% in 2023 to 66.4% in 2024, a 10.1-percentage-point improvement. Lower Eastern Ohio Incident expenses and $433 million in railway line sale gains contributed. The adjusted 2024 ratio was 65.8%."
+  }
+}

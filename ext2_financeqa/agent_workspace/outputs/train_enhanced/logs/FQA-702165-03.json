@@ -1,0 +1,158 @@
+{
+  "task": {
+    "question_id": "FQA-702165-03",
+    "company_cik": "702165",
+    "question": "What was the overall trend in the company's freight volumes and operating revenue in the most recent year?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:56:28.028+00:00",
+      "input": {
+        "company": "NORFOLK SOUTHERN CORP",
+        "cik": "702165",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20231231",
+          "20241231"
+        ],
+        "question": "What was the overall trend in the company's freight volumes and operating revenue in the most recent year?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "2024 freight volumes operating revenues 2023 units railway"
+          },
+          "call_id": "call_37c1611455fa46c2b455545e425262c8",
+          "result": [
+            {
+              "ref": "2024:180",
+              "file": "702165/nsc-20241231.htm",
+              "page": 25,
+              "section": "Item 7",
+              "text": "Income from railway operations, net income and diluted earnings per share increased in 2024 compared to 2023, primarily as a result of lower railway operating expenses. The reduction in our operating expenses includes lower net expenses related to the Eastern Ohio Incident and $433 million of gains on the sale of railway lines. Railway operating revenues were slightly lower as decreased fuel surcharge revenue, an adverse mix of traffic, and decreased pricing were nearly offset by increased volumes. Our railway operating ratio improved to 66.4 percent."
+            },
+            {
+              "ref": "2024:182",
+              "file": "702165/nsc-20241231.htm",
+              "page": 26,
+              "section": "Item 7",
+              "text": "non-Incident-related railway operating expenses. Railway operating revenues declined 5% due to lower average revenue per unit, the result of lower fuel surcharge revenue and decreased intermodal storage service revenues partially offset by favorable pricing and mix. Additionally, lower volumes contributed to the decline in revenues. Net expenses associated with the Incident for the year 2023 were $1.1 billion. In addition to costs resulting from the Incident, railway operating expenses increased due to inflationary pressures, investments in operational resiliency, and higher service-related costs, offset partially by lower fuel prices. The decline in net income and diluted earnings per share also reflects the absence of a prior year $136 million deferred tax benefit, a result of an enactment of a change in the corporate income tax rate in the Commonwealth of Pennsylvania in 2022. Railway operating ratio deteriorated to 76.5 percent."
+            },
+            {
+              "ref": "2024:190",
+              "file": "702165/nsc-20241231.htm",
+              "page": 28,
+              "section": "Item 7",
+              "text": "DETAILED RESULTS OF OPERATIONS\nRailway Operating Revenues\nThe following tables present a three-year comparison of revenues, volumes (units), and average revenue per unit by commodity group."
+            },
+            {
+              "ref": "2024:189",
+              "file": "702165/nsc-20241231.htm",
+              "page": 27,
+              "section": "Item 7",
+              "text": "In 2023, on a non-GAAP basis excluding the impact of direct costs resulting from the Incident, income from railway operations decreased due to lower railway operating revenues and higher railway operating expenses. Railway operating revenues declined due to decreased fuel surcharge revenue, decreased intermodal storage revenues, and lower volume, partially offset by increased pricing and favorable mix compared to the prior year. Railway operating expenses increased due to inflationary pressures, investments in operational resiliency, and higher service-related costs, partially offset by lower fuel prices."
+            },
+            {
+              "ref": "2024:179",
+              "file": "702165/nsc-20241231.htm",
+              "page": 25,
+              "section": "Item 7",
+              "text": "SUMMARIZED RESULTS OF OPERATIONS\n2024 | 2023\n2024 | 2023 | 2022 | vs. 2023 | vs. 2022\n($ in millions, except per share amounts) | (% change)\nRailway operating revenues | $12,123 | $12,156 | $12,745 | —% | (5%)\nRailway operating expenses | $8,052 | $9,305 | $7,936 | (13%) | 17%\nIncome from railway operations | $4,071 | $2,851 | $4,809 | 43% | (41%)\nNet income | $2,622 | $1,827 | $3,270 | 44% | (44%)\nDiluted earnings per share | $11.57 | $8.02 | $13.88 | 44% | (42%)\nRailway operating ratio (percent) | 66.4 | 76.5 | 62.3 | (13%) | 23%"
+            }
+          ],
+          "ok": true,
+          "ms": 34.564
+        },
+        {
+          "number": 2,
+          "tool": "read",
+          "args": {
+            "ref": "2024:190",
+            "radius": 3
+          },
+          "call_id": "call_115d2cbf8c104a18931205036c5627af",
+          "result": [
+            {
+              "ref": "2024:187",
+              "file": "702165/nsc-20241231.htm",
+              "page": 27,
+              "section": "Item 7",
+              "text": "In the table below, references to 2024 and 2023 results and related comparisons use the adjusted, non-GAAP results from the reconciliations in the tables above.\nAdjusted 2024 (Non-GAAP) | Adjusted 2023 (Non-GAAP) | 2022 | Adjusted 2024 (Non-GAAP) vs. Adjusted 2023 (Non-GAAP) | Adjusted 2023 (Non-GAAP) vs. 2022\n($ in millions, except per share amounts) | (% change)\nRailway operating expenses | $7,977 | $8,189 | $7,936 | (3%) | 3%\nIncome from railway operations | $4,146 | $3,967 | $4,809 | 5% | (18%)\nNet income | $2,684 | $2,673 | $3,270 | —% | (18%)\nDiluted earnings per share | $11.85 | $11.74 | $13.88 | 1% | (15%)\nRailway operating ratio (percent) | 65.8 | 67.4 | 62.3 | (2%) | 8%"
+            },
+            {
+              "ref": "2024:188",
+              "file": "702165/nsc-20241231.htm",
+              "page": 27,
+              "section": "Item 7",
+              "text": "On an adjusted basis, income from railway operations in 2024 increased due to lower adjusted railway operating expenses, with lower fuel prices, decreased costs of purchased services, and lower other expenses contributing significantly to the overall decline, and more than offsetting the decline in revenue. Lower other income-net and higher interest expense on debt contributed to net income and diluted earnings per share that were only up slightly compared to the prior year."
+            },
+            {
+              "ref": "2024:189",
+              "file": "702165/nsc-20241231.htm",
+              "page": 27,
+              "section": "Item 7",
+              "text": "In 2023, on a non-GAAP basis excluding the impact of direct costs resulting from the Incident, income from railway operations decreased due to lower railway operating revenues and higher railway operating expenses. Railway operating revenues declined due to decreased fuel surcharge revenue, decreased intermodal storage revenues, and lower volume, partially offset by increased pricing and favorable mix compared to the prior year. Railway operating expenses increased due to inflationary pressures, investments in operational resiliency, and higher service-related costs, partially offset by lower fuel prices."
+            },
+            {
+              "ref": "2024:190",
+              "file": "702165/nsc-20241231.htm",
+              "page": 28,
+              "section": "Item 7",
+              "text": "DETAILED RESULTS OF OPERATIONS\nRailway Operating Revenues\nThe following tables present a three-year comparison of revenues, volumes (units), and average revenue per unit by commodity group."
+            },
+            {
+              "ref": "2024:191",
+              "file": "702165/nsc-20241231.htm",
+              "page": 28,
+              "section": "Item 7",
+              "text": "Revenues | 2024 | 2023\n2024 | 2023 | 2022 | vs. 2023 | vs. 2022\n($ in millions) | (% change)\nMerchandise:\nAgriculture, forest and consumer products | $2,521 | $2,530 | $2,493 | —% | 1%\nChemicals | 2,123 | 2,054 | 2,148 | 3% | (4%)\nMetals and construction | 1,682 | 1,634 | 1,652 | 3% | (1%)\nAutomotive | 1,144 | 1,135 | 1,038 | 1% | 9%\nMerchandise | 7,470 | 7,353 | 7,331 | 2% | —%\nIntermodal | 3,042 | 3,090 | 3,681 | (2%) | (16%)\nCoal | 1,611 | 1,713 | 1,733 | (6%) | (1%)\nTotal | $12,123 | $12,156 | $12,745 | —% | (5%)"
+            },
+            {
+              "ref": "2024:192",
+              "file": "702165/nsc-20241231.htm",
+              "page": 28,
+              "section": "Item 7",
+              "text": "Units | 2024 | 2023\n2024 | 2023 | 2022 | vs. 2023 | vs. 2022\n(in thousands) | (% change)\nMerchandise:\nAgriculture, forest and consumer products | 741.7 | 734.3 | 723.0 | 1% | 2%\nChemicals | 518.3 | 515.0 | 540.1 | 1% | (5%)\nMetals and construction | 641.6 | 634.1 | 634.6 | 1% | —%\nAutomotive | 362.7 | 361.5 | 339.1 | —% | 7%\nMerchandise | 2,264.3 | 2,244.9 | 2,236.8 | 1% | —%\nIntermodal | 4,107.7 | 3,822.4 | 3,913.1 | 7% | (2%)\nCoal | 684.8 | 677.1 | 684.6 | 1% | (1%)\nTotal | 7,056.8 | 6,744.4 | 6,834.5 | 5% | (1%)"
+            },
+            {
+              "ref": "2024:193",
+              "file": "702165/nsc-20241231.htm",
+              "page": 28,
+              "section": "Item 7",
+              "text": "Revenue per Unit | 2024 | 2023\n2024 | 2023 | 2022 | vs. 2023 | vs. 2022\n($ per unit) | (% change)\nMerchandise:\nAgriculture, forest and consumer products | $3,399 | $3,445 | $3,448 | (1%) | —%\nChemicals | 4,096 | 3,989 | 3,978 | 3% | —%\nMetals and construction | 2,621 | 2,577 | 2,604 | 2% | (1%)\nAutomotive | 3,155 | 3,140 | 3,059 | —% | 3%\nMerchandise | 3,299 | 3,275 | 3,277 | 1% | —%\nIntermodal | 740 | 808 | 941 | (8%) | (14%)\nCoal | 2,352 | 2,530 | 2,532 | (7%) | —%\nTotal | 1,718 | 1,802 | 1,865 | (5%) | (3%)"
+            }
+          ],
+          "ok": true,
+          "ms": 1.975
+        }
+      ],
+      "usage": {
+        "totalTokens": 6966,
+        "inputTokens": 6811,
+        "cachedInputTokens": 3220,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 155,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28b-9d40-7103-808c-a465a3219ba3",
+      "isolated": true,
+      "turn_ms": 8897,
+      "response": {
+        "answer": "In 2024, freight volumes rose 5% to 7.06 million units, driven mainly by 7% intermodal growth. However, railway operating revenue slipped 0.3% to $12.12 billion from $12.16 billion in 2023, as lower fuel surcharges, adverse traffic mix and decreased pricing offset higher volumes. Revenue per unit fell 5%.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:56:37.535+00:00",
+      "seconds": 9.507
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-702165-03",
+    "answer": "In 2024, freight volumes rose 5% to 7.06 million units, driven mainly by 7% intermodal growth. However, railway operating revenue slipped 0.3% to $12.12 billion from $12.16 billion in 2023, as lower fuel surcharges, adverse traffic mix and decreased pricing offset higher volumes. Revenue per unit fell 5%."
+  }
+}

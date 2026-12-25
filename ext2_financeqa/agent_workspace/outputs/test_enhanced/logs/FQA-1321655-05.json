@@ -1,0 +1,120 @@
+{
+  "task": {
+    "question_id": "FQA-1321655-05",
+    "company_cik": "1321655",
+    "question": "What was the trend in the company’s revenue growth?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:57:37.698+00:00",
+      "input": {
+        "company": "Palantir Technologies Inc.",
+        "cik": "1321655",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20241231"
+        ],
+        "question": "What was the trend in the company’s revenue growth?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "total revenue increased 2024 2023 2022"
+          },
+          "call_id": "call_683319deb7d941bf9037784c58277ddf",
+          "result": [
+            {
+              "ref": "2024:1070",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 112,
+              "section": "Item 8",
+              "text": "—————\n(1) No other country represented 10% or more of total revenue for the years ended December 31, 2024, 2023, or 2022."
+            },
+            {
+              "ref": "2024:1069",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 112,
+              "section": "Item 8",
+              "text": "Years Ended December 31,\n2024 | 2023 | 2022\nAmount% | Amount% | Amount%\nRevenue:\nUnited States | $1,900,247 | 66% | $1,378,247 | 62% | $1,161,416 | 61%\nUnited Kingdom | 304,575 | 11% | 235,257 | 11% | 220,942 | 12%\nRest of world (1) | 660,685 | 23% | 611,508 | 27% | 523,513 | 27%\nTotal revenue | $2,865,507 | 100% | $2,225,012 | 100% | $1,905,871 | 100%"
+            },
+            {
+              "ref": "2024:1032",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 107,
+              "section": "Item 8",
+              "text": "Years Ended December 31,\n2024 | 2023 | 2022\nCost of revenue | $69,065 | $35,995 | $44,061\nSales and marketing | 239,121 | 160,645 | 196,301\nResearch and development | 165,065 | 98,064 | 93,871\nGeneral and administrative | 218,387 | 181,199 | 230,565\nTotal stock-based compensation expense | $691,638 | $475,903 | $564,798"
+            },
+            {
+              "ref": "2024:778",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 73,
+              "section": "Item 7",
+              "text": "The following table sets forth the components of our consolidated statements of operations data as a percentage of revenue:\nYears Ended December 31,\n2024 | 2023 | 2022\nRevenue | 100% | 100% | 100%\nCost of revenue | 20 | 19 | 21\nGross margin | 80 | 81 | 79\nOperating expenses:\nSales and marketing | 31 | 34 | 37\nResearch and development | 18 | 18 | 19\nGeneral and administrative | 20 | 24 | 31\nTotal operating expenses | 69 | 76 | 87\nIncome (loss) from operations | 11 | 5 | (8)\nInterest income | 7 | 6 | 1\nOther income (expense), net | (1) | — | (12)\nIncome (loss) before provision for income taxes | 17 | 11 | (19)\nProvision for income taxes | 1 | 1 | 1\nNet income (loss) | 16 | 10 | (20)\nLess: Net income attributable to noncontrolling interests | — | 1 | —\nNet income (loss) attributable to common stockholders | 16% | 9% | (20)%"
+            },
+            {
+              "ref": "2024:779",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 74,
+              "section": "Item 7",
+              "text": "Comparison of the Years Ended December 31, 2024 and 2023\nRevenue\nYears Ended December 31, | Change\n2024 | 2023 | Amount%\nRevenue:\nGovernment | $1,569,605 | $1,222,215 | $347,390 | 28%\nCommercial | 1,295,902 | 1,002,797 | 293,105 | 29%\nTotal revenue | $2,865,507 | $2,225,012 | $640,495 | 29%"
+            }
+          ],
+          "ok": true,
+          "ms": 153.44
+        },
+        {
+          "number": 2,
+          "tool": "calculate",
+          "args": {
+            "expressions": [
+              "(2225012/1905871-1)*100",
+              "(2865507/2225012-1)*100"
+            ]
+          },
+          "call_id": "call_2b100662cfb145beaf33e1d305cd0d46",
+          "result": {
+            "results": [
+              {
+                "expression": "(2225012/1905871-1)*100",
+                "value": 16.745152216493143
+              },
+              {
+                "expression": "(2865507/2225012-1)*100",
+                "value": 28.786136883756132
+              }
+            ]
+          },
+          "ok": true,
+          "ms": 0.442
+        }
+      ],
+      "usage": {
+        "totalTokens": 5703,
+        "inputTokens": 5511,
+        "cachedInputTokens": 3271,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 192,
+        "reasoningOutputTokens": 15
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28c-ae1c-7181-bbc5-9f66cba6594f",
+      "isolated": true,
+      "turn_ms": 8354,
+      "response": {
+        "answer": "Palantir’s revenue growth accelerated in 2024 to 29%, from 17% in 2023. Revenue rose from $1.91 billion in 2022 to $2.23 billion in 2023 and $2.87 billion in 2024. Both government and commercial revenue grew strongly in 2024, by 28% and 29%, respectively.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:57:46.909+00:00",
+      "seconds": 9.211
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1321655-05",
+    "answer": "Palantir’s revenue growth accelerated in 2024 to 29%, from 17% in 2023. Revenue rose from $1.91 billion in 2022 to $2.23 billion in 2023 and $2.87 billion in 2024. Both government and commercial revenue grew strongly in 2024, by 28% and 29%, respectively."
+  }
+}

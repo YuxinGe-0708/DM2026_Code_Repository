@@ -1,0 +1,145 @@
+{
+  "task": {
+    "question_id": "FQA-702165-10",
+    "company_cik": "702165",
+    "question": "How did interest rate or financing risk trend during the period?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:56:39.459+00:00",
+      "input": {
+        "company": "NORFOLK SOUTHERN CORP",
+        "cik": "702165",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20231231",
+          "20241231"
+        ],
+        "question": "How did interest rate or financing risk trend during the period?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "interest rate risk sensitivity debt financing",
+            "year": 2024
+          },
+          "call_id": "call_e090dbff77094fea902e9c374a9f68db",
+          "result": [
+            {
+              "ref": "2024:264",
+              "file": "702165/nsc-20241231.htm",
+              "page": 39,
+              "section": "Item 7",
+              "text": "Market Risks\nWe manage overall exposure to fluctuations in interest rates by issuing both fixed- and floating- rate debt instruments. At December 31, 2024, we have no outstanding debt subject to interest rate fluctuations. Market risk for fixed-rate debt is estimated as the potential increase in fair value resulting from a one-percentage point decrease in interest rates as of December 31, 2024 and amounts to an increase of approximately $1.5 billion to the fair value of our debt at December 31, 2024. We consider it unlikely that interest rate fluctuations applicable to these instruments will result in a material adverse effect on our financial position, results of operations, or liquidity."
+            },
+            {
+              "ref": "2024:385",
+              "file": "702165/nsc-20241231.htm",
+              "page": 64,
+              "section": "Item 8",
+              "text": "10. Debt\nDebt maturities are presented below:\nDecember 31,\n2024 | 2023\n($ in millions)\nNotes and debentures, with weighted-average interest rates as of December 31, 2024:\n4.08% maturing to 2029 | $2,981 | $2,981\n4.33% maturing 2030 to 2034 | 2,883 | 2,883\n4.28% maturing 2037 to 2064 | 10,847 | 10,847\n5.22% maturing 2097 to 2121 | 1,384 | 1,384\nFinance leases | 13 | 17\nDiscounts, premiums, and debt issuance costs | (902) | (933)\nTotal debt | 17,206 | 17,179\nLess current maturities and short-term debt | (555) | (4)\nLong-term debt excluding current maturities and short-term debt | $16,651 | $17,175"
+            },
+            {
+              "ref": "2024:234",
+              "file": "702165/nsc-20241231.htm",
+              "page": 35,
+              "section": "Item 7",
+              "text": "Total | 2025 | 2026 - 2027 | 2028 - 2029 | 2030 and Subsequent\n($ in millions)\nInterest on fixed-rate long-term debt | $19,413 | $776 | $1,472 | $1,383 | $15,782\nLong-term debt principal | 18,108 | 555 | 1,223 | 1,212 | 15,118\nUnconditional purchase obligations | 1,225 | 519 | 455 | 95 | 156\nLong-term advances from Conrail | 534 | — | — | — | 534\nOperating leases | 314 | 89 | 116 | 62 | 47\nAgreements with CRC | 209 | 47 | 94 | 68 | —\nUnrecognized tax benefits* | 82 | — | — | — | 82\nTotal | $39,885 | $1,986 | $3,360 | $2,820 | $31,719"
+            },
+            {
+              "ref": "2024:233",
+              "file": "702165/nsc-20241231.htm",
+              "page": 35,
+              "section": "Item 7",
+              "text": "Contractual obligations at December 31, 2024, including those that may have material cash requirements, include interest on fixed-rate long-term debt, long-term debt (Note 10), unconditional purchase obligations (Note 18), long-term advances from Conrail Inc. (Conrail) (Note 7), operating leases (Note 11), agreements with Consolidated Rail Corporation (CRC) (Note 7), and unrecognized tax benefits (Note 5)."
+            },
+            {
+              "ref": "2024:447",
+              "file": "702165/nsc-20241231.htm",
+              "page": 76,
+              "section": "Item 8",
+              "text": "The assumptions for the LTIP grants for the last three years are shown in the following table:\n2024 | 2023 | 2022\nAverage expected volatility | 28% | 27% | 27%\nAverage risk-free interest rate | 3.93% | 3.54% | 1.80%\nAverage expected option term | 6.7 years | 7.0 years | 6.5 years"
+            }
+          ],
+          "ok": true,
+          "ms": 38.91
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "Market Risks interest rate fluctuations",
+            "year": 2023
+          },
+          "call_id": "call_f417b3a8d25d4eaea037765ae3ac3e08",
+          "result": [
+            {
+              "ref": "2023:251",
+              "file": "702165/nsc-20231231.htm",
+              "page": 37,
+              "section": "Item 7",
+              "text": "Market Risks\nWe manage overall exposure to fluctuations in interest rates by issuing both fixed- and floating- rate debt instruments. At December 31, 2023, we have no outstanding debt subject to interest rate fluctuations. Market risk for fixed-rate debt is estimated as the potential increase in fair value resulting from a one-percentage point decrease in interest rates as of December 31, 2023 and amounts to an increase of approximately $1.7 billion to the fair value of our debt at December 31, 2023. We consider it unlikely that interest rate fluctuations applicable to these instruments will result in a material adverse effect on our financial position, results of operations, or liquidity."
+            },
+            {
+              "ref": "2023:258",
+              "file": "702165/nsc-20231231.htm",
+              "page": 38,
+              "section": "Item 7A",
+              "text": "Item 7A. Quantitative and Qualitative Disclosures About Market Risk\nThe information required by this item is included in Item 7 “Management’s Discussion and Analysis of Financial Condition and Results of Operations” under the heading “Market Risks.”"
+            },
+            {
+              "ref": "2023:422",
+              "file": "702165/nsc-20231231.htm",
+              "page": 72,
+              "section": "Item 8",
+              "text": "The assumptions for the LTIP grants for the last three years are shown in the following table:\n2023 | 2022 | 2021\nAverage expected volatility | 27% | 27% | 26%\nAverage risk-free interest rate | 3.54% | 1.80% | 0.75%\nAverage expected option term | 7.0 years | 6.5 years | 7.5 years"
+            },
+            {
+              "ref": "2023:240",
+              "file": "702165/nsc-20231231.htm",
+              "page": 35,
+              "section": "Item 7",
+              "text": "See Note 17 for more detailed information as it pertains to these contingencies.\nPensions and Other Postretirement Benefits\nAccounting for pensions and other postretirement benefit plans requires us to make several estimates and assumptions (Note 12). These include the expected rate of return from investment of the plans’ assets and the expected retirement age of employees as well as their projected earnings and mortality. In addition, the amounts recorded are affected by changes in the interest rate environment because the associated liabilities are discounted to their present value. We make these estimates based on our historical experience and other information we deem pertinent under the circumstances (for example, expectations of future stock market performance). We utilize an independent actuarial consulting firm’s studies to assist us in selecting appropriate actuarial assumptions and valuing related liabilities."
+            },
+            {
+              "ref": "2023:420",
+              "file": "702165/nsc-20231231.htm",
+              "page": 71,
+              "section": "Item 8",
+              "text": "The fair value of each option awarded was measured on the date of grant using the Black-Scholes valuation model. Expected volatility is based on implied volatility from traded options on, and historical volatility of, Common Stock. Historical data is used to estimate option exercises and employee terminations within the valuation model. Historical exercise data is used to estimate the average expected option term. The average risk-free interest rate is"
+            }
+          ],
+          "ok": true,
+          "ms": 39.096
+        }
+      ],
+      "usage": {
+        "totalTokens": 6369,
+        "inputTokens": 6214,
+        "cachedInputTokens": 3327,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 155,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28b-ca1b-7761-8438-9bc3577caafa",
+      "isolated": true,
+      "turn_ms": 8376,
+      "response": {
+        "answer": "Interest-rate risk eased modestly from 2023 to 2024. Neither year had outstanding debt subject to floating-rate fluctuations. A one-percentage-point rate decrease would increase fixed-rate debt’s fair value by approximately $1.5 billion in 2024 versus $1.7 billion in 2023, indicating lower sensitivity. Total debt remained nearly unchanged at $17.2 billion.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:56:48.611+00:00",
+      "seconds": 9.151
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-702165-10",
+    "answer": "Interest-rate risk eased modestly from 2023 to 2024. Neither year had outstanding debt subject to floating-rate fluctuations. A one-percentage-point rate decrease would increase fixed-rate debt’s fair value by approximately $1.5 billion in 2024 versus $1.7 billion in 2023, indicating lower sensitivity. Total debt remained nearly unchanged at $17.2 billion."
+  }
+}

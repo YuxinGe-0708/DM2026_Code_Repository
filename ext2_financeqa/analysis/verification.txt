@@ -1,0 +1,3 @@
+PASS train_base | questions=37, attempts=37, replayed=82, errors=0, references=75, passages=332, facts=102, tokens=191038, question_s=367.36, wall_s=78.081
+PASS train_enhanced | questions=37, attempts=37, replayed=81, errors=0, references=77, passages=355, facts=86, tokens=266688, question_s=362.179, wall_s=76.129
+PASS test_enhanced | questions=19, attempts=19, replayed=42, errors=0, references=39, passages=163, facts=51, tokens=150277, question_s=201.923, wall_s=45.586

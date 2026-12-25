@@ -1,0 +1,195 @@
+{
+  "task": {
+    "question_id": "FQA-1640147-05",
+    "company_cik": "1640147",
+    "question": "What was the overall trend in the company's revenue growth?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:52:27.150+00:00",
+      "input": {
+        "company": "Snowflake Inc.",
+        "cik": "1640147",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20240131",
+          "20250131"
+        ],
+        "question": "What was the overall trend in the company's revenue growth?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "annual",
+          "args": {
+            "names": [
+              "revenue"
+            ],
+            "years": 3
+          },
+          "call_id": "call_2120f9f215424c92aa8eda231fedc403",
+          "result": {
+            "cik": "1640147",
+            "company": "Snowflake Inc.",
+            "ends": [
+              "2023-01-31",
+              "2024-01-31",
+              "2025-01-31"
+            ],
+            "point_columns": [
+              "end",
+              "value",
+              "fact_id",
+              "frame",
+              "filing_index_0_based"
+            ],
+            "series": [
+              {
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2023-01-31",
+                    2065659000,
+                    2509691,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2024-01-31",
+                    2806489000,
+                    2509703,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2025-01-31",
+                    3626396000,
+                    2509712,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              }
+            ],
+            "filings_10K": [
+              [
+                "0001640147-25-000052",
+                "2025-03-21"
+              ]
+            ],
+            "warnings": [
+              "Contract revenue may exclude other sources. Check total revenue in 10-K."
+            ],
+            "sql": [
+              "SELECT c.name, c.fiscal_year_end, MAX(f.report_date) FROM companies c JOIN filings f ON c.cik=f.cik WHERE c.cik='1640147' AND f.form='10-K' GROUP BY c.cik",
+              "SELECT id, fact_category, fact_name, unit, fact_value, end_date, frame, filed_date, accession_number FROM financial_facts WHERE cik='1640147' AND form_type='10-K' AND fiscal_period='FY' AND fact_value IS NOT NULL AND COALESCE(dimension_segment,'')='' AND COALESCE(dimension_geography,'')='' AND fact_name COLLATE NOCASE IN ('RevenueFromContractWithCustomerExcludingAssessedTax') ORDER BY fact_category, fact_name, unit, end_date, filed_date DESC"
+            ]
+          },
+          "ok": true,
+          "ms": 10.36
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "total revenue 2025 2024 2023"
+          },
+          "call_id": "call_b6b493c2dd754151b14ac33a7aed892f",
+          "result": [
+            {
+              "ref": "2025:598",
+              "file": "1640147/snow-20250131.htm",
+              "page": 68,
+              "section": "Item 7",
+              "text": "Comparison of the Fiscal Years Ended January 31, 2025 and 2024\nRevenue\nFiscal Year Ended January 31,\n2025 | 2024% Change\n(dollars in thousands)\nRevenue:\nProduct | $3,462,422 | $2,666,849 | 30%\nProfessional services and other | 163,974 | 139,640 | 17%\nTotal | $3,626,396 | $2,806,489 | 29%\nPercentage of revenue:\nProduct | 95% | 95%\nProfessional services and other | 5% | 5%\nTotal | 100% | 100%"
+            },
+            {
+              "ref": "2025:809",
+              "file": "1640147/snow-20250131.htm",
+              "page": 100,
+              "section": "Item 8",
+              "text": "3. Revenue, Accounts Receivable, Deferred Revenue, and Remaining Performance Obligations\nDisaggregation of Revenue\nRevenue consists of the following (in thousands):\nFiscal Year Ended January 31,\n2025 | 2024 | 2023\nProduct revenue | $3,462,422 | $2,666,849 | $1,938,783\nProfessional services and other revenue | 163,974 | 139,640 | 126,876\nTotal | $3,626,396 | $2,806,489 | $2,065,659"
+            },
+            {
+              "ref": "2025:596",
+              "file": "1640147/snow-20250131.htm",
+              "page": 67,
+              "section": "Item 7",
+              "text": "________________\n(1)Stock-based compensation included in the table above as a percentage of revenue as follows:\nFiscal Year Ended January 31,\n2025 | 2024 | 2023\nCost of revenue | 4% | 4% | 5%\nSales and marketing | 9 | 11 | 12\nResearch and development | 24 | 23 | 20\nGeneral and administrative | 4 | 4 | 5\nTotal stock-based compensation | 41% | 42% | 42%"
+            },
+            {
+              "ref": "2025:814",
+              "file": "1640147/snow-20250131.htm",
+              "page": 100,
+              "section": "Item 8",
+              "text": "Deferred Revenue\nThe Company recognized $1.8 billion, $1.4 billion, and $974.3 million of revenue for the fiscal years ended January 31, 2025, 2024, and 2023, respectively, from the deferred revenue balances as of January 31, 2024, 2023, and 2022, respectively."
+            },
+            {
+              "ref": "2025:592",
+              "file": "1640147/snow-20250131.htm",
+              "page": 66,
+              "section": "Item 7",
+              "text": "________________\n(1)Includes stock-based compensation as follows (in thousands):\nFiscal Year Ended January 31,\n2025 | 2024 | 2023\nCost of revenue | $142,163 | $123,363 | $106,302\nSales and marketing | 331,807 | 299,657 | 246,811\nResearch and development | 852,027 | 644,928 | 407,524\nGeneral and administrative | 153,317 | 100,067 | 100,896\nTotal stock-based compensation | $1,479,314 | $1,168,015 | $861,533"
+            }
+          ],
+          "ok": true,
+          "ms": 13.399
+        },
+        {
+          "number": 3,
+          "tool": "calculate",
+          "args": {
+            "expressions": [
+              "(2806489/2065659-1)*100",
+              "(3626396/2806489-1)*100"
+            ]
+          },
+          "call_id": "call_e13272dc1aff4aeb948605e611beaeb4",
+          "result": {
+            "results": [
+              {
+                "expression": "(2806489/2065659-1)*100",
+                "value": 35.86409954401961
+              },
+              {
+                "expression": "(3626396/2806489-1)*100",
+                "value": 29.214687818124354
+              }
+            ]
+          },
+          "ok": true,
+          "ms": 0.872
+        }
+      ],
+      "usage": {
+        "totalTokens": 5583,
+        "inputTokens": 5404,
+        "cachedInputTokens": 1784,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 179,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 4,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a287-f12a-73b0-a518-626fce2b66c0",
+      "isolated": true,
+      "turn_ms": 12522,
+      "response": {
+        "answer": "Snowflake’s revenue grew strongly, but growth slowed. Revenue rose from $2.07 billion in FY2023 to $2.81 billion in FY2024 and $3.63 billion in FY2025. Annual growth moderated from 35.9% to 29.2%.",
+        "evidence": [
+          1,
+          2,
+          3
+        ]
+      },
+      "finished": "2026-12-23T10:52:40.576+00:00",
+      "seconds": 13.426
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1640147-05",
+    "answer": "Snowflake’s revenue grew strongly, but growth slowed. Revenue rose from $2.07 billion in FY2023 to $2.81 billion in FY2024 and $3.63 billion in FY2025. Annual growth moderated from 35.9% to 29.2%."
+  }
+}

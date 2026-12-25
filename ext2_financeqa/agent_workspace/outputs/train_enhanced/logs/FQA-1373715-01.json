@@ -1,0 +1,94 @@
+{
+  "task": {
+    "question_id": "FQA-1373715-01",
+    "company_cik": "1373715",
+    "question": "What business-model or financial-reporting risk is highlighted related to subscriptions?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:56:10.990+00:00",
+      "input": {
+        "company": "ServiceNow, Inc.",
+        "cik": "1373715",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20241231"
+        ],
+        "question": "What business-model or financial-reporting risk is highlighted related to subscriptions?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "subscription revenue risk deferred revenue recognize"
+          },
+          "call_id": "call_528883d980c14198a6c9702d4c0b2988",
+          "result": [
+            {
+              "ref": "2024:244",
+              "file": "1373715/now-20241231.htm",
+              "page": 27,
+              "section": "Item 1A",
+              "text": "We generally recognize revenues from customers ratably over the terms of their subscriptions. Net new annual contract value from new subscriptions and expansion contracts entered into during a period can generally be expected to generate revenues for the duration of the subscription term. As a result, a significant portion of the revenues we report in each period are derived from the recognition of deferred revenues relating to subscriptions entered into during previous periods. Consequently, a decrease in new or renewed subscriptions, expansion contracts in any single reporting period will have a limited impact on our revenues for that period, but they will negatively affect our operating results in future periods. Our subscription model also makes it difficult for us to rapidly increase our revenues through additional sales in any period, as revenues from new customers are generally recognized over the applicable subscription term."
+            },
+            {
+              "ref": "2024:132",
+              "file": "1373715/now-20241231.htm",
+              "page": 17,
+              "section": "Item 1A",
+              "text": "•Risks Related to the Financial Performance or Financial Position of Our Business\n•Because we generally recognize revenues from our subscription service over the subscription term, a decrease in new subscriptions or renewals may not be immediately reflected in our operating results."
+            },
+            {
+              "ref": "2024:243",
+              "file": "1373715/now-20241231.htm",
+              "page": 27,
+              "section": "Item 1A",
+              "text": "Risks Related to the Financial Performance or Financial Position of Our Business\nBecause we generally recognize revenues from our subscription service over the subscription term, a decrease in new subscriptions or renewals may not be immediately reflected in our operating results."
+            },
+            {
+              "ref": "2024:450",
+              "file": "1373715/now-20241231.htm",
+              "page": 58,
+              "section": "Item 8",
+              "text": "Revenue Recognition – Subscription Revenue\nAs described in Note 2 to the consolidated financial statements, subscription revenues are primarily comprised of subscription fees that give customers access to the ordered subscription service, related support and updates, if any, to the subscribed service during the subscription term. The Company recognizes subscription revenues ratably over the contract term beginning on the commencement date of each contract, which is the date the Company makes their services available to their customers. The Company’s contracts with customers typically include a fixed amount of consideration and are generally non-cancellable and without any refund-type provisions. The Company recognized subscription revenues of $10.6 billion for the year ended December 31, 2024."
+            },
+            {
+              "ref": "2024:361",
+              "file": "1373715/now-20241231.htm",
+              "page": 44,
+              "section": "Item 7",
+              "text": "Components of Results of Operations\nRevenues\nSubscription revenues. Subscription revenues are primarily comprised of fees that give customers access to the ordered subscription service for both self-hosted offerings and cloud-based subscription offerings, and related standard and enhanced support and updates, if any, to the subscription service during the subscription term. For our cloud-based offerings, we recognize revenue ratably over the subscription term. For self-hosted offerings, a substantial portion of the sales price is recognized upon delivery of the software, which may cause greater variability in our subscription revenues and subscription gross margin. Pricing includes multiple instances, hosting and support services, data backup and disaster recovery services, as well as future updates, when and if available, offered during the subscription term."
+            }
+          ],
+          "ok": true,
+          "ms": 36.669
+        }
+      ],
+      "usage": {
+        "totalTokens": 3215,
+        "inputTokens": 3093,
+        "cachedInputTokens": 2196,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 122,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 2,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28b-5a7b-7bb2-ba7b-1c211e3d77d0",
+      "isolated": true,
+      "turn_ms": 6828,
+      "response": {
+        "answer": "ServiceNow’s subscription model creates a lag between sales performance and reported revenue. Because cloud subscription revenue is generally recognized over the contract term, declining new subscriptions, renewals or expansions may not immediately affect revenue but can weaken future operating results. Conversely, new sales cannot rapidly boost reported revenue. Self-hosted offerings may also introduce greater revenue and gross-margin variability because a substantial portion is recognized upon delivery.",
+        "evidence": [
+          1
+        ]
+      },
+      "finished": "2026-12-23T10:56:18.382+00:00",
+      "seconds": 7.392
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1373715-01",
+    "answer": "ServiceNow’s subscription model creates a lag between sales performance and reported revenue. Because cloud subscription revenue is generally recognized over the contract term, declining new subscriptions, renewals or expansions may not immediately affect revenue but can weaken future operating results. Conversely, new sales cannot rapidly boost reported revenue. Self-hosted offerings may also introduce greater revenue and gross-margin variability because a substantial portion is recognized upon delivery."
+  }
+}

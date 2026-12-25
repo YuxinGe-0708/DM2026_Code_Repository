@@ -1,0 +1,279 @@
+{
+  "task": {
+    "question_id": "FQA-702165-07",
+    "company_cik": "702165",
+    "question": "How did overall profitability margins change and what drove that change?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:53:28.844+00:00",
+      "input": {
+        "company": "NORFOLK SOUTHERN CORP",
+        "cik": "702165",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20231231",
+          "20241231"
+        ],
+        "question": "How did overall profitability margins change and what drove that change?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "annual",
+          "args": {
+            "names": [
+              "revenue",
+              "operating_income",
+              "net_income",
+              "pretax",
+              "operating_ratio"
+            ],
+            "years": 2
+          },
+          "call_id": "call_35856d4deaec48b29fd5cc6b2c5e9752",
+          "result": {
+            "cik": "702165",
+            "company": "NORFOLK SOUTHERN CORP",
+            "ends": [
+              "2023-12-31",
+              "2024-12-31"
+            ],
+            "point_columns": [
+              "end",
+              "value",
+              "fact_id",
+              "frame",
+              "filing_index_0_based"
+            ],
+            "series": [
+              {
+                "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2023-12-31",
+                    2320000000,
+                    850745,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    3329000000,
+                    850754,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "NetIncomeLoss",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2023-12-31",
+                    1827000000,
+                    854469,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    2622000000,
+                    854482,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "OperatingIncomeLoss",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2023-12-31",
+                    2851000000,
+                    855250,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    4071000000,
+                    855259,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2023-12-31",
+                    12156000000,
+                    859727,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    12123000000,
+                    859736,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              }
+            ],
+            "filings_10K": [
+              [
+                "0000702165-25-000008",
+                "2025-02-10"
+              ]
+            ],
+            "warnings": [
+              "No verified rows for ['operating_ratio']. Missing is not zero. Try metrics or 10-K.",
+              "Contract revenue may exclude other sources. Check total revenue in 10-K."
+            ],
+            "sql": [
+              "SELECT c.name, c.fiscal_year_end, MAX(f.report_date) FROM companies c JOIN filings f ON c.cik=f.cik WHERE c.cik='702165' AND f.form='10-K' GROUP BY c.cik",
+              "SELECT id, fact_category, fact_name, unit, fact_value, end_date, frame, filed_date, accession_number FROM financial_facts WHERE cik='702165' AND form_type='10-K' AND fiscal_period='FY' AND fact_value IS NOT NULL AND COALESCE(dimension_segment,'')='' AND COALESCE(dimension_geography,'')='' AND fact_name COLLATE NOCASE IN ('IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest','NetIncomeLoss','OperatingIncomeLoss','RevenueFromContractWithCustomerExcludingAssessedTax','operating_ratio') ORDER BY fact_category, fact_name, unit, end_date, filed_date DESC"
+            ]
+          },
+          "ok": true,
+          "ms": 21.262
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "2024 2023 railway operating ratio operating expenses East Palestine profitability"
+          },
+          "call_id": "call_29494e4844d4450986f80e5336ea20bd",
+          "result": [
+            {
+              "ref": "2024:180",
+              "file": "702165/nsc-20241231.htm",
+              "page": 25,
+              "section": "Item 7",
+              "text": "Income from railway operations, net income and diluted earnings per share increased in 2024 compared to 2023, primarily as a result of lower railway operating expenses. The reduction in our operating expenses includes lower net expenses related to the Eastern Ohio Incident and $433 million of gains on the sale of railway lines. Railway operating revenues were slightly lower as decreased fuel surcharge revenue, an adverse mix of traffic, and decreased pricing were nearly offset by increased volumes. Our railway operating ratio improved to 66.4 percent."
+            },
+            {
+              "ref": "2024:30",
+              "file": "702165/nsc-20241231.htm",
+              "page": 5,
+              "section": "Item 1",
+              "text": "The following table sets forth certain statistics relating to our operations for the past five years:\nYears ended December 31,\n2024 | 2023 | 2022 | 2021 | 2020\nRevenue ton miles (billions) | 178 | 176 | 179 | 178 | 164\nRevenue per thousand revenue ton miles | $68.09 | $69.05 | $71.35 | $62.56 | $59.67\nRevenue ton miles (thousands) per railroad employee | 8,846 | 8,719 | 9,513 | 9,694 | 8,191\nRatio of railway operating expenses to railway\noperating revenues (railway operating ratio) | 66.4% | 76.5% | 62.3% | 60.1% | 69.3%"
+            },
+            {
+              "ref": "2024:179",
+              "file": "702165/nsc-20241231.htm",
+              "page": 25,
+              "section": "Item 7",
+              "text": "SUMMARIZED RESULTS OF OPERATIONS\n2024 | 2023\n2024 | 2023 | 2022 | vs. 2023 | vs. 2022\n($ in millions, except per share amounts) | (% change)\nRailway operating revenues | $12,123 | $12,156 | $12,745 | —% | (5%)\nRailway operating expenses | $8,052 | $9,305 | $7,936 | (13%) | 17%\nIncome from railway operations | $4,071 | $2,851 | $4,809 | 43% | (41%)\nNet income | $2,622 | $1,827 | $3,270 | 44% | (44%)\nDiluted earnings per share | $11.57 | $8.02 | $13.88 | 44% | (42%)\nRailway operating ratio (percent) | 66.4 | 76.5 | 62.3 | (13%) | 23%"
+            },
+            {
+              "ref": "2024:186",
+              "file": "702165/nsc-20241231.htm",
+              "page": 27,
+              "section": "Item 7",
+              "text": "Non-GAAP Reconciliation for 2023\nReported (GAAP) | Eastern Ohio Incident | Adjusted (non-GAAP)\n($ in millions, except per share amounts)\nRailway operating expenses | $9,305 | $(1,116) | $8,189\nIncome from railway operations | $2,851 | $1,116 | $3,967\nNet income | $1,827 | $846 | $2,673\nDiluted earnings per share | $8.02 | $3.72 | $11.74\nRailway operating ratio (percent) | 76.5 | (9.1) | 67.4"
+            },
+            {
+              "ref": "2024:178",
+              "file": "702165/nsc-20241231.htm",
+              "page": 25,
+              "section": "Item 7",
+              "text": "Our operational improvements during the year, while handling 5% higher volumes, helped drive improvements to income from railway operations, diluted earnings per share, and railway operating ratio (a measure of the amount of operating revenues consumed by operating expenses). For the full year, we achieved an operating ratio of 66.4%, and an adjusted operating ratio of 65.8% (see our non-GAAP reconciliations beginning on page K26), both of which improved on a year-over-year basis. We remain committed to being a safe, productive, resilient, and efficient railroad with industry-competitive margins."
+            }
+          ],
+          "ok": true,
+          "ms": 21.539
+        },
+        {
+          "number": 3,
+          "tool": "search",
+          "args": {
+            "query": "Non-GAAP Reconciliation for 2024 railway operating ratio adjusted"
+          },
+          "call_id": "call_0e1068b172734651a68254871399a08c",
+          "result": [
+            {
+              "ref": "2024:186",
+              "file": "702165/nsc-20241231.htm",
+              "page": 27,
+              "section": "Item 7",
+              "text": "Non-GAAP Reconciliation for 2023\nReported (GAAP) | Eastern Ohio Incident | Adjusted (non-GAAP)\n($ in millions, except per share amounts)\nRailway operating expenses | $9,305 | $(1,116) | $8,189\nIncome from railway operations | $2,851 | $1,116 | $3,967\nNet income | $1,827 | $846 | $2,673\nDiluted earnings per share | $8.02 | $3.72 | $11.74\nRailway operating ratio (percent) | 76.5 | (9.1) | 67.4"
+            },
+            {
+              "ref": "2024:187",
+              "file": "702165/nsc-20241231.htm",
+              "page": 27,
+              "section": "Item 7",
+              "text": "In the table below, references to 2024 and 2023 results and related comparisons use the adjusted, non-GAAP results from the reconciliations in the tables above.\nAdjusted 2024 (Non-GAAP) | Adjusted 2023 (Non-GAAP) | 2022 | Adjusted 2024 (Non-GAAP) vs. Adjusted 2023 (Non-GAAP) | Adjusted 2023 (Non-GAAP) vs. 2022\n($ in millions, except per share amounts) | (% change)\nRailway operating expenses | $7,977 | $8,189 | $7,936 | (3%) | 3%\nIncome from railway operations | $4,146 | $3,967 | $4,809 | 5% | (18%)\nNet income | $2,684 | $2,673 | $3,270 | —% | (18%)\nDiluted earnings per share | $11.85 | $11.74 | $13.88 | 1% | (15%)\nRailway operating ratio (percent) | 65.8 | 67.4 | 62.3 | (2%) | 8%"
+            },
+            {
+              "ref": "2024:185",
+              "file": "702165/nsc-20241231.htm",
+              "page": 26,
+              "section": "Item 7",
+              "text": "Non-GAAP Reconciliation for 2024\nReported (GAAP) | Gains on Railway Line Sales | Restructuring and Other Charges | Eastern Ohio Incident | Shareholder Advisory Costs | Deferred Income Tax Adjustment | Adjusted (non-GAAP)\n($ in millions, except per share amounts)\nRailway\noperating | $8,052 | $433 | $(183) | $(325) | $— | $— | $7,977\nexpenses\nIncome from\nrailway | $4,071 | $(433) | $183 | $325 | $— | $— | $4,146\noperations\nNet income | $2,622 | $(327) | $125 | $247 | $44 | $(27) | $2,684\nDiluted earnings | $11.57 | $(1.44) | $0.55 | $1.09 | $0.20 | $(0.12) | $11.85\nper share\nRailway\noperating ratio | 66.4 | 3.6 | (1.5) | (2.7) | — | — | 65.8\n(percent)"
+            },
+            {
+              "ref": "2024:178",
+              "file": "702165/nsc-20241231.htm",
+              "page": 25,
+              "section": "Item 7",
+              "text": "Our operational improvements during the year, while handling 5% higher volumes, helped drive improvements to income from railway operations, diluted earnings per share, and railway operating ratio (a measure of the amount of operating revenues consumed by operating expenses). For the full year, we achieved an operating ratio of 66.4%, and an adjusted operating ratio of 65.8% (see our non-GAAP reconciliations beginning on page K26), both of which improved on a year-over-year basis. We remain committed to being a safe, productive, resilient, and efficient railroad with industry-competitive margins."
+            },
+            {
+              "ref": "2024:30",
+              "file": "702165/nsc-20241231.htm",
+              "page": 5,
+              "section": "Item 1",
+              "text": "The following table sets forth certain statistics relating to our operations for the past five years:\nYears ended December 31,\n2024 | 2023 | 2022 | 2021 | 2020\nRevenue ton miles (billions) | 178 | 176 | 179 | 178 | 164\nRevenue per thousand revenue ton miles | $68.09 | $69.05 | $71.35 | $62.56 | $59.67\nRevenue ton miles (thousands) per railroad employee | 8,846 | 8,719 | 9,513 | 9,694 | 8,191\nRatio of railway operating expenses to railway\noperating revenues (railway operating ratio) | 66.4% | 76.5% | 62.3% | 60.1% | 69.3%"
+            }
+          ],
+          "ok": true,
+          "ms": 20.249
+        }
+      ],
+      "usage": {
+        "totalTokens": 7738,
+        "inputTokens": 7495,
+        "cachedInputTokens": 3388,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 243,
+        "reasoningOutputTokens": 20
+      },
+      "model_requests": 4,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a288-e148-7b31-b332-4403cbb3ed2c",
+      "isolated": true,
+      "turn_ms": 10719,
+      "response": {
+        "answer": "Profitability improved sharply in 2024: the operating margin rose from 23.5% to 33.6%, while net income increased 44% to $2.62 billion. Lower Eastern Ohio incident expenses and $433 million in railway-line sale gains drove much of the improvement, alongside operational efficiencies. Excluding unusual items, the operating margin rose more modestly, from 32.6% to 34.2%, and adjusted net income was nearly flat at $2.68 billion.",
+        "evidence": [
+          2,
+          3
+        ]
+      },
+      "finished": "2026-12-23T10:53:40.159+00:00",
+      "seconds": 11.315
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-702165-07",
+    "answer": "Profitability improved sharply in 2024: the operating margin rose from 23.5% to 33.6%, while net income increased 44% to $2.62 billion. Lower Eastern Ohio incident expenses and $433 million in railway-line sale gains drove much of the improvement, alongside operational efficiencies. Excluding unusual items, the operating margin rose more modestly, from 32.6% to 34.2%, and adjusted net income was nearly flat at $2.68 billion."
+  }
+}

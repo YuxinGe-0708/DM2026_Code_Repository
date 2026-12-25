@@ -1,0 +1,102 @@
+{
+  "task": {
+    "question_id": "FQA-1800-05",
+    "company_cik": "1800",
+    "question": "What risks does Abbott highlight related to acquisitions, dispositions, or strategic alliances?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:58:00.011+00:00",
+      "input": {
+        "company": "ABBOTT LABORATORIES",
+        "cik": "1800",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20241231"
+        ],
+        "question": "What risks does Abbott highlight related to acquisitions, dispositions, or strategic alliances?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "acquisitions dispositions strategic alliances risks",
+            "limit": 6
+          },
+          "call_id": "call_80e30e8a63d843efb43ea67029495949",
+          "result": [
+            {
+              "ref": "2024:92",
+              "file": "1800/abt-20241231.htm",
+              "page": 11,
+              "section": "Item 1A",
+              "text": "From time to time, Abbott pursues acquisitions, licensing arrangements, and strategic alliances, or may dispose of or spin-off some of its businesses, as part of its business strategy. Abbott may not complete these transactions in a timely manner, on a cost-effective basis, or at all, and may not realize the expected benefits. If Abbott is successful in making an acquisition, the products and technologies that are acquired may not be successful or may require significantly greater resources and investments than originally anticipated. Abbott may not be able to integrate acquisitions successfully into its existing business or transition disposed businesses efficiently, and could incur or assume significant debt and unknown or contingent liabilities."
+            },
+            {
+              "ref": "2024:602",
+              "file": "1800/abt-20241231.htm",
+              "page": 81,
+              "section": "Item 8",
+              "text": "and (3) provide reasonable assurance regarding prevention or timely detection of unauthorized acquisition, use, or disposition of the company’s assets that could have a material effect on the financial statements."
+            },
+            {
+              "ref": "2024:93",
+              "file": "1800/abt-20241231.htm",
+              "page": 11,
+              "section": "Item 1A",
+              "text": "Abbott could also experience negative effects on its reported results of operations from acquisition or disposition-related charges, amortization of expenses related to intangibles and charges for impairment of long-lived assets. These effects could cause a deterioration of Abbott’s credit rating, result in increased borrowing costs and interest expense, and decrease liquidity."
+            },
+            {
+              "ref": "2024:365",
+              "file": "1800/abt-20241231.htm",
+              "page": 45,
+              "section": "Item 8",
+              "text": "Acquisitions of businesses and technologies, net of cash acquired | — | (877) | —\nProceeds from business dispositions | 1 | 40 | 48\nPurchases of investment securities | (169) | (159) | (185)\nProceeds from sales of investment securities | 28 | 43 | 152\nOther | 9 | 22 | 22\nNet Cash From (Used in) Investing Activities | (2,338) | (3,133) | (1,740)\nCash Flow From (Used in) Financing Activities:\nProceeds from issuance of (repayments of) short-term debt, net and other | (100) | 21 | 47\nProceeds from issuance of long-term debt and debt with maturities over 3 months | 223 | 2 | 7\nRepayments of long-term debt and debt with maturities over 3 months | (660) | (2,498) | (753)\nPurchases of common shares | (1,295) | (1,227) | (3,795)\nProceeds from stock options exercised | 264 | 167 | 167\nDividends paid | (3,836) | (3,556) | (3,309)"
+            },
+            {
+              "ref": "2024:241",
+              "file": "1800/abt-20241231.htm",
+              "page": 27,
+              "section": "Item 7",
+              "text": "Valuation of Intangible Assets — Abbott has acquired and continues to acquire significant intangible assets that Abbott records at fair value at the acquisition date. Transactions involving the purchase or sale of intangible assets occur with some frequency between companies in the health care field and valuations are usually based on a discounted cash flow analysis. The discounted cash flow model requires assumptions about the timing and amount of future net cash flows, risk, cost of capital, terminal values and market participants. Each of these factors can significantly affect the value of the intangible asset. Abbott engages independent valuation experts who review Abbott’s critical assumptions and calculations for acquisitions of significant intangibles. Abbott reviews definite-lived intangible assets for impairment each quarter. An undiscounted net cash flows approach is used to test for impairment."
+            },
+            {
+              "ref": "2024:337",
+              "file": "1800/abt-20241231.htm",
+              "page": 38,
+              "section": "Item 7",
+              "text": "Business Acquisitions\nOn September 22, 2023, Abbott completed the acquisition of Bigfoot, which furthers Abbott's efforts to develop connected solutions for making diabetes management more personal and precise. The purchase price, the final allocation of acquired assets and liabilities, and the revenue and net income contributed by Bigfoot since the date of acquisition are not material to Abbott's consolidated financial statements."
+            }
+          ],
+          "ok": true,
+          "ms": 24.223
+        }
+      ],
+      "usage": {
+        "totalTokens": 3458,
+        "inputTokens": 3327,
+        "cachedInputTokens": 1174,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 131,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 2,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28d-047c-7880-83c8-ee66bb5e45b1",
+      "isolated": true,
+      "turn_ms": 6903,
+      "response": {
+        "answer": "Abbott warns that acquisitions, licensing arrangements, strategic alliances and divestitures may be delayed, fail or cost more than expected, without delivering anticipated benefits. Acquired products may underperform, integration or divestiture transitions may be unsuccessful, and Abbott could assume significant debt or unknown liabilities. Related charges, intangible amortization and impairments could hurt reported earnings, weaken credit ratings, raise borrowing costs and reduce liquidity.",
+        "evidence": [
+          1
+        ]
+      },
+      "finished": "2026-12-23T10:58:07.532+00:00",
+      "seconds": 7.521
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1800-05",
+    "answer": "Abbott warns that acquisitions, licensing arrangements, strategic alliances and divestitures may be delayed, fail or cost more than expected, without delivering anticipated benefits. Acquired products may underperform, integration or divestiture transitions may be unsuccessful, and Abbott could assume significant debt or unknown liabilities. Related charges, intangible amortization and impairments could hurt reported earnings, weaken credit ratings, raise borrowing costs and reduce liquidity."
+  }
+}

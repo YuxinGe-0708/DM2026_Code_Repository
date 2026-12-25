@@ -1,0 +1,145 @@
+{
+  "task": {
+    "question_id": "FQA-1682852-06",
+    "company_cik": "1682852",
+    "question": "How have commercial dynamics and market share evolved for the company's vaccines?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:52:51.861+00:00",
+      "input": {
+        "company": "Moderna, Inc.",
+        "cik": "1682852",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20231231",
+          "20241231"
+        ],
+        "question": "How have commercial dynamics and market share evolved for the company's vaccines?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "vaccine market share commercial sales 2024",
+            "year": 2024
+          },
+          "call_id": "call_e8e613566efa4fd1a6f42a64178b75e0",
+          "result": [
+            {
+              "ref": "2024:425",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 45,
+              "section": "Item 1A",
+              "text": "We have experienced commercial challenges and are likely to experience additional challenges in the future.\nWe face risks and uncertainties related to successfully commercializing our products. For example, in 2024, we faced commercial challenges that led to lower-than-expected sales and required us to adapt our business strategy. We experienced difficulties maintaining our COVID vaccine market share and gaining market share in the U.S. for our RSV vaccine, where we were third to market. Moving forward, we may need to dedicate greater resources to our commercial efforts than we anticipate, and we may not realize a return on this investment. Additionally, we may be unsuccessful in accurately anticipating future rates of return for our products, which may adversely impact our accounting estimates."
+            },
+            {
+              "ref": "2024:428",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 45,
+              "section": "Item 1A",
+              "text": "We compete with well-established, larger pharmaceutical companies for sales of our products, including against Pfizer and Sanofi for sales of our COVID vaccine and Pfizer and GSK for our RSV vaccine. These competitors (and others against whom we may compete now or in the future) have greater resources and experience than us across all stages of drug development and commercialization. For example, in 2024, our share of the COVID vaccine market declined due in part to increased commercial competition. Additionally, we faced continued exclusion from many European markets by a pandemic-era competitor contract with the European Commission. For RSV vaccines, we entered a market already occupied by two larger competitors and may continue to face difficulties achieving market share."
+            },
+            {
+              "ref": "2024:59",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 6,
+              "section": "Item 1",
+              "text": "Our first commercial product, Spikevax (our COVID vaccine), has helped hundreds of millions of people worldwide combat COVID-19. SARS-CoV-2, the virus that causes COVID-19, continues to evolve, and in 2023, the COVID vaccine market shifted from a pandemic to an endemic, seasonal commercial market. In 2024, we became a multi-product company with the approval of our second commercial product, mRESVIA, our mRNA respiratory syncytial virus (RSV) vaccine for older adults. In 2024, we achieved net product sales of $3.1 billion, largely from sales of Spikevax."
+            },
+            {
+              "ref": "2024:1066",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 115,
+              "section": "Item 8",
+              "text": "As of December 31, 2024, we have two commercial products authorized for use, our COVID vaccine and our RSV vaccine. The RSV vaccine was approved by the FDA in May 2024 for adults aged 60 years and older and we commenced sales of our RSV vaccine in the third quarter of 2024. As of December 31, 2023 and 2022, our COVID vaccine was our only commercial product authorized for use."
+            },
+            {
+              "ref": "2024:1069",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 115,
+              "section": "Item 8",
+              "text": "In the third quarter of 2023, we commenced sales of our COVID vaccine to the U.S. commercial market, in addition to continuing sales to foreign governments and international organizations. We also commenced sales of our RSV vaccine in the third quarter of 2024. In the U.S., our COVID and RSV vaccines are sold primarily to wholesalers and distributors, and to a lesser extent, directly to retailers and healthcare providers. Wholesalers and distributors typically do not make upfront payments to us."
+            }
+          ],
+          "ok": true,
+          "ms": 15.882
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "net product sales 2024 2023 2022 RSV sales",
+            "limit": 5
+          },
+          "call_id": "call_f259d11784c4407f9a744520cdee142c",
+          "result": [
+            {
+              "ref": "2024:865",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 86,
+              "section": "Item 7",
+              "text": "Net product sales by product were as follows (in millions):\nYears Ended December 31,\n2024 | 2023 | 2022\nCOVID | $3,084 | $6,671 | $18,435\nRSV | 25 | — | —\nTotal | $3,109 | $6,671 | $18,435"
+            },
+            {
+              "ref": "2024:1065",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 115,
+              "section": "Item 8",
+              "text": "Net product sales by product were as follows (in millions):\nYears Ended December 31,\n2024 | 2023 | 2022\nCOVID | $3,084 | $6,671 | $18,435\nRSV | 25 | — | —\nTotal | $3,109 | $6,671 | $18,435"
+            },
+            {
+              "ref": "2024:845",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 83,
+              "section": "Item 7",
+              "text": "Net Product Sales and Net (Loss) Earnings Per Share\nFor the year ended December 31, 2024, we recognized net product sales of $3.1 billion from sales of our COVID and RSV vaccines, compared to $6.7 billion and $18.4 billion for the years ended December 31, 2023 and 2022, respectively. Loss per share was $(9.28) for the year ended December 31, 2024, compared to (loss) earnings per share of $(12.33) and $20.12 for the years ended December 31, 2023 and 2022, respectively."
+            },
+            {
+              "ref": "2024:1066",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 115,
+              "section": "Item 8",
+              "text": "As of December 31, 2024, we have two commercial products authorized for use, our COVID vaccine and our RSV vaccine. The RSV vaccine was approved by the FDA in May 2024 for adults aged 60 years and older and we commenced sales of our RSV vaccine in the third quarter of 2024. As of December 31, 2023 and 2022, our COVID vaccine was our only commercial product authorized for use."
+            },
+            {
+              "ref": "2024:659",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 64,
+              "section": "Item 1A",
+              "text": "We incurred net losses of $3.6 billion and $4.7 billion in 2024 and 2023, respectively, and other than in 2022 and 2021, we have incurred net losses in each year since our inception. Currently, our COVID and RSV vaccines are our only commercial products and our RSV sales have been minimal. While preparations are underway for additional potential product launches, the ultimate occurrence and timing of these launches is uncertain. Our ability to generate revenue and achieve profitability depends on our ability to successfully develop and obtain the regulatory approvals necessary to commercialize our products."
+            }
+          ],
+          "ok": true,
+          "ms": 23.233
+        }
+      ],
+      "usage": {
+        "totalTokens": 4756,
+        "inputTokens": 4574,
+        "cachedInputTokens": 1556,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 182,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a288-50db-74e3-8f53-d638f50b9f9d",
+      "isolated": true,
+      "turn_ms": 8815,
+      "response": {
+        "answer": "Moderna’s vaccine business shifted from pandemic demand to a competitive seasonal market. COVID vaccine market share declined in 2024 amid increased competition and restricted access to many European markets. COVID sales fell from $18.4 billion in 2022 to $6.7 billion in 2023 and $3.1 billion in 2024. Its new RSV vaccine, mRESVIA, entered behind two established competitors and generated just $25 million in 2024.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:53:01.290+00:00",
+      "seconds": 9.429
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1682852-06",
+    "answer": "Moderna’s vaccine business shifted from pandemic demand to a competitive seasonal market. COVID vaccine market share declined in 2024 amid increased competition and restricted access to many European markets. COVID sales fell from $18.4 billion in 2022 to $6.7 billion in 2023 and $3.1 billion in 2024. Its new RSV vaccine, mRESVIA, entered behind two established competitors and generated just $25 million in 2024."
+  }
+}

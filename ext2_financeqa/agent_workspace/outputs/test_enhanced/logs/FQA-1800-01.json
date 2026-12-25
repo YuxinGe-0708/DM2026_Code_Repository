@@ -1,0 +1,94 @@
+{
+  "task": {
+    "question_id": "FQA-1800-01",
+    "company_cik": "1800",
+    "question": "How have global supply chain disruptions been described as affecting Abbott's operations recently?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:57:56.214+00:00",
+      "input": {
+        "company": "ABBOTT LABORATORIES",
+        "cik": "1800",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20241231"
+        ],
+        "question": "How have global supply chain disruptions been described as affecting Abbott's operations recently?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "global supply chain disruptions"
+          },
+          "call_id": "call_ce1e110f920343c29d698cc1678a0f48",
+          "result": [
+            {
+              "ref": "2024:90",
+              "file": "1800/abt-20241231.htm",
+              "page": 11,
+              "section": "Item 1A",
+              "text": "Business and Operational Risks\nDisruptions to Abbott’s global supply chain, which is large and complex, could negatively affect Abbott’s results of operations.\nAbbott’s operations and performance depend on its ability to manage its large and complex global supply chain. While Abbott has taken and will continue to take actions to mitigate the risks of disruptions to its global supply chain, disruptions to it could negatively affect Abbott's results of operations. For example, the COVID-19 pandemic and macroeconomic conditions such as inflationary pressures and labor shortages contributed to global supply chain challenges in the early part of the decade, which adversely impacted the cost and availability of certain raw materials, supplies, and services."
+            },
+            {
+              "ref": "2024:142",
+              "file": "1800/abt-20241231.htm",
+              "page": 16,
+              "section": "Item 1A",
+              "text": "The international nature of Abbott’s business subjects it to additional business risks that may cause its revenue and profitability to decline.\nAbbott’s business is subject to risks associated with managing a global supply chain and doing business internationally. Sales outside of the United States in 2024 made up approximately 61 percent of Abbott’s net sales. Additional risks associated with Abbott’s international operations include:"
+            },
+            {
+              "ref": "2024:139",
+              "file": "1800/abt-20241231.htm",
+              "page": 15,
+              "section": "Item 1A",
+              "text": "As a global healthcare company, public health crises, such as the widespread outbreaks of infectious diseases, may negatively impact certain Abbott's operations. Health concerns and significant changes in political or economic conditions caused by such outbreaks can cause, and during the COVID-19 pandemic caused, significant reductions in demand for certain products, increased difficulty in serving customers, disruptions to manufacturing and supply chains, and negative effects on certain of Abbott’s operations as well as the operations of its suppliers, distributors and other third-party partners. Furthermore, such widespread outbreaks may impact, and during the COVID-19 pandemic impacted, the broader"
+            },
+            {
+              "ref": "2024:105",
+              "file": "1800/abt-20241231.htm",
+              "page": 12,
+              "section": "Item 1A",
+              "text": "The manufacture of many of Abbott’s products is a highly exacting and complex process, due in part to strict regulatory requirements. Problems may arise during manufacturing for a variety of reasons, including equipment malfunction, failure to follow specific protocols and procedures, problems with raw materials or the global supply chain, failure to meet product specifications, cybersecurity incidents, natural disasters, and environmental factors. In addition, single suppliers are currently used for certain products and materials. If problems arise during the production of a lot or batch of product, those products may have to be discarded. If problems are not discovered before the product is released to the market, recall and product liability costs may also be incurred."
+            },
+            {
+              "ref": "2024:155",
+              "file": "1800/abt-20241231.htm",
+              "page": 17,
+              "section": "Item 1A",
+              "text": "Many of these factors may manifest individually or collectively, such as Russia’s invasion of Ukraine which resulted in political instability, sanctions, economic and currency volatility, inflation and other operational and supply disruptions. To date, Abbott has been able to manage these disruptions without material impact to its results of operations. However, it is difficult to predict the future implications and consequences of the situation on local, regional or global economies and Abbott’s operations. There could be additional sanctions, economic volatility, cybersecurity threats, political instability, transportation and other supply disruptions, as well as collection default or liquidity risks or limited availability of resources to conduct essential business processes that could have a material adverse impact to Abbott’s operations and financial condition."
+            }
+          ],
+          "ok": true,
+          "ms": 12.359
+        }
+      ],
+      "usage": {
+        "totalTokens": 3294,
+        "inputTokens": 3165,
+        "cachedInputTokens": 1174,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 129,
+        "reasoningOutputTokens": 9
+      },
+      "model_requests": 2,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28c-f5d4-7201-a876-e6205ee75b70",
+      "isolated": true,
+      "turn_ms": 10439,
+      "response": {
+        "answer": "Abbott reported that pandemic-related disruptions, inflation and labor shortages in the early part of the decade adversely affected the cost and availability of certain raw materials, supplies and services. In its 2024 filing, Abbott said it continues to mitigate supply-chain risks and has managed disruptions associated with Russia’s invasion of Ukraine without material impact on operating results. However, future disruptions could negatively affect operations.",
+        "evidence": [
+          1
+        ]
+      },
+      "finished": "2026-12-23T10:58:07.328+00:00",
+      "seconds": 11.114
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1800-01",
+    "answer": "Abbott reported that pandemic-related disruptions, inflation and labor shortages in the early part of the decade adversely affected the cost and availability of certain raw materials, supplies and services. In its 2024 filing, Abbott said it continues to mitigate supply-chain risks and has managed disruptions associated with Russia’s invasion of Ukraine without material impact on operating results. However, future disruptions could negatively affect operations."
+  }
+}

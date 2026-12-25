@@ -1,0 +1,96 @@
+{
+  "task": {
+    "question_id": "FQA-1682852-02",
+    "company_cik": "1682852",
+    "question": "What are the company's main business segments and which is currently most important?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:52:45.698+00:00",
+      "input": {
+        "company": "Moderna, Inc.",
+        "cik": "1682852",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20231231",
+          "20241231"
+        ],
+        "question": "What are the company's main business segments and which is currently most important?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "operating segments single reportable segment business",
+            "year": 2024
+          },
+          "call_id": "call_be0a110f7de24b319ceadbea28a8beb9",
+          "result": [
+            {
+              "ref": "2024:994",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 106,
+              "section": "Item 8",
+              "text": "Segment Information\nThe Company operates as a single operating and reportable segment, reflecting the integrated nature of our business focused on the research, development, and commercialization of mRNA-based medicines. Our Chief Executive Officer serves as the Chief Operating Decision Maker (CODM), responsible for assessing the Company's performance and making resource allocation decisions. The CODM evaluates financial information on a consolidated basis, focusing on key metrics such as total revenue, operating expenses, and net income or loss. The CODM allocates resources based on the Company's available cash resources, forecasted cash flow, and expenditures on a consolidated basis, as well as an assessment of the probability of success of its research and development activities. Resource allocation decisions are informed by budgeted and forecasted expense information, along with actual expenses incurred to"
+            },
+            {
+              "ref": "2024:1061",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 114,
+              "section": "Item 8",
+              "text": "In November 2023, the FASB issued ASU No. 2023-07, Segment Reporting (Topic 280): Improvements to Reportable Segment Disclosures. This ASU broadens the disclosure requirements by requiring disclosures of significant segment expenses that are regularly provided to the chief operating decision maker (CODM) and included within each reported measure of segment profit or loss. The standard also requires entities to disclose, on an interim and annual basis, the amount and description, including the nature and type, of the other segment items. Additionally, entities are required to disclose the title and position of the individual identified as the CODM and an explanation of how the CODM uses the reported measures of a segment’s profit or loss in assessing segment performance and deciding how to allocate resources. These enhanced disclosure obligations apply to entities that operate with one reportable segment as well."
+            },
+            {
+              "ref": "2024:506",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 51,
+              "section": "Item 1A",
+              "text": "•pricing or reimbursement issues or other factors that delay clinical trials or make any mRNA medicine uneconomical or noncompetitive with other therapies;\n•our large pipeline of product candidates could result in a greater quantity of reportable adverse events, including suspected unexpected serious adverse reactions, other reportable negative clinical outcomes, manufacturing reportable events or material clinical events that could lead to clinical delay or hold by the FDA or applicable regulatory authority or other clinical delays, any of which could negatively impact the perception of one or more of our programs, as well as our business as a whole;"
+            },
+            {
+              "ref": "2024:995",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 107,
+              "section": "Item 8",
+              "text": "date. Disaggregated profit or loss information at the program or functional level is not regularly provided to or relied upon by the CODM, as our integrated operating model emphasizes shared resources and centralized decision-making. The interdependent nature of our research, development, and commercialization activities, supported by common infrastructure such as our mRNA platform, makes further disaggregation of expenses less meaningful for assessing performance. Additionally, there are no segment managers accountable for operations, operating results, and planning for levels or components below the consolidated unit level."
+            },
+            {
+              "ref": "2024:579",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 58,
+              "section": "Item 1A",
+              "text": "We cannot ensure that the suppliers we rely on will remain in business, have sufficient capacity or supply to meet our needs or that they will not be purchased by one of our competitors or another company that will cease working with us. Our use of single-source suppliers exposes us to several risks, including disruptions in supply, price increases, late deliveries or business interruptions."
+            }
+          ],
+          "ok": true,
+          "ms": 17.995
+        }
+      ],
+      "usage": {
+        "totalTokens": 2412,
+        "inputTokens": 2311,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 101,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 2,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a288-389c-7bd2-87d0-7bdaa516edf8",
+      "isolated": true,
+      "turn_ms": 8077,
+      "response": {
+        "answer": "Moderna operates as a single reportable segment focused on researching, developing, and commercializing mRNA-based medicines. Its activities share infrastructure and resources, and management evaluates performance on a consolidated basis. Consequently, no separate business segment is identified as most important.",
+        "evidence": [
+          1
+        ]
+      },
+      "finished": "2026-12-23T10:52:54.344+00:00",
+      "seconds": 8.646
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1682852-02",
+    "answer": "Moderna operates as a single reportable segment focused on researching, developing, and commercializing mRNA-based medicines. Its activities share infrastructure and resources, and management evaluates performance on a consolidated basis. Consequently, no separate business segment is identified as most important."
+  }
+}

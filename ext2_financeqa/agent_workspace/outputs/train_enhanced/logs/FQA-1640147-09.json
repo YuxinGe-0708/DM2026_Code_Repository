@@ -1,0 +1,289 @@
+{
+  "task": {
+    "question_id": "FQA-1640147-09",
+    "company_cik": "1640147",
+    "question": "How did profitability change over the reporting periods?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:55:44.656+00:00",
+      "input": {
+        "company": "Snowflake Inc.",
+        "cik": "1640147",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20240131",
+          "20250131"
+        ],
+        "question": "How did profitability change over the reporting periods?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "annual",
+          "args": {
+            "names": [
+              "revenue",
+              "gross_profit",
+              "operating_income",
+              "net_income",
+              "cfo"
+            ],
+            "years": 3
+          },
+          "call_id": "call_67cb8f0264664d2e9279a977c68b7c2d",
+          "result": {
+            "cik": "1640147",
+            "company": "Snowflake Inc.",
+            "ends": [
+              "2023-01-31",
+              "2024-01-31",
+              "2025-01-31"
+            ],
+            "point_columns": [
+              "end",
+              "value",
+              "fact_id",
+              "frame",
+              "filing_index_0_based"
+            ],
+            "series": [
+              {
+                "tag": "GrossProfit",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2023-01-31",
+                    1348119000,
+                    2506741,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2024-01-31",
+                    1907931000,
+                    2506753,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2025-01-31",
+                    2411723000,
+                    2506762,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2023-01-31",
+                    545639000,
+                    2507753,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2024-01-31",
+                    848122000,
+                    2507761,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2025-01-31",
+                    959764000,
+                    2507767,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "NetIncomeLoss",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2023-01-31",
+                    -796705000,
+                    2507810,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2024-01-31",
+                    -836097000,
+                    2507822,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2025-01-31",
+                    -1285640000,
+                    2507831,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "OperatingIncomeLoss",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2023-01-31",
+                    -842267000,
+                    2508005,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2024-01-31",
+                    -1094773000,
+                    2508017,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2025-01-31",
+                    -1456010000,
+                    2508026,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2023-01-31",
+                    2065659000,
+                    2509691,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2024-01-31",
+                    2806489000,
+                    2509703,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2025-01-31",
+                    3626396000,
+                    2509712,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              }
+            ],
+            "filings_10K": [
+              [
+                "0001640147-25-000052",
+                "2025-03-21"
+              ]
+            ],
+            "warnings": [
+              "Contract revenue may exclude other sources. Check total revenue in 10-K."
+            ],
+            "sql": [
+              "SELECT c.name, c.fiscal_year_end, MAX(f.report_date) FROM companies c JOIN filings f ON c.cik=f.cik WHERE c.cik='1640147' AND f.form='10-K' GROUP BY c.cik",
+              "SELECT id, fact_category, fact_name, unit, fact_value, end_date, frame, filed_date, accession_number FROM financial_facts WHERE cik='1640147' AND form_type='10-K' AND fiscal_period='FY' AND fact_value IS NOT NULL AND COALESCE(dimension_segment,'')='' AND COALESCE(dimension_geography,'')='' AND fact_name COLLATE NOCASE IN ('GrossProfit','NetCashProvidedByUsedInOperatingActivities','NetIncomeLoss','OperatingIncomeLoss','RevenueFromContractWithCustomerExcludingAssessedTax') ORDER BY fact_category, fact_name, unit, end_date, filed_date DESC"
+            ]
+          },
+          "ok": true,
+          "ms": 11.311
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "Results of Operations total revenue operating loss fiscal 2025 2024"
+          },
+          "call_id": "call_37e78ecf70904a11ad7392df977aae4e",
+          "result": [
+            {
+              "ref": "2025:590",
+              "file": "1640147/snow-20250131.htm",
+              "page": 66,
+              "section": "Item 7",
+              "text": "Results of Operations\nThe following table sets forth our consolidated statements of operations data for the periods indicated (in thousands):\nFiscal Year Ended January 31,\n2025 | 2024 | 2023\nRevenue | $3,626,396 | $2,806,489 | $2,065,659\nCost of revenue(1) | 1,214,673 | 898,558 | 717,540\nGross profit | 2,411,723 | 1,907,931 | 1,348,119\nOperating expenses(1):\nSales and marketing | 1,672,092 | 1,391,747 | 1,106,507\nResearch and development | 1,783,379 | 1,287,949 | 788,058\nGeneral and administrative | 412,262 | 323,008 | 295,821\nTotal operating expenses | 3,867,733 | 3,002,704 | 2,190,386\nOperating loss | (1,456,010) | (1,094,773) | (842,267)\nInterest income | 209,009 | 200,663 | 73,839\nInterest expense | (2,759) | — | —\nOther income (expense), net | (35,339) | 44,887 | (47,565)\nLoss before income taxes | (1,285,099) | (849,223) | (815,993)\nProvision for (benefit from) income taxes | 4,113 | (11,233) | (18,467)\nNet loss | (1,289,212) | (837,990) | (797,526)"
+            },
+            {
+              "ref": "2025:595",
+              "file": "1640147/snow-20250131.htm",
+              "page": 67,
+              "section": "Item 7",
+              "text": "The following table sets forth our consolidated statements of operations data expressed as a percentage of revenue for the periods indicated:\nFiscal Year Ended January 31,\n2025 | 2024 | 2023\nRevenue | 100% | 100% | 100%\nCost of revenue(1) | 33 | 32 | 35\nGross profit | 67 | 68 | 65\nOperating expenses(1):\nSales and marketing | 46 | 50 | 54\nResearch and development | 49 | 46 | 38\nGeneral and administrative | 12 | 11 | 14\nTotal operating expenses | 107 | 107 | 106\nOperating loss | (40) | (39) | (41)\nInterest income | 6 | 7 | 3\nInterest expense | — | — | —\nOther income (expense), net | (1) | 2 | (2)\nLoss before income taxes | (35) | (30) | (40)\nProvision for (benefit from) income taxes | 1 | — | (1)\nNet loss | (36) | (30) | (39)\nLess: net loss attributable to noncontrolling interest | — | — | —\nNet loss attributable to Snowflake Inc. | (36%) | (30%) | (39%)"
+            },
+            {
+              "ref": "2025:691",
+              "file": "1640147/snow-20250131.htm",
+              "page": 83,
+              "section": "Item 8",
+              "text": "SNOWFLAKE INC.\nCONSOLIDATED STATEMENTS OF OPERATIONS\n(in thousands, except per share data)\nFiscal Year Ended January 31,\n2025 | 2024 | 2023\nRevenue | $3,626,396 | $2,806,489 | $2,065,659\nCost of revenue | 1,214,673 | 898,558 | 717,540\nGross profit | 2,411,723 | 1,907,931 | 1,348,119\nOperating expenses:\nSales and marketing | 1,672,092 | 1,391,747 | 1,106,507\nResearch and development | 1,783,379 | 1,287,949 | 788,058\nGeneral and administrative | 412,262 | 323,008 | 295,821\nTotal operating expenses | 3,867,733 | 3,002,704 | 2,190,386\nOperating loss | (1,456,010) | (1,094,773) | (842,267)\nInterest income | 209,009 | 200,663 | 73,839\nInterest expense | (2,759) | — | —\nOther income (expense), net | (35,339) | 44,887 | (47,565)\nLoss before income taxes | (1,285,099) | (849,223) | (815,993)\nProvision for (benefit from) income taxes | 4,113 | (11,233) | (18,467)\nNet loss | (1,289,212) | (837,990) | (797,526)"
+            },
+            {
+              "ref": "2025:603",
+              "file": "1640147/snow-20250131.htm",
+              "page": 69,
+              "section": "Item 7",
+              "text": "Cost of Revenue, Gross Profit (Loss), and Gross Margin\nFiscal Year Ended January 31,\n2025 | 2024% Change\n(dollars in thousands)\nCost of revenue:\nProduct | $992,069 | $701,200 | 41%\nProfessional services and other | 222,604 | 197,358 | 13%\nTotal cost of revenue | $1,214,673 | $898,558 | 35%\nGross profit (loss):\nProduct | $2,470,353 | $1,965,649 | 26%\nProfessional services and other | (58,630) | (57,718) | 2%\nTotal gross profit | $2,411,723 | $1,907,931 | 26%\nGross margin:\nProduct | 71% | 74%\nProfessional services and other | (36%) | (41%)\nTotal gross margin | 67% | 68%\nHeadcount (at period end)\nProduct | 453 | 414\nProfessional services and other | 631 | 525\nTotal headcount | 1,084 | 939"
+            },
+            {
+              "ref": "2025:598",
+              "file": "1640147/snow-20250131.htm",
+              "page": 68,
+              "section": "Item 7",
+              "text": "Comparison of the Fiscal Years Ended January 31, 2025 and 2024\nRevenue\nFiscal Year Ended January 31,\n2025 | 2024% Change\n(dollars in thousands)\nRevenue:\nProduct | $3,462,422 | $2,666,849 | 30%\nProfessional services and other | 163,974 | 139,640 | 17%\nTotal | $3,626,396 | $2,806,489 | 29%\nPercentage of revenue:\nProduct | 95% | 95%\nProfessional services and other | 5% | 5%\nTotal | 100% | 100%"
+            }
+          ],
+          "ok": true,
+          "ms": 64.949
+        }
+      ],
+      "usage": {
+        "totalTokens": 6608,
+        "inputTokens": 6408,
+        "cachedInputTokens": 3993,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 200,
+        "reasoningOutputTokens": 16
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28a-f3ae-7693-91d8-27b4b5707b88",
+      "isolated": true,
+      "turn_ms": 9517,
+      "response": {
+        "answer": "Snowflake’s GAAP profitability deteriorated despite strong revenue growth. Net losses widened from $798 million in FY2023 to $838 million in FY2024 and $1.29 billion in FY2025. Operating losses rose from $842 million to $1.46 billion over the same period, with operating margins moving from −41% to −40%. Rising operating expenses, particularly research and development, outpaced gross profit growth in FY2025.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:55:54.754+00:00",
+      "seconds": 10.099
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1640147-09",
+    "answer": "Snowflake’s GAAP profitability deteriorated despite strong revenue growth. Net losses widened from $798 million in FY2023 to $838 million in FY2024 and $1.29 billion in FY2025. Operating losses rose from $842 million to $1.46 billion over the same period, with operating margins moving from −41% to −40%. Rising operating expenses, particularly research and development, outpaced gross profit growth in FY2025."
+  }
+}

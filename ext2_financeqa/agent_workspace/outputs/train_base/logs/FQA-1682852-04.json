@@ -1,0 +1,158 @@
+{
+  "task": {
+    "question_id": "FQA-1682852-04",
+    "company_cik": "1682852",
+    "question": "What are the company's primary market risk exposures?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:52:49.563+00:00",
+      "input": {
+        "company": "Moderna, Inc.",
+        "cik": "1682852",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20231231",
+          "20241231"
+        ],
+        "question": "What are the company's primary market risk exposures?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "market risk exposures"
+          },
+          "call_id": "call_04e7c88ecb284cd98b1e3970251b9712",
+          "result": [
+            {
+              "ref": "2024:951",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 96,
+              "section": "Item 7A",
+              "text": "Our marketable securities are subject to interest rate risk and will fall in value if market interest rates increase. Due to the short-term maturities and low risk profiles of our investments, we do not anticipate a significant exposure to interest rate risk. If market interest rates were to increase immediately and uniformly by one percentage point from levels at December 31, 2024, the net fair value of our marketable securities would decrease by approximately $53 million."
+            },
+            {
+              "ref": "2024:328",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 35,
+              "section": "Item 1",
+              "text": "In markets that we enter after competitors have already introduced a competing product, we may have difficulty achieving market share, as was the case in connection with the launch of our RSV vaccine. See “Risk Factors—The vaccines market, and pharmaceutical market more generally, is intensely competitive, and we may not compete effectively in the market for existing or new products, treatment methods or technologies.”"
+            },
+            {
+              "ref": "2024:1022",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 110,
+              "section": "Item 8",
+              "text": "________\n* - Represents an amount of less than 10%\nFair Value Measurements\nFair value is defined as the price that would be received from selling an asset or paid to transfer a liability in an orderly transaction between market participants at the measurement date. When determining the fair value measurements for assets and liabilities, which are required to be recorded at fair value, we consider the principal or most advantageous market in which we would transact and the market-based risk measurements or assumptions that market participants would use in pricing the asset or liability, such as risks inherent in valuation techniques, transfer restrictions and credit risk. ASC 820 (Fair Value Measurement) establishes a fair value hierarchy for instruments measured at fair value that distinguishes between assumptions based on market data (observable inputs) and our assumptions (unobservable inputs)."
+            },
+            {
+              "ref": "2024:420",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 45,
+              "section": "Item 1A",
+              "text": "Item 1A. Risk Factors\nYou should carefully consider the following risks and uncertainties, together with all other information in this Annual Report on Form 10-K. Any of the risk factors we describe below could adversely affect our business, financial condition or results of operations and the market price of our common stock."
+            },
+            {
+              "ref": "2024:950",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 96,
+              "section": "Item 7A",
+              "text": "Item 7A. Quantitative and Qualitative Disclosures about Market Risk\nInterest Rate Risk\nAs of December 31, 2024 and 2023, we had cash, cash equivalents, restricted cash, and investments in marketable securities of $9.5 billion and $13.3 billion, respectively. Our investment portfolio comprises money market funds and marketable debt securities (including U.S. Treasury securities, debt securities of U.S. government agencies and corporate entities, and commercial paper), which are classified as available-for-sale securities. Our primary investment objectives are the preservation of capital and the maintenance of liquidity, and our investment policy defines allowable investments based on quality of the institutions and financial instruments designed to minimize risk exposure. Our exposure to interest rate sensitivity is affected by changes in the general level of U.S. interest rates."
+            }
+          ],
+          "ok": true,
+          "ms": 15.398
+        },
+        {
+          "number": 2,
+          "tool": "read",
+          "args": {
+            "ref": "2024:951",
+            "radius": 3
+          },
+          "call_id": "call_f570929f3afc460b989ed7b740d7a68c",
+          "result": [
+            {
+              "ref": "2024:948",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 95,
+              "section": "Item 7",
+              "text": "In addition to the above obligations, we enter into a variety of agreements and financial commitments in the normal course of business. The terms generally allow us the option to cancel, reschedule, and adjust our requirements based on our business needs, prior to the delivery of goods or performance of services. It is not possible to predict the maximum potential amount of future payments under these agreements due to the conditional nature of our obligations and the unique facts and circumstances involved in each particular agreement."
+            },
+            {
+              "ref": "2024:949",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 95,
+              "section": "Item 7",
+              "text": "As of December 31, 2024, we did not have any off-balance sheet arrangements, other than those obligations and commitments disclosed herein, that were material or reasonably likely to become material to our financial condition or results of operations."
+            },
+            {
+              "ref": "2024:950",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 96,
+              "section": "Item 7A",
+              "text": "Item 7A. Quantitative and Qualitative Disclosures about Market Risk\nInterest Rate Risk\nAs of December 31, 2024 and 2023, we had cash, cash equivalents, restricted cash, and investments in marketable securities of $9.5 billion and $13.3 billion, respectively. Our investment portfolio comprises money market funds and marketable debt securities (including U.S. Treasury securities, debt securities of U.S. government agencies and corporate entities, and commercial paper), which are classified as available-for-sale securities. Our primary investment objectives are the preservation of capital and the maintenance of liquidity, and our investment policy defines allowable investments based on quality of the institutions and financial instruments designed to minimize risk exposure. Our exposure to interest rate sensitivity is affected by changes in the general level of U.S. interest rates."
+            },
+            {
+              "ref": "2024:951",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 96,
+              "section": "Item 7A",
+              "text": "Our marketable securities are subject to interest rate risk and will fall in value if market interest rates increase. Due to the short-term maturities and low risk profiles of our investments, we do not anticipate a significant exposure to interest rate risk. If market interest rates were to increase immediately and uniformly by one percentage point from levels at December 31, 2024, the net fair value of our marketable securities would decrease by approximately $53 million."
+            },
+            {
+              "ref": "2024:952",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 96,
+              "section": "Item 7A",
+              "text": "Foreign Currency Risk\nWe transact business in various foreign currencies and have international sales and expenses denominated in foreign currencies. Therefore, we are exposed to certain risks arising from both our business operations and economic conditions. For the year ended December 31, 2024, our revenue generating activities and operations continued to be primarily denominated in U.S. dollars. However, we maintained a significant exposure to foreign currency risk, particularly in the Australian dollar, Brazilian real, British pound, and Canadian dollar markets."
+            },
+            {
+              "ref": "2024:953",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 96,
+              "section": "Item 7A",
+              "text": "As our business evolves, we have transitioned to receiving payments in local currencies rather than U.S. dollars. In addition, we operate in foreign countries and are establishing manufacturing facilities in Canada, Australia, and the United Kingdom, where we also transact in foreign currencies. Collectively, these factors expose us to risks associated with fluctuations in foreign currency exchange rates, which may impact our results of operations and cash flows. To manage this exposure, we have focused on balance sheet hedging activities as part of our strategy to address foreign currency fluctuations. While cash flow hedging programs are in place, there were no foreign currency cash flow hedging activities during 2024."
+            },
+            {
+              "ref": "2024:954",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 96,
+              "section": "Item 7A",
+              "text": "Balance Sheet Hedging Activities\nWe enter into foreign currency forward contracts to hedge fluctuations associated with foreign currency denominated monetary assets and liabilities, primarily cash, receivables, payables and lease liabilities in the Australian dollar, Brazilian real, British pound, and Canadian dollar, that are not designated for hedge accounting treatment. Therefore, these forward contracts are accounted for as derivatives whereby the fair value of the contracts are reported as prepaid expenses and other current assets or other current liabilities in our consolidated balance sheets, and gains and losses resulting from changes in the fair value are recorded as a component of other expense, net, in our consolidated statements of operations."
+            }
+          ],
+          "ok": true,
+          "ms": 1.763
+        }
+      ],
+      "usage": {
+        "totalTokens": 4905,
+        "inputTokens": 4762,
+        "cachedInputTokens": 1492,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 143,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a288-47ba-7992-bb7c-0731bc03a292",
+      "isolated": true,
+      "turn_ms": 8193,
+      "response": {
+        "answer": "Moderna’s primary market risks are interest rates and foreign exchange. At December 31, 2024, a one-percentage-point rate increase would reduce marketable securities’ fair value by approximately $53 million, although short maturities limit exposure. Significant currency exposures include the Australian dollar, Brazilian real, British pound and Canadian dollar; Moderna uses forward contracts to hedge balance-sheet exposures.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:52:58.332+00:00",
+      "seconds": 8.768
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1682852-04",
+    "answer": "Moderna’s primary market risks are interest rates and foreign exchange. At December 31, 2024, a one-percentage-point rate increase would reduce marketable securities’ fair value by approximately $53 million, although short maturities limit exposure. Significant currency exposures include the Australian dollar, Brazilian real, British pound and Canadian dollar; Moderna uses forward contracts to hedge balance-sheet exposures."
+  }
+}

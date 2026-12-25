@@ -1,0 +1,997 @@
+{
+  "model": "Qwen3-4B-Q4_K_M",
+  "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+  "server_sha256": "56ade4dd5d1df2bba035b3b613e4c1914154a1ac27c78e6e1025416c22d6fe5d",
+  "server_release": "b13649",
+  "server_options": [
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18791",
+    "--alias",
+    "Qwen3-4B-Q4_K_M",
+    "--ctx-size",
+    "4096",
+    "--parallel",
+    "1",
+    "--n-gpu-layers",
+    "99",
+    "--jinja",
+    "--chat-template-kwargs",
+    "{\"enable_thinking\":false}",
+    "--reasoning",
+    "off",
+    "--seed",
+    "42",
+    "--no-webui",
+    "--offline"
+  ],
+  "temperature": 0,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "context_quality": {
+        "type": "string",
+        "enum": [
+          "CORRECT_INFO",
+          "INCORRECT_INFO",
+          "INSUFFICIENT_INFO"
+        ]
+      },
+      "evidence_text": {
+        "type": "string"
+      },
+      "reasoning": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "context_quality",
+      "evidence_text",
+      "reasoning"
+    ],
+    "additionalProperties": false
+  },
+  "evaluator_files": {
+    "evaluate.py": "0ff1a77e00f9d5b2e269b8fff3e602eb8c46d70c2d2c2f7254f0d41824906fbe",
+    "evaluator_system.txt": "db3ab9e3cd1aeb49fa9644590bb571d0157367b2116c1ac1319585c0c3714780",
+    "evaluator_user.txt": "0cef331f2de5df085c9abba08d5c70e831f349013d82d32f7bf7289c61c91e96"
+  },
+  "started": "2026-12-23T11:12:52.185+00:00",
+  "finished": "2026-12-23T11:14:25.238+00:00",
+  "seconds": 93.036,
+  "requests": [
+    {
+      "started": "2026-12-23T11:12:52.956+00:00",
+      "messages_sha256": "cb0c2725b2294b51af19a64f744fcf918bbf84d76eb1e74941c44ba49ed9ef65",
+      "usage": {
+        "completion_tokens": 109,
+        "prompt_tokens": 526,
+        "total_tokens": 635,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 526,
+        "prompt_ms": 224.944,
+        "prompt_per_token_ms": 0.4276501901140684,
+        "prompt_per_second": 2338.359769542642,
+        "predicted_n": 109,
+        "predicted_ms": 1616.909,
+        "predicted_per_token_ms": 14.97137962962963,
+        "predicted_per_second": 66.79411148060899
+      },
+      "seconds": 1.8507,
+      "question_id": "FQA-1640147-01"
+    },
+    {
+      "started": "2026-12-23T11:12:54.809+00:00",
+      "messages_sha256": "b4f51ed866f4c39139563bf48393d8f27352609afeead0ea1ac0a4ccae9aee76",
+      "usage": {
+        "completion_tokens": 166,
+        "prompt_tokens": 565,
+        "total_tokens": 731,
+        "prompt_tokens_details": {
+          "cached_tokens": 398
+        }
+      },
+      "timings": {
+        "cache_n": 398,
+        "prompt_n": 167,
+        "prompt_ms": 65.725,
+        "prompt_per_token_ms": 0.393562874251497,
+        "prompt_per_second": 2540.890072270826,
+        "predicted_n": 166,
+        "predicted_ms": 2463.273,
+        "predicted_per_token_ms": 14.928927272727273,
+        "predicted_per_second": 66.98404927103086
+      },
+      "seconds": 2.5459,
+      "question_id": "FQA-1640147-02"
+    },
+    {
+      "started": "2026-12-23T11:12:57.357+00:00",
+      "messages_sha256": "d534d05fe70b96a0b1a315c79eb3558b2cede5356522e591dea21cc3047e68ec",
+      "usage": {
+        "completion_tokens": 136,
+        "prompt_tokens": 561,
+        "total_tokens": 697,
+        "prompt_tokens_details": {
+          "cached_tokens": 399
+        }
+      },
+      "timings": {
+        "cache_n": 399,
+        "prompt_n": 162,
+        "prompt_ms": 61.36,
+        "prompt_per_token_ms": 0.37876543209876545,
+        "prompt_per_second": 2640.1564537157756,
+        "predicted_n": 136,
+        "predicted_ms": 2040.498,
+        "predicted_per_token_ms": 15.1148,
+        "predicted_per_second": 66.16031968666472
+      },
+      "seconds": 2.1241,
+      "question_id": "FQA-1640147-03"
+    },
+    {
+      "started": "2026-12-23T11:12:59.483+00:00",
+      "messages_sha256": "628d904d81d4b6468b7bca5354683d8e9cf5b670100e5a24086bc0a45e473a8e",
+      "usage": {
+        "completion_tokens": 219,
+        "prompt_tokens": 572,
+        "total_tokens": 791,
+        "prompt_tokens_details": {
+          "cached_tokens": 398
+        }
+      },
+      "timings": {
+        "cache_n": 398,
+        "prompt_n": 174,
+        "prompt_ms": 67.025,
+        "prompt_per_token_ms": 0.3852011494252874,
+        "prompt_per_second": 2596.0462513987313,
+        "predicted_n": 219,
+        "predicted_ms": 3253.654,
+        "predicted_per_token_ms": 14.925018348623853,
+        "predicted_per_second": 67.00159267088634
+      },
+      "seconds": 3.3301,
+      "question_id": "FQA-1640147-04"
+    },
+    {
+      "started": "2026-12-23T11:13:02.824+00:00",
+      "messages_sha256": "980c2ded4fc5a9374ef17776360b2e3db8f0b059c4747d0286b2475bf74a79ce",
+      "usage": {
+        "completion_tokens": 152,
+        "prompt_tokens": 539,
+        "total_tokens": 691,
+        "prompt_tokens_details": {
+          "cached_tokens": 398
+        }
+      },
+      "timings": {
+        "cache_n": 398,
+        "prompt_n": 141,
+        "prompt_ms": 54.03,
+        "prompt_per_token_ms": 0.3831914893617021,
+        "prompt_per_second": 2609.661299278179,
+        "predicted_n": 152,
+        "predicted_ms": 2242.143,
+        "predicted_per_token_ms": 14.848629139072848,
+        "predicted_per_second": 67.34628433601246
+      },
+      "seconds": 2.3219,
+      "question_id": "FQA-1640147-05"
+    },
+    {
+      "started": "2026-12-23T11:13:05.148+00:00",
+      "messages_sha256": "58b6c62e36e1953f2ce53e3ead096e6e29420d4621943bd664ef3d820c603f0f",
+      "usage": {
+        "completion_tokens": 135,
+        "prompt_tokens": 548,
+        "total_tokens": 683,
+        "prompt_tokens_details": {
+          "cached_tokens": 398
+        }
+      },
+      "timings": {
+        "cache_n": 398,
+        "prompt_n": 150,
+        "prompt_ms": 54.506,
+        "prompt_per_token_ms": 0.3633733333333333,
+        "prompt_per_second": 2751.9906065387295,
+        "predicted_n": 135,
+        "predicted_ms": 1997.618,
+        "predicted_per_token_ms": 14.907597014925372,
+        "predicted_per_second": 67.0798921515525
+      },
+      "seconds": 2.0833,
+      "question_id": "FQA-1640147-06"
+    },
+    {
+      "started": "2026-12-23T11:13:07.233+00:00",
+      "messages_sha256": "71f08fc7f95c45e613b9abe5009b0d61691e3f7948b5db12b7382c7571f5bc25",
+      "usage": {
+        "completion_tokens": 90,
+        "prompt_tokens": 600,
+        "total_tokens": 690,
+        "prompt_tokens_details": {
+          "cached_tokens": 398
+        }
+      },
+      "timings": {
+        "cache_n": 398,
+        "prompt_n": 202,
+        "prompt_ms": 67.841,
+        "prompt_per_token_ms": 0.3358465346534653,
+        "prompt_per_second": 2977.55044884362,
+        "predicted_n": 90,
+        "predicted_ms": 1368.678,
+        "predicted_per_token_ms": 15.378404494382023,
+        "predicted_per_second": 65.02625160921706
+      },
+      "seconds": 1.4462,
+      "question_id": "FQA-1640147-07"
+    },
+    {
+      "started": "2026-12-23T11:13:08.696+00:00",
+      "messages_sha256": "041ef9f4a0659c54519d62263b55d67579f73de53924fc8b886e35692e9eadbb",
+      "usage": {
+        "completion_tokens": 148,
+        "prompt_tokens": 597,
+        "total_tokens": 745,
+        "prompt_tokens_details": {
+          "cached_tokens": 396
+        }
+      },
+      "timings": {
+        "cache_n": 396,
+        "prompt_n": 201,
+        "prompt_ms": 66.103,
+        "prompt_per_token_ms": 0.3288706467661691,
+        "prompt_per_second": 3040.7091962543304,
+        "predicted_n": 148,
+        "predicted_ms": 2196.71,
+        "predicted_per_token_ms": 14.943605442176871,
+        "predicted_per_second": 66.91825502683558
+      },
+      "seconds": 2.2888,
+      "question_id": "FQA-1640147-08"
+    },
+    {
+      "started": "2026-12-23T11:13:10.992+00:00",
+      "messages_sha256": "e642914c8d1bb34944dec6b5f8a6d023cc4a4278af8c3e934e5d97727356a279",
+      "usage": {
+        "completion_tokens": 186,
+        "prompt_tokens": 575,
+        "total_tokens": 761,
+        "prompt_tokens_details": {
+          "cached_tokens": 396
+        }
+      },
+      "timings": {
+        "cache_n": 396,
+        "prompt_n": 179,
+        "prompt_ms": 62.23,
+        "prompt_per_token_ms": 0.34765363128491616,
+        "prompt_per_second": 2876.4261610155877,
+        "predicted_n": 186,
+        "predicted_ms": 2745.592,
+        "predicted_per_token_ms": 14.841037837837838,
+        "predicted_per_second": 67.38073246134167
+      },
+      "seconds": 2.8235,
+      "question_id": "FQA-1640147-09"
+    },
+    {
+      "started": "2026-12-23T11:13:13.838+00:00",
+      "messages_sha256": "896132a137f5a68294d1693cc6b2d60cb4b4c14b13adb55b901b212d24285038",
+      "usage": {
+        "completion_tokens": 200,
+        "prompt_tokens": 613,
+        "total_tokens": 813,
+        "prompt_tokens_details": {
+          "cached_tokens": 396
+        }
+      },
+      "timings": {
+        "cache_n": 396,
+        "prompt_n": 217,
+        "prompt_ms": 67.273,
+        "prompt_per_token_ms": 0.3100138248847926,
+        "prompt_per_second": 3225.6625986651406,
+        "predicted_n": 200,
+        "predicted_ms": 2974.643,
+        "predicted_per_token_ms": 14.947954773869347,
+        "predicted_per_second": 66.89878415661981
+      },
+      "seconds": 3.0676,
+      "question_id": "FQA-1682852-01"
+    },
+    {
+      "started": "2026-12-23T11:13:16.913+00:00",
+      "messages_sha256": "a54f7006a371d85174aacdb8b52d6cb1a03d0e2a6c0d85ed1c923dd762d9584e",
+      "usage": {
+        "completion_tokens": 138,
+        "prompt_tokens": 547,
+        "total_tokens": 685,
+        "prompt_tokens_details": {
+          "cached_tokens": 398
+        }
+      },
+      "timings": {
+        "cache_n": 398,
+        "prompt_n": 149,
+        "prompt_ms": 52.011,
+        "prompt_per_token_ms": 0.34906711409395974,
+        "prompt_per_second": 2864.7786045259654,
+        "predicted_n": 138,
+        "predicted_ms": 2039.077,
+        "predicted_per_token_ms": 14.883773722627737,
+        "predicted_per_second": 67.18726168751843
+      },
+      "seconds": 2.1342,
+      "question_id": "FQA-1682852-02"
+    },
+    {
+      "started": "2026-12-23T11:13:19.049+00:00",
+      "messages_sha256": "0ff09b0f40f5288f4e22959b9307266757451fed73b4cefa400bd647a2e54621",
+      "usage": {
+        "completion_tokens": 92,
+        "prompt_tokens": 587,
+        "total_tokens": 679,
+        "prompt_tokens_details": {
+          "cached_tokens": 398
+        }
+      },
+      "timings": {
+        "cache_n": 398,
+        "prompt_n": 189,
+        "prompt_ms": 61.729,
+        "prompt_per_token_ms": 0.3266084656084656,
+        "prompt_per_second": 3061.769994654053,
+        "predicted_n": 92,
+        "predicted_ms": 1355.494,
+        "predicted_per_token_ms": 14.895538461538461,
+        "predicted_per_second": 67.13419609382262
+      },
+      "seconds": 1.4445,
+      "question_id": "FQA-1682852-03"
+    },
+    {
+      "started": "2026-12-23T11:13:20.512+00:00",
+      "messages_sha256": "f1ffd4a841056a51eb52c29ccdc5bd1e8555e315e34848121d97d780a253675d",
+      "usage": {
+        "completion_tokens": 171,
+        "prompt_tokens": 565,
+        "total_tokens": 736,
+        "prompt_tokens_details": {
+          "cached_tokens": 398
+        }
+      },
+      "timings": {
+        "cache_n": 398,
+        "prompt_n": 167,
+        "prompt_ms": 62.171,
+        "prompt_per_token_ms": 0.3722814371257485,
+        "prompt_per_second": 2686.139840118383,
+        "predicted_n": 171,
+        "predicted_ms": 2551.179,
+        "predicted_per_token_ms": 15.006935294117648,
+        "predicted_per_second": 66.63585738201827
+      },
+      "seconds": 2.6205,
+      "question_id": "FQA-1682852-04"
+    },
+    {
+      "started": "2026-12-23T11:13:23.134+00:00",
+      "messages_sha256": "0d88590136b59b648f39aa5d2b3a5aa7619a937c9394bceb1cf894f427c00cfe",
+      "usage": {
+        "completion_tokens": 146,
+        "prompt_tokens": 555,
+        "total_tokens": 701,
+        "prompt_tokens_details": {
+          "cached_tokens": 399
+        }
+      },
+      "timings": {
+        "cache_n": 399,
+        "prompt_n": 156,
+        "prompt_ms": 60.327,
+        "prompt_per_token_ms": 0.38671153846153844,
+        "prompt_per_second": 2585.9068078969617,
+        "predicted_n": 146,
+        "predicted_ms": 2159.694,
+        "predicted_per_token_ms": 14.894441379310345,
+        "predicted_per_second": 67.13914100793909
+      },
+      "seconds": 2.2278,
+      "question_id": "FQA-1682852-05"
+    },
+    {
+      "started": "2026-12-23T11:13:25.382+00:00",
+      "messages_sha256": "d92d74a668dab25622f161ba851f8b78ebcec25717524241a5284e164f450505",
+      "usage": {
+        "completion_tokens": 185,
+        "prompt_tokens": 589,
+        "total_tokens": 774,
+        "prompt_tokens_details": {
+          "cached_tokens": 399
+        }
+      },
+      "timings": {
+        "cache_n": 399,
+        "prompt_n": 190,
+        "prompt_ms": 55.848,
+        "prompt_per_token_ms": 0.29393684210526316,
+        "prompt_per_second": 3402.0913909182063,
+        "predicted_n": 185,
+        "predicted_ms": 2752.334,
+        "predicted_per_token_ms": 14.958336956521737,
+        "predicted_per_second": 66.85235149513105
+      },
+      "seconds": 2.8337,
+      "question_id": "FQA-1682852-06"
+    },
+    {
+      "started": "2026-12-23T11:13:28.218+00:00",
+      "messages_sha256": "4fa1bd1310cf40a936a043285fe8ab107adff873e57fe66404ca60997ca10904",
+      "usage": {
+        "completion_tokens": 230,
+        "prompt_tokens": 625,
+        "total_tokens": 855,
+        "prompt_tokens_details": {
+          "cached_tokens": 399
+        }
+      },
+      "timings": {
+        "cache_n": 399,
+        "prompt_n": 226,
+        "prompt_ms": 83.132,
+        "prompt_per_token_ms": 0.3678407079646018,
+        "prompt_per_second": 2718.568060434008,
+        "predicted_n": 230,
+        "predicted_ms": 3433.686,
+        "predicted_per_token_ms": 14.994262008733624,
+        "predicted_per_second": 66.69217860922636
+      },
+      "seconds": 3.5238,
+      "question_id": "FQA-1682852-07"
+    },
+    {
+      "started": "2026-12-23T11:13:31.744+00:00",
+      "messages_sha256": "ab52cfd357e62fc213aaa46f954e82fbb3639acf512b5bf98645e5d8240eca50",
+      "usage": {
+        "completion_tokens": 122,
+        "prompt_tokens": 526,
+        "total_tokens": 648,
+        "prompt_tokens_details": {
+          "cached_tokens": 396
+        }
+      },
+      "timings": {
+        "cache_n": 396,
+        "prompt_n": 130,
+        "prompt_ms": 49.874,
+        "prompt_per_token_ms": 0.38364615384615386,
+        "prompt_per_second": 2606.5685527529376,
+        "predicted_n": 122,
+        "predicted_ms": 1831.232,
+        "predicted_per_token_ms": 15.134148760330579,
+        "predicted_per_second": 66.07573480585748
+      },
+      "seconds": 1.9353,
+      "question_id": "FQA-1682852-08"
+    },
+    {
+      "started": "2026-12-23T11:13:33.683+00:00",
+      "messages_sha256": "48ba420d2d45a06469e2893d4155d178190a2643890d426fa85d3ac7d0332970",
+      "usage": {
+        "completion_tokens": 182,
+        "prompt_tokens": 573,
+        "total_tokens": 755,
+        "prompt_tokens_details": {
+          "cached_tokens": 396
+        }
+      },
+      "timings": {
+        "cache_n": 396,
+        "prompt_n": 177,
+        "prompt_ms": 64.962,
+        "prompt_per_token_ms": 0.3670169491525424,
+        "prompt_per_second": 2724.669806964071,
+        "predicted_n": 182,
+        "predicted_ms": 2702.645,
+        "predicted_per_token_ms": 14.931740331491712,
+        "predicted_per_second": 66.97142984002708
+      },
+      "seconds": 2.7842,
+      "question_id": "FQA-1682852-09"
+    },
+    {
+      "started": "2026-12-23T11:13:36.469+00:00",
+      "messages_sha256": "989232ecf29b5a3609aa2805623e7ff5da4664d1f796c3716258b6a12e016671",
+      "usage": {
+        "completion_tokens": 202,
+        "prompt_tokens": 597,
+        "total_tokens": 799,
+        "prompt_tokens_details": {
+          "cached_tokens": 396
+        }
+      },
+      "timings": {
+        "cache_n": 396,
+        "prompt_n": 201,
+        "prompt_ms": 75.78,
+        "prompt_per_token_ms": 0.37701492537313436,
+        "prompt_per_second": 2652.4148851939826,
+        "predicted_n": 202,
+        "predicted_ms": 3015.293,
+        "predicted_per_token_ms": 15.001457711442786,
+        "predicted_per_second": 66.66018857868869
+      },
+      "seconds": 3.0979,
+      "question_id": "FQA-1682852-10"
+    },
+    {
+      "started": "2026-12-23T11:13:39.569+00:00",
+      "messages_sha256": "b318c8b59d60fda1cdb2ed776879782d5ed64b300c1f00af877b9c3f0babbd8a",
+      "usage": {
+        "completion_tokens": 131,
+        "prompt_tokens": 527,
+        "total_tokens": 658,
+        "prompt_tokens_details": {
+          "cached_tokens": 396
+        }
+      },
+      "timings": {
+        "cache_n": 396,
+        "prompt_n": 131,
+        "prompt_ms": 50.144,
+        "prompt_per_token_ms": 0.3827786259541985,
+        "prompt_per_second": 2612.4760689215063,
+        "predicted_n": 131,
+        "predicted_ms": 1942.292,
+        "predicted_per_token_ms": 14.940707692307692,
+        "predicted_per_second": 66.93123382066136
+      },
+      "seconds": 2.034,
+      "question_id": "FQA-1373715-01"
+    },
+    {
+      "started": "2026-12-23T11:13:41.605+00:00",
+      "messages_sha256": "cc2f219ac870518fccf903d018f86ff460ae5a6a6392835833761b177c35806a",
+      "usage": {
+        "completion_tokens": 169,
+        "prompt_tokens": 595,
+        "total_tokens": 764,
+        "prompt_tokens_details": {
+          "cached_tokens": 396
+        }
+      },
+      "timings": {
+        "cache_n": 396,
+        "prompt_n": 199,
+        "prompt_ms": 75.286,
+        "prompt_per_token_ms": 0.378321608040201,
+        "prompt_per_second": 2643.2537257923123,
+        "predicted_n": 169,
+        "predicted_ms": 2528.721,
+        "predicted_per_token_ms": 15.051910714285714,
+        "predicted_per_second": 66.43674806354674
+      },
+      "seconds": 2.6187,
+      "question_id": "FQA-1373715-02"
+    },
+    {
+      "started": "2026-12-23T11:13:44.226+00:00",
+      "messages_sha256": "679a4b4a03dc2bd2a7560f876c75a6439038650162aaaef4c0bb35ddeaa9b760",
+      "usage": {
+        "completion_tokens": 134,
+        "prompt_tokens": 572,
+        "total_tokens": 706,
+        "prompt_tokens_details": {
+          "cached_tokens": 396
+        }
+      },
+      "timings": {
+        "cache_n": 396,
+        "prompt_n": 176,
+        "prompt_ms": 67.5,
+        "prompt_per_token_ms": 0.3835227272727273,
+        "prompt_per_second": 2607.4074074074074,
+        "predicted_n": 134,
+        "predicted_ms": 2003.398,
+        "predicted_per_token_ms": 15.063142857142857,
+        "predicted_per_second": 66.38720813338139
+      },
+      "seconds": 2.0786,
+      "question_id": "FQA-1373715-03"
+    },
+    {
+      "started": "2026-12-23T11:13:46.318+00:00",
+      "messages_sha256": "1000ff1307ed23577f79be166560c94a985a516c98640079bd66d974d21c45ef",
+      "usage": {
+        "completion_tokens": 183,
+        "prompt_tokens": 571,
+        "total_tokens": 754,
+        "prompt_tokens_details": {
+          "cached_tokens": 396
+        }
+      },
+      "timings": {
+        "cache_n": 396,
+        "prompt_n": 175,
+        "prompt_ms": 64.795,
+        "prompt_per_token_ms": 0.37025714285714284,
+        "prompt_per_second": 2700.825680993904,
+        "predicted_n": 183,
+        "predicted_ms": 2733.202,
+        "predicted_per_token_ms": 15.017593406593408,
+        "predicted_per_second": 66.58856535301817
+      },
+      "seconds": 2.8047,
+      "question_id": "FQA-1373715-04"
+    },
+    {
+      "started": "2026-12-23T11:13:49.125+00:00",
+      "messages_sha256": "227b0d87d409a79b165c652a08724327144eeaf773cfa5dc0f4325c7cf37b961",
+      "usage": {
+        "completion_tokens": 125,
+        "prompt_tokens": 559,
+        "total_tokens": 684,
+        "prompt_tokens_details": {
+          "cached_tokens": 396
+        }
+      },
+      "timings": {
+        "cache_n": 396,
+        "prompt_n": 163,
+        "prompt_ms": 62.326,
+        "prompt_per_token_ms": 0.38236809815950923,
+        "prompt_per_second": 2615.280942142926,
+        "predicted_n": 125,
+        "predicted_ms": 1860.686,
+        "predicted_per_token_ms": 15.005532258064516,
+        "predicted_per_second": 66.64208791811193
+      },
+      "seconds": 1.9481,
+      "question_id": "FQA-1373715-05"
+    },
+    {
+      "started": "2026-12-23T11:13:51.075+00:00",
+      "messages_sha256": "4c76900185ca954939db015ef0d8586e333c6a3aafe947b08ef25f3ede4f26e8",
+      "usage": {
+        "completion_tokens": 200,
+        "prompt_tokens": 603,
+        "total_tokens": 803,
+        "prompt_tokens_details": {
+          "cached_tokens": 398
+        }
+      },
+      "timings": {
+        "cache_n": 398,
+        "prompt_n": 205,
+        "prompt_ms": 69.872,
+        "prompt_per_token_ms": 0.3408390243902439,
+        "prompt_per_second": 2933.9363407373485,
+        "predicted_n": 200,
+        "predicted_ms": 2984.51,
+        "predicted_per_token_ms": 14.997537688442213,
+        "predicted_per_second": 66.6776120703231
+      },
+      "seconds": 3.0799,
+      "question_id": "FQA-1373715-06"
+    },
+    {
+      "started": "2026-12-23T11:13:54.157+00:00",
+      "messages_sha256": "cbd263bd165e2a48867f80581e33428802c1f76b0b8d011fb8e3e9036971a4ee",
+      "usage": {
+        "completion_tokens": 140,
+        "prompt_tokens": 572,
+        "total_tokens": 712,
+        "prompt_tokens_details": {
+          "cached_tokens": 398
+        }
+      },
+      "timings": {
+        "cache_n": 398,
+        "prompt_n": 174,
+        "prompt_ms": 59.953,
+        "prompt_per_token_ms": 0.3445574712643678,
+        "prompt_per_second": 2902.273447533901,
+        "predicted_n": 140,
+        "predicted_ms": 2080.882,
+        "predicted_per_token_ms": 14.970374100719425,
+        "predicted_per_second": 66.79859790223568
+      },
+      "seconds": 2.1952,
+      "question_id": "FQA-1373715-07"
+    },
+    {
+      "started": "2026-12-23T11:13:56.354+00:00",
+      "messages_sha256": "b24a26dace47a67a55d0e8a67cec5552ee1418c567175ac5d414fc794fdc47a8",
+      "usage": {
+        "completion_tokens": 154,
+        "prompt_tokens": 565,
+        "total_tokens": 719,
+        "prompt_tokens_details": {
+          "cached_tokens": 399
+        }
+      },
+      "timings": {
+        "cache_n": 399,
+        "prompt_n": 166,
+        "prompt_ms": 66.223,
+        "prompt_per_token_ms": 0.39893373493975903,
+        "prompt_per_second": 2506.6819685003697,
+        "predicted_n": 154,
+        "predicted_ms": 2309.098,
+        "predicted_per_token_ms": 15.092143790849672,
+        "predicted_per_second": 66.25963904520293
+      },
+      "seconds": 2.3912,
+      "question_id": "FQA-1373715-08"
+    },
+    {
+      "started": "2026-12-23T11:13:58.747+00:00",
+      "messages_sha256": "c1ccfaa5f480a40020e0db2978dcfed70cf4934835f95a0a4fe8d764802aa92a",
+      "usage": {
+        "completion_tokens": 169,
+        "prompt_tokens": 598,
+        "total_tokens": 767,
+        "prompt_tokens_details": {
+          "cached_tokens": 396
+        }
+      },
+      "timings": {
+        "cache_n": 396,
+        "prompt_n": 202,
+        "prompt_ms": 76.479,
+        "prompt_per_token_ms": 0.3786089108910891,
+        "prompt_per_second": 2641.2479242667923,
+        "predicted_n": 169,
+        "predicted_ms": 2513.94,
+        "predicted_per_token_ms": 14.963928571428571,
+        "predicted_per_second": 66.82737058163679
+      },
+      "seconds": 2.5974,
+      "question_id": "FQA-702165-01"
+    },
+    {
+      "started": "2026-12-23T11:14:01.347+00:00",
+      "messages_sha256": "b21f8459b96d62da82139c2815ee4480a8abdc906001687d7f0219882dac0bbc",
+      "usage": {
+        "completion_tokens": 213,
+        "prompt_tokens": 598,
+        "total_tokens": 811,
+        "prompt_tokens_details": {
+          "cached_tokens": 396
+        }
+      },
+      "timings": {
+        "cache_n": 396,
+        "prompt_n": 202,
+        "prompt_ms": 76.097,
+        "prompt_per_token_ms": 0.37671782178217816,
+        "prompt_per_second": 2654.5067479664117,
+        "predicted_n": 213,
+        "predicted_ms": 3202.871,
+        "predicted_per_token_ms": 15.107882075471698,
+        "predicted_per_second": 66.19061460795642
+      },
+      "seconds": 3.2859,
+      "question_id": "FQA-702165-02"
+    },
+    {
+      "started": "2026-12-23T11:14:04.635+00:00",
+      "messages_sha256": "0534a2963d3c2f34376f13c2a84ad85732c73e22dc89a4237f77505d3bd61ee2",
+      "usage": {
+        "completion_tokens": 141,
+        "prompt_tokens": 567,
+        "total_tokens": 708,
+        "prompt_tokens_details": {
+          "cached_tokens": 396
+        }
+      },
+      "timings": {
+        "cache_n": 396,
+        "prompt_n": 171,
+        "prompt_ms": 85.649,
+        "prompt_per_token_ms": 0.5008713450292398,
+        "prompt_per_second": 1996.520683253745,
+        "predicted_n": 141,
+        "predicted_ms": 2132.274,
+        "predicted_per_token_ms": 15.23052857142857,
+        "predicted_per_second": 65.6576031035411
+      },
+      "seconds": 2.2666,
+      "question_id": "FQA-702165-03"
+    },
+    {
+      "started": "2026-12-23T11:14:06.903+00:00",
+      "messages_sha256": "57069e514614f36c49a30a0d7e281bcebd4a9797234be1dce839cc7fa0845da3",
+      "usage": {
+        "completion_tokens": 218,
+        "prompt_tokens": 612,
+        "total_tokens": 830,
+        "prompt_tokens_details": {
+          "cached_tokens": 396
+        }
+      },
+      "timings": {
+        "cache_n": 396,
+        "prompt_n": 216,
+        "prompt_ms": 72.107,
+        "prompt_per_token_ms": 0.3338287037037037,
+        "prompt_per_second": 2995.548282413635,
+        "predicted_n": 218,
+        "predicted_ms": 3267.679,
+        "predicted_per_token_ms": 15.058428571428571,
+        "predicted_per_second": 66.4079917274616
+      },
+      "seconds": 3.3604,
+      "question_id": "FQA-702165-04"
+    },
+    {
+      "started": "2026-12-23T11:14:10.266+00:00",
+      "messages_sha256": "85aedfa80be936260473d78953789b839d1020dd21f29a11e2ca21db566d779f",
+      "usage": {
+        "completion_tokens": 157,
+        "prompt_tokens": 569,
+        "total_tokens": 726,
+        "prompt_tokens_details": {
+          "cached_tokens": 396
+        }
+      },
+      "timings": {
+        "cache_n": 396,
+        "prompt_n": 173,
+        "prompt_ms": 58.849,
+        "prompt_per_token_ms": 0.3401676300578034,
+        "prompt_per_second": 2939.7270981664938,
+        "predicted_n": 157,
+        "predicted_ms": 2348.172,
+        "predicted_per_token_ms": 15.052384615384616,
+        "predicted_per_second": 66.43465640506743
+      },
+      "seconds": 2.4479,
+      "question_id": "FQA-702165-05"
+    },
+    {
+      "started": "2026-12-23T11:14:12.716+00:00",
+      "messages_sha256": "b8648facc69667ec8c2ec767cf09592636a0f26db2de98f5e24eb8b5d4428c4f",
+      "usage": {
+        "completion_tokens": 163,
+        "prompt_tokens": 571,
+        "total_tokens": 734,
+        "prompt_tokens_details": {
+          "cached_tokens": 396
+        }
+      },
+      "timings": {
+        "cache_n": 396,
+        "prompt_n": 175,
+        "prompt_ms": 67.494,
+        "prompt_per_token_ms": 0.38568,
+        "prompt_per_second": 2592.823065753993,
+        "predicted_n": 163,
+        "predicted_ms": 2447.99,
+        "predicted_per_token_ms": 15.111049382716049,
+        "predicted_per_second": 66.17674091805931
+      },
+      "seconds": 2.5229,
+      "question_id": "FQA-702165-06"
+    },
+    {
+      "started": "2026-12-23T11:14:15.240+00:00",
+      "messages_sha256": "5c27129bfdef84e995ff899cea03940d55a32e7bb38d14a42cc4c4166a05d5ef",
+      "usage": {
+        "completion_tokens": 129,
+        "prompt_tokens": 585,
+        "total_tokens": 714,
+        "prompt_tokens_details": {
+          "cached_tokens": 396
+        }
+      },
+      "timings": {
+        "cache_n": 396,
+        "prompt_n": 189,
+        "prompt_ms": 57.487,
+        "prompt_per_token_ms": 0.3041640211640212,
+        "prompt_per_second": 3287.6998277871517,
+        "predicted_n": 129,
+        "predicted_ms": 1950.333,
+        "predicted_per_token_ms": 15.2369765625,
+        "predicted_per_second": 65.62981808747531
+      },
+      "seconds": 2.0297,
+      "question_id": "FQA-702165-07"
+    },
+    {
+      "started": "2026-12-23T11:14:17.277+00:00",
+      "messages_sha256": "e5bd147e774b8ef34fbad830daa0e2c2f3a6eabc0b77348d10839a32088ef537",
+      "usage": {
+        "completion_tokens": 201,
+        "prompt_tokens": 596,
+        "total_tokens": 797,
+        "prompt_tokens_details": {
+          "cached_tokens": 396
+        }
+      },
+      "timings": {
+        "cache_n": 396,
+        "prompt_n": 200,
+        "prompt_ms": 72.978,
+        "prompt_per_token_ms": 0.36489,
+        "prompt_per_second": 2740.5519471621587,
+        "predicted_n": 201,
+        "predicted_ms": 2999.923,
+        "predicted_per_token_ms": 14.999614999999999,
+        "predicted_per_second": 66.66837782169743
+      },
+      "seconds": 3.0883,
+      "question_id": "FQA-702165-08"
+    },
+    {
+      "started": "2026-12-23T11:14:20.367+00:00",
+      "messages_sha256": "426a2ac2ffc0a8265a5d351e861590a09bb4a3bcd7a90e68855a8c9b106e5252",
+      "usage": {
+        "completion_tokens": 144,
+        "prompt_tokens": 563,
+        "total_tokens": 707,
+        "prompt_tokens_details": {
+          "cached_tokens": 396
+        }
+      },
+      "timings": {
+        "cache_n": 396,
+        "prompt_n": 167,
+        "prompt_ms": 57.205,
+        "prompt_per_token_ms": 0.3425449101796407,
+        "prompt_per_second": 2919.325233808234,
+        "predicted_n": 144,
+        "predicted_ms": 2143.193,
+        "predicted_per_token_ms": 14.987363636363638,
+        "predicted_per_second": 66.72287563462552
+      },
+      "seconds": 2.2503,
+      "question_id": "FQA-702165-09"
+    },
+    {
+      "started": "2026-12-23T11:14:22.619+00:00",
+      "messages_sha256": "8906b286ed46419e8d54fba3a9356bfae7dc7f2d67d381be07b2a5db50c71062",
+      "usage": {
+        "completion_tokens": 166,
+        "prompt_tokens": 557,
+        "total_tokens": 723,
+        "prompt_tokens_details": {
+          "cached_tokens": 396
+        }
+      },
+      "timings": {
+        "cache_n": 396,
+        "prompt_n": 161,
+        "prompt_ms": 67.076,
+        "prompt_per_token_ms": 0.4166211180124223,
+        "prompt_per_second": 2400.262388931958,
+        "predicted_n": 166,
+        "predicted_ms": 2492.7,
+        "predicted_per_token_ms": 15.107272727272726,
+        "predicted_per_second": 66.19328439042003
+      },
+      "seconds": 2.5672,
+      "question_id": "FQA-702165-10"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 21240,
+    "completion_tokens": 5946,
+    "total_tokens": 27186
+  },
+  "predictions_sha256": "f9c7827643e99fb15adffa10a9f1bee69f0cd1d9b305c2420df1d2d42378e865",
+  "score_sha256": "612eca26eb6ddd30d74753c566d70e0698224903b8d8bb6d3539164eddf6dfa8"
+}

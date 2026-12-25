@@ -1,0 +1,203 @@
+{
+  "task": {
+    "question_id": "FQA-702165-02",
+    "company_cik": "702165",
+    "question": "Which market risks are most important for Norfolk Southern in the period covered?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:56:27.726+00:00",
+      "input": {
+        "company": "NORFOLK SOUTHERN CORP",
+        "cik": "702165",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20231231",
+          "20241231"
+        ],
+        "question": "Which market risks are most important for Norfolk Southern in the period covered?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "Item 7A quantitative qualitative disclosures market risk interest rates fuel",
+            "year": 2024
+          },
+          "call_id": "call_69af841a6f9e402e89ce6c1f62ef6db4",
+          "result": [
+            {
+              "ref": "2024:276",
+              "file": "702165/nsc-20241231.htm",
+              "page": 40,
+              "section": "Item 7A",
+              "text": "Item 7A. Quantitative and Qualitative Disclosures About Market Risk\nThe information required by this item is included in Item 7 “Management’s Discussion and Analysis of Financial Condition and Results of Operations” under the heading “Market Risks.”"
+            },
+            {
+              "ref": "2024:264",
+              "file": "702165/nsc-20241231.htm",
+              "page": 39,
+              "section": "Item 7",
+              "text": "Market Risks\nWe manage overall exposure to fluctuations in interest rates by issuing both fixed- and floating- rate debt instruments. At December 31, 2024, we have no outstanding debt subject to interest rate fluctuations. Market risk for fixed-rate debt is estimated as the potential increase in fair value resulting from a one-percentage point decrease in interest rates as of December 31, 2024 and amounts to an increase of approximately $1.5 billion to the fair value of our debt at December 31, 2024. We consider it unlikely that interest rate fluctuations applicable to these instruments will result in a material adverse effect on our financial position, results of operations, or liquidity."
+            },
+            {
+              "ref": "2024:87",
+              "file": "702165/nsc-20241231.htm",
+              "page": 12,
+              "section": "Item 1A",
+              "text": "REGULATORY AND LEGISLATIVE RISKS\nGovernmental legislation, regulation, and Executive Orders over commercial, operational, tax, safety, security, or cybersecurity matters could negatively affect us, our customers, the rail industry, or the markets we serve. Congress can enact laws, agencies can promulgate regulations, and Executive Orders can be issued that increase or alter regulation in a way that negatively affects us, our customers, the rail industry, or the markets we serve. Railroads presently are subject to commercial and operational regulation by the STB, which has jurisdiction to varying extents over rates, routes, customer access provisions, fuel surcharges, conditions of service, and the extension or abandonment of rail lines."
+            },
+            {
+              "ref": "2024:447",
+              "file": "702165/nsc-20241231.htm",
+              "page": 76,
+              "section": "Item 8",
+              "text": "The assumptions for the LTIP grants for the last three years are shown in the following table:\n2024 | 2023 | 2022\nAverage expected volatility | 28% | 27% | 27%\nAverage risk-free interest rate | 3.93% | 3.54% | 1.80%\nAverage expected option term | 6.7 years | 7.0 years | 6.5 years"
+            },
+            {
+              "ref": "2024:195",
+              "file": "702165/nsc-20241231.htm",
+              "page": 29,
+              "section": "Item 7",
+              "text": "The table below reflects the components of the revenue change by major commodity group.\n2024 vs. 2023 | 2023 vs. 2022\nIncrease (Decrease) | Increase (Decrease)\n($ in millions)\nMerchandise | Intermodal | Coal | Merchandise | Intermodal | Coal\nVolume | $64 | $231 | $19 | $26 | $(85) | $(19)\nFuel surcharge\nrevenue | (131) | (101) | (29) | (119) | (208) | (23)\nRate, mix and\nother | 184 | (178) | (92) | 115 | (298) | 22\nTotal | $117 | $(48) | $(102) | $22 | $(591) | $(20)"
+            }
+          ],
+          "ok": true,
+          "ms": 64.0
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "fuel price fluctuations fuel surcharges economic conditions demand competition risk",
+            "year": 2024,
+            "limit": 6
+          },
+          "call_id": "call_4d616cab4bc84118a5f7cd7885984d99",
+          "result": [
+            {
+              "ref": "2024:196",
+              "file": "702165/nsc-20241231.htm",
+              "page": 29,
+              "section": "Item 7",
+              "text": "Approximately 95% of our revenue base is covered by contracts that include negotiated fuel surcharges. Fuel surcharge revenues totaled $962 million, $1.2 billion, and $1.6 billion in 2024, 2023, and 2022, respectively. The decline in fuel surcharge revenues in each period was primarily driven by fluctuations in fuel commodity prices."
+            },
+            {
+              "ref": "2024:202",
+              "file": "702165/nsc-20241231.htm",
+              "page": 30,
+              "section": "Item 7",
+              "text": "Metals and construction revenues were higher in 2024 but lower in 2023 compared with the prior years. In 2024, the increase was driven by higher average revenue per unit due to favorable price, partially offset by lower fuel surcharge revenue, and higher volume. Increased volume was due to higher demand in aggregates, kaolin, miscellaneous construction, and scrap metal, partially offset by lower demand for coil steel shipments. In 2023, the decline in revenue was driven by lower average revenue per unit, the result of decreased fuel surcharge revenue partially offset by increased price. Volumes were nearly unchanged as reduced shipments of kaolin and construction materials were offset by volume gains in coil steel and scrap metal. The volume declines in kaolin were largely driven by lower demand, while the declines in construction materials were due to lower demand, extended cycle times and service challenges."
+            },
+            {
+              "ref": "2024:198",
+              "file": "702165/nsc-20241231.htm",
+              "page": 29,
+              "section": "Item 7",
+              "text": "Agriculture, forest and consumer products revenues decreased slightly in 2024 but increased in 2023 compared with the prior years. In 2024, the decrease was the result of lower average revenue per unit driven by lower fuel surcharge revenue, partially offset by increased price, and increased volume. Increased volume in soybeans, corn, and feed were partially offset by lower volume in fertilizers and ethanol. Soybean volume increased due to spot opportunities. Increased corn and feed volumes were the result of customers shifting from truck to rail service to meet market demands. The decrease in fertilizer volume was driven by lower potash shipments due to customer operational issues and cost pressures. Ethanol volume declined primarily as a result of decreased demand. In 2023, higher revenues were the result of increased volume. Average revenue per unit was flat, the result of lower fuel surcharge revenue offset by pricing gains."
+            },
+            {
+              "ref": "2024:204",
+              "file": "702165/nsc-20241231.htm",
+              "page": 30,
+              "section": "Item 7",
+              "text": "Automotive revenues rose in both 2024 and 2023 compared with the prior years. The increase in revenues in 2024 was driven by slightly higher average revenue per unit driven by increased price, partially offset by lower fuel surcharge revenue, and slightly higher volume. Volume increases were due to improvements in equipment availability and their cycle time paired with higher demand, mostly offset by reduced production and quality holds at certain manufacturers, and extended plant shutdowns. The increase in revenues in 2023 was driven by increased volume and higher average revenue per unit, driven by favorable price. Volume increases were due to higher finished vehicle inventory levels available for rail transportation and improved equipment cycle times."
+            },
+            {
+              "ref": "2024:117",
+              "file": "702165/nsc-20241231.htm",
+              "page": 16,
+              "section": "Item 1A",
+              "text": "We may be negatively affected by energy prices. Fuel and energy costs have a significant impact on our operations. Volatility in energy prices could have a significant effect on a variety of items including, but not limited to: the economy; demand for transportation services; business related to the energy sector, including crude oil, natural gas, and coal; fuel prices; and, fuel surcharges, each of which could have a material impact on our business and results of operations. In addition, we may also experience a disruption in energy supplies as a result of new or increased regulation, as a result of war or geopolitical conflicts, weather-related events or natural disasters, or other factors beyond our control, which could have a material adverse effect on our business."
+            },
+            {
+              "ref": "2024:200",
+              "file": "702165/nsc-20241231.htm",
+              "page": 29,
+              "section": "Item 7",
+              "text": "Chemicals revenues increased in 2024 but decreased in 2023 compared with the prior years. In 2024, the increase in revenues was driven by higher average revenue per unit driven by increased price, partially offset by lower fuel surcharge revenue, and volume growth. Solid waste and organic chemicals volume increased due to stronger demand. These increases were slightly offset by declines in crude oil and petroleum products. Volume declines in crude oil were due to a market share shift, while declines in petroleum were related to the conclusion of a spot opportunity handled last year to support a customer during a refinery outage. In 2023, the decrease was as a result"
+            }
+          ],
+          "ok": true,
+          "ms": 42.783
+        },
+        {
+          "number": 3,
+          "tool": "search",
+          "args": {
+            "query": "economic downturn cyclical demand competition trucking market risks",
+            "year": 2024,
+            "limit": 5
+          },
+          "call_id": "call_5a5526ea349145e689ea7b86f714efb5",
+          "result": [
+            {
+              "ref": "2024:276",
+              "file": "702165/nsc-20241231.htm",
+              "page": 40,
+              "section": "Item 7A",
+              "text": "Item 7A. Quantitative and Qualitative Disclosures About Market Risk\nThe information required by this item is included in Item 7 “Management’s Discussion and Analysis of Financial Condition and Results of Operations” under the heading “Market Risks.”"
+            },
+            {
+              "ref": "2024:207",
+              "file": "702165/nsc-20241231.htm",
+              "page": 30,
+              "section": "Item 7",
+              "text": "Domestic volume increased in 2024 but decreased in 2023 compared with the prior years. In 2024, volume increased due to growth in new and existing customers and improved service, partially offset by reduced demand for premium shipments. In 2023, volume declined due to a decrease in freight demand as a result of reduced consumer consumption combined with high inventories, and increased truck competition."
+            },
+            {
+              "ref": "2024:139",
+              "file": "702165/nsc-20241231.htm",
+              "page": 18,
+              "section": "Item 1A",
+              "text": "MACROECONOMIC AND MARKET RISKS\nWe may be negatively impacted by changes in general economic conditions. Because our business is dependent on the rail shipping needs of our customers, negative changes in domestic and global economic conditions,"
+            },
+            {
+              "ref": "2024:140",
+              "file": "702165/nsc-20241231.htm",
+              "page": 19,
+              "section": "Item 1A",
+              "text": "including reduced import and export volumes, could affect the producers and consumers of the freight we carry. Recessionary economic cycles and downturns in customers’ business cycles, especially in market segments and industries where we have a significant concentration of customers, may substantially reduce our volumes, and lead to excess capacity in the industry, resulting in pressure on rates we are able to obtain for our services. Economic conditions could also result in bankruptcies of one or more of our customers. Changes in general economic conditions are beyond our control, and it may be difficult for us to adjust our business model. We are impacted by industrial production, inflation, unemployment, and consumer spending. We have been and may in the future be, materially impacted by adverse developments in these aspects of the economy."
+            },
+            {
+              "ref": "2024:198",
+              "file": "702165/nsc-20241231.htm",
+              "page": 29,
+              "section": "Item 7",
+              "text": "Agriculture, forest and consumer products revenues decreased slightly in 2024 but increased in 2023 compared with the prior years. In 2024, the decrease was the result of lower average revenue per unit driven by lower fuel surcharge revenue, partially offset by increased price, and increased volume. Increased volume in soybeans, corn, and feed were partially offset by lower volume in fertilizers and ethanol. Soybean volume increased due to spot opportunities. Increased corn and feed volumes were the result of customers shifting from truck to rail service to meet market demands. The decrease in fertilizer volume was driven by lower potash shipments due to customer operational issues and cost pressures. Ethanol volume declined primarily as a result of decreased demand. In 2023, higher revenues were the result of increased volume. Average revenue per unit was flat, the result of lower fuel surcharge revenue offset by pricing gains."
+            }
+          ],
+          "ok": true,
+          "ms": 24.791
+        }
+      ],
+      "usage": {
+        "totalTokens": 10339,
+        "inputTokens": 10080,
+        "cachedInputTokens": 7276,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 259,
+        "reasoningOutputTokens": 16
+      },
+      "model_requests": 4,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28b-9be2-7410-82d7-04a1fcfa670b",
+      "isolated": true,
+      "turn_ms": 10841,
+      "response": {
+        "answer": "Norfolk Southern’s most important market risks in 2024 were economic demand, fuel prices, and interest rates. Recessions, weaker industrial production and trade, and competition can reduce freight volumes and pricing. Fuel volatility matters despite surcharge coverage on approximately 95% of revenue; surcharge revenue fell to $962 million from $1.2 billion in 2023. Interest-rate risk was less concerning: no debt was floating-rate at year-end, although a one-percentage-point rate decrease would increase debt fair value by approximately $1.5 billion.",
+        "evidence": [
+          1,
+          2,
+          3
+        ]
+      },
+      "finished": "2026-12-23T10:56:39.180+00:00",
+      "seconds": 11.453
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-702165-02",
+    "answer": "Norfolk Southern’s most important market risks in 2024 were economic demand, fuel prices, and interest rates. Recessions, weaker industrial production and trade, and competition can reduce freight volumes and pricing. Fuel volatility matters despite surcharge coverage on approximately 95% of revenue; surcharge revenue fell to $962 million from $1.2 billion in 2023. Interest-rate risk was less concerning: no debt was floating-rate at year-end, although a one-percentage-point rate decrease would increase debt fair value by approximately $1.5 billion."
+  }
+}

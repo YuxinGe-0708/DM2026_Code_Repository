@@ -1,0 +1,95 @@
+{
+  "task": {
+    "question_id": "FQA-1682852-04",
+    "company_cik": "1682852",
+    "question": "What are the company's primary market risk exposures?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:55:54.758+00:00",
+      "input": {
+        "company": "Moderna, Inc.",
+        "cik": "1682852",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20231231",
+          "20241231"
+        ],
+        "question": "What are the company's primary market risk exposures?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "quantitative and qualitative disclosures about market risk"
+          },
+          "call_id": "call_def1657889f243979410abceaf8ba062",
+          "result": [
+            {
+              "ref": "2024:950",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 96,
+              "section": "Item 7A",
+              "text": "Item 7A. Quantitative and Qualitative Disclosures about Market Risk\nInterest Rate Risk\nAs of December 31, 2024 and 2023, we had cash, cash equivalents, restricted cash, and investments in marketable securities of $9.5 billion and $13.3 billion, respectively. Our investment portfolio comprises money market funds and marketable debt securities (including U.S. Treasury securities, debt securities of U.S. government agencies and corporate entities, and commercial paper), which are classified as available-for-sale securities. Our primary investment objectives are the preservation of capital and the maintenance of liquidity, and our investment policy defines allowable investments based on quality of the institutions and financial instruments designed to minimize risk exposure. Our exposure to interest rate sensitivity is affected by changes in the general level of U.S. interest rates."
+            },
+            {
+              "ref": "2024:951",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 96,
+              "section": "Item 7A",
+              "text": "Our marketable securities are subject to interest rate risk and will fall in value if market interest rates increase. Due to the short-term maturities and low risk profiles of our investments, we do not anticipate a significant exposure to interest rate risk. If market interest rates were to increase immediately and uniformly by one percentage point from levels at December 31, 2024, the net fair value of our marketable securities would decrease by approximately $53 million."
+            },
+            {
+              "ref": "2024:952",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 96,
+              "section": "Item 7A",
+              "text": "Foreign Currency Risk\nWe transact business in various foreign currencies and have international sales and expenses denominated in foreign currencies. Therefore, we are exposed to certain risks arising from both our business operations and economic conditions. For the year ended December 31, 2024, our revenue generating activities and operations continued to be primarily denominated in U.S. dollars. However, we maintained a significant exposure to foreign currency risk, particularly in the Australian dollar, Brazilian real, British pound, and Canadian dollar markets."
+            },
+            {
+              "ref": "2024:956",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 96,
+              "section": "Item 7A",
+              "text": "We enter into these foreign exchange contracts to hedge our monetary assets and liabilities denominated in foreign currency in the normal course of business and accordingly, they are not speculative in nature. We believe the counterparties to our foreign currency forward contracts are creditworthy multinational commercial banks. While we believe the risk of counterparty nonperformance is not material, a sustained decline in the financial stability of financial institutions as a result of disruption in the financial markets could affect our ability to secure creditworthy counterparties for our foreign currency hedging programs."
+            },
+            {
+              "ref": "2024:957",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 96,
+              "section": "Item 7A",
+              "text": "Notwithstanding our efforts to mitigate some foreign currency exchange risks, there can be no assurance that our hedging activities will adequately protect us against the risks associated with foreign currency fluctuations. As of December 31, 2024, a hypothetical adverse movement of 10 percent in foreign currency exchange rates compared to the U.S. dollars across all maturities would have resulted in potential declines in the fair value on our foreign currency forward contracts used in balance sheet hedging of approximately $36 million. We expect that any increase or decrease in the fair value of the portfolio would be substantially offset by increases or decreases in the underlying exposures being hedged."
+            }
+          ],
+          "ok": true,
+          "ms": 32.334
+        }
+      ],
+      "usage": {
+        "totalTokens": 3301,
+        "inputTokens": 3154,
+        "cachedInputTokens": 1171,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 147,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 2,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28b-1b28-78b2-b985-2b9fde74363e",
+      "isolated": true,
+      "turn_ms": 6538,
+      "response": {
+        "answer": "Moderna’s primary market risks are interest rates and foreign currency fluctuations. At December 31, 2024, a 1-percentage-point rate increase would reduce its marketable securities’ fair value by approximately $53 million, although short maturities limit exposure. Significant currency exposures include the Australian dollar, Brazilian real, British pound and Canadian dollar. A hypothetical 10% adverse currency movement would reduce forward contracts’ fair value by approximately $36 million, substantially offset by changes in the underlying hedged exposures.",
+        "evidence": [
+          1
+        ]
+      },
+      "finished": "2026-12-23T10:56:01.872+00:00",
+      "seconds": 7.113
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1682852-04",
+    "answer": "Moderna’s primary market risks are interest rates and foreign currency fluctuations. At December 31, 2024, a 1-percentage-point rate increase would reduce its marketable securities’ fair value by approximately $53 million, although short maturities limit exposure. Significant currency exposures include the Australian dollar, Brazilian real, British pound and Canadian dollar. A hypothetical 10% adverse currency movement would reduce forward contracts’ fair value by approximately $36 million, substantially offset by changes in the underlying hedged exposures."
+  }
+}

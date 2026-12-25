@@ -1,0 +1,96 @@
+{
+  "task": {
+    "question_id": "FQA-1640147-06",
+    "company_cik": "1640147",
+    "question": "What major strategic product and technology initiatives did the company emphasize?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:52:38.045+00:00",
+      "input": {
+        "company": "Snowflake Inc.",
+        "cik": "1640147",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20240131",
+          "20250131"
+        ],
+        "question": "What major strategic product and technology initiatives did the company emphasize?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "product technology strategy initiatives AI Snowpark",
+            "year": 2025
+          },
+          "call_id": "call_208c5bd155a2483e9be1aff06781e4df",
+          "result": [
+            {
+              "ref": "2025:230",
+              "file": "1640147/snow-20250131.htm",
+              "page": 25,
+              "section": "Item 1A",
+              "text": "•our ability to execute on our business strategy, including our strategies related to the AI Data Cloud, such as Snowpark, the Snowflake Marketplace, and Snowflake Cortex AI;"
+            },
+            {
+              "ref": "2025:528",
+              "file": "1640147/snow-20250131.htm",
+              "page": 58,
+              "section": "Item 7",
+              "text": "Key Factors Affecting Our Performance\nAdoption of our Platform and Expansion of the AI Data Cloud\nOur future success depends in large part on the market adoption of our platform, including new product functionality, such as, Snowpark and our artificial intelligence and machine learning technology (AI Technology), such as Snowflake Cortex AI. While we see growing demand for our platform, particularly from large enterprises, many of these organizations have invested substantial technical, financial, and personnel resources in their existing database products or big data offerings. In addition, customers’ use of our AI Technology is often dependent on their ability to meet evolving regulatory standards, successfully complete internal compliance reviews, and enter into mutually acceptable contractual terms."
+            },
+            {
+              "ref": "2025:58",
+              "file": "1640147/snow-20250131.htm",
+              "page": 6,
+              "section": "Item 1",
+              "text": "In 2023, we launched Snowpark Container Services, a fully managed container platform designed to facilitate the deployment, management, and scaling of containerized applications and AI models within our ecosystem. Snowpark Container Services are used in several of our product categories, including AI and applications. In 2024, we announced Snowflake Intelligence, within our AI product category, to enable our customers to create data agents, empowering business users to take actions on structured and unstructured data without the need for technical knowledge or coding skills. We continue to invest in our Native Application program to help companies build, operate, and market applications in the AI Data Cloud by supporting developers across all stages of the application journey."
+            },
+            {
+              "ref": "2025:57",
+              "file": "1640147/snow-20250131.htm",
+              "page": 6,
+              "section": "Item 1",
+              "text": "Our platform supports a wide range of product categories that enable our customers’ most important business objectives, including analytics, data engineering, AI, and applications and collaboration. We are committed to expanding our platform’s product features and use cases and supporting developers in building their applications and businesses. Many of our product features help power multiple product categories. In 2021, we launched Snowpark for Java and Scala to allow developers to build in the language of their choice, and in 2022 we added support for Python. Snowpark brings the power of Python and Java to our platform and complements many use cases for our customers across several product categories, including data engineering and AI."
+            },
+            {
+              "ref": "2025:189",
+              "file": "1640147/snow-20250131.htm",
+              "page": 20,
+              "section": "Item 1A",
+              "text": "Our future success depends on our ability to continue to innovate rapidly and effectively and increase customer adoption of our platform and the AI Data Cloud, including the Snowflake Marketplace and Snowpark."
+            }
+          ],
+          "ok": true,
+          "ms": 11.019
+        }
+      ],
+      "usage": {
+        "totalTokens": 2286,
+        "inputTokens": 2164,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 122,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 2,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a288-1b10-7f80-b134-3d2a31f331d8",
+      "isolated": true,
+      "turn_ms": 6939,
+      "response": {
+        "answer": "Snowflake prioritized expanding its AI Data Cloud through Cortex AI, Snowflake Intelligence, and Snowpark, including Python, Java, and managed container support. It also emphasized growing the Snowflake Marketplace and Native Application program so developers could build, operate, and distribute applications on its platform. These initiatives aimed to broaden adoption across analytics, data engineering, AI, and collaboration.",
+        "evidence": [
+          1
+        ]
+      },
+      "finished": "2026-12-23T10:52:45.694+00:00",
+      "seconds": 7.649
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1640147-06",
+    "answer": "Snowflake prioritized expanding its AI Data Cloud through Cortex AI, Snowflake Intelligence, and Snowpark, including Python, Java, and managed container support. It also emphasized growing the Snowflake Marketplace and Native Application program so developers could build, operate, and distribute applications on its platform. These initiatives aimed to broaden adoption across analytics, data engineering, AI, and collaboration."
+  }
+}

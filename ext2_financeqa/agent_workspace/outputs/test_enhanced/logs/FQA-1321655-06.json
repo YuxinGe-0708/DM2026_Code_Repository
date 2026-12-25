@@ -1,0 +1,171 @@
+{
+  "task": {
+    "question_id": "FQA-1321655-06",
+    "company_cik": "1321655",
+    "question": "Which product platforms are central to the business and how are they evolving?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:57:46.903+00:00",
+      "input": {
+        "company": "Palantir Technologies Inc.",
+        "cik": "1321655",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20241231"
+        ],
+        "question": "Which product platforms are central to the business and how are they evolving?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "Gotham Foundry Apollo AIP platforms"
+          },
+          "call_id": "call_5f9045d8c0a4466780f0912a37da3bdf",
+          "result": [
+            {
+              "ref": "2024:50",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 5,
+              "section": "Item 1",
+              "text": "Our Platforms\nWe have built four principal software platforms: Gotham, Foundry, Apollo, and AIP. Our software platforms provide the critical infrastructure needed to integrate our customers’ data and operations and run their software in virtually any environment."
+            },
+            {
+              "ref": "2024:705",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 66,
+              "section": "Item 7",
+              "text": "We have built four principal software platforms, Gotham, Foundry, Apollo, and our Artificial Intelligence Platform (“AIP”). Gotham and Foundry enable institutions to transform massive amounts of information into an integrated data asset that reflects their operations, and AIP leverages the power of our existing machine learning technologies alongside generative AI models, including large language models (“LLMs”), directly within Gotham and/or Foundry to help operationalize AI on enterprise data."
+            },
+            {
+              "ref": "2024:45",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 4,
+              "section": "Item 1",
+              "text": "We have built four principal software platforms, Palantir Gotham (“Gotham”), Palantir Foundry (“Foundry”), Palantir Apollo (“Apollo”), and Palantir Artificial Intelligence Platform (“AIP”). Gotham and Foundry enable institutions to transform massive amounts of information into an integrated data asset that reflects their operations, and AIP leverages the power of our existing machine learning technologies alongside generative AI models, including large language models (“LLMs”), directly within Gotham and/or Foundry to help operationalize AI on enterprise data. For over a decade, Gotham has surfaced insights for global defense agencies, the intelligence community, disaster relief organizations and beyond. And Foundry is becoming a central operating system not only for individual institutions but also for entire industries."
+            },
+            {
+              "ref": "2024:53",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 5,
+              "section": "Item 1",
+              "text": "Despite their differences, Gotham and Foundry both serve as central operating systems for our customers. While they vary in specific functionality, they align in approach. AIP provides an integrated architecture to Gotham and Foundry that can bring AI to every decision. These platforms, backed by Apollo, can be deployed in almost any environment."
+            },
+            {
+              "ref": "2024:59",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 6,
+              "section": "Item 1",
+              "text": "turn organizations’ actions and processes into tools for humans and LLM-driven agents. AIP can allow organizations to power operational use of AI and LLMs with interfaces for decision making, feedback, and safe hand-off among AI agents and human operators with wide-spectrum security and audit controls, which allow for granular control over model usage and integrated human review checkpoints throughout the workflows. AIP is seamlessly bundled with existing Palantir offerings such as the Foundry, Gotham, and Apollo platforms."
+            }
+          ],
+          "ok": true,
+          "ms": 25.59
+        },
+        {
+          "number": 2,
+          "tool": "read",
+          "args": {
+            "ref": "2024:53",
+            "radius": 4
+          },
+          "call_id": "call_56e0f980f2a24f7e907f1586eeaec977",
+          "result": [
+            {
+              "ref": "2024:49",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 5,
+              "section": "Item 1",
+              "text": "Recent crises and systemic shocks, such as the ongoing Russia-Ukraine and Israel conflicts, have made clear to many of our customers that accommodating the extended timelines ordinarily required to realize results from implementing new software solutions is not a viable option. As a result, customers are increasingly adopting our software, which can be ready in days, over internal software development efforts, which may take months or years. See further discussion in the section titled “Management’s Discussion and Analysis of Financial Condition and Results of Operations—Macroeconomic Trends.”"
+            },
+            {
+              "ref": "2024:50",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 5,
+              "section": "Item 1",
+              "text": "Our Platforms\nWe have built four principal software platforms: Gotham, Foundry, Apollo, and AIP. Our software platforms provide the critical infrastructure needed to integrate our customers’ data and operations and run their software in virtually any environment."
+            },
+            {
+              "ref": "2024:51",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 5,
+              "section": "Item 1",
+              "text": "The vertically integrated nature of these platforms allows users of varying technical abilities to collaborate effectively in our platforms. Data engineers can integrate new data sources, analysts can clean and transform data, data scientists can write models, business users can conduct daily workflows, and senior leaders can make critical decisions. With AIP, trusted data from relevant sources can be integrated into business logic, machine-language models, optimizers, and other computations spread across varying environments to power enterprise and government processes and help drive critical decisions. Customers may bundle these platforms together as a single ecosystem."
+            },
+            {
+              "ref": "2024:52",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 5,
+              "section": "Item 1",
+              "text": "Data, analyses, decisions, and the metadata around each are secured with fine-grained access controls that propagate from source data to shared analyses. Each platform is comprised of user-facing applications that may be targeted to the specific industries and sectors in which they are used."
+            },
+            {
+              "ref": "2024:53",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 5,
+              "section": "Item 1",
+              "text": "Despite their differences, Gotham and Foundry both serve as central operating systems for our customers. While they vary in specific functionality, they align in approach. AIP provides an integrated architecture to Gotham and Foundry that can bring AI to every decision. These platforms, backed by Apollo, can be deployed in almost any environment."
+            },
+            {
+              "ref": "2024:54",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 5,
+              "section": "Item 1",
+              "text": "Similarly, customers can now use Apollo to enable continuous deployment, configuration management, and central software operations management across almost any environment for their own software products."
+            },
+            {
+              "ref": "2024:55",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 5,
+              "section": "Item 1",
+              "text": "Gotham\nGotham enables users to identify patterns hidden deep within datasets, ranging from signals intelligence sources to reports from confidential informants. It also facilitates the hand-off between analysts and operational users, helping operators plan and execute real-world responses to threats that have been identified within the platform. Gotham is now used broadly across government functions."
+            },
+            {
+              "ref": "2024:56",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 5,
+              "section": "Item 1",
+              "text": "Foundry\nFoundry transforms the ways organizations operate by creating a central operating system for their data. Individual users can integrate and analyze the data they need in one place. The speed with which users can experiment and test new ideas is what makes the software stick."
+            },
+            {
+              "ref": "2024:57",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 5,
+              "section": "Item 1",
+              "text": "Data projects often fail because the steps and methods used to build data pipelines are difficult to understand and recreate. We built Foundry’s backend to solve the root of this problem. The platform’s graphical interface does the rest, allowing users to track and trace their pipelines so they know what the rows and columns in their tables represent and why they are there. All of our commercial customers now use it, as do several of our government customers."
+            }
+          ],
+          "ok": true,
+          "ms": 1.914
+        }
+      ],
+      "usage": {
+        "totalTokens": 5961,
+        "inputTokens": 5810,
+        "cachedInputTokens": 3009,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 151,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28c-d1c0-7e02-910c-ed9cad3ae35e",
+      "isolated": true,
+      "turn_ms": 8604,
+      "response": {
+        "answer": "Palantir’s four core platforms are Gotham, Foundry, Apollo and AIP. Gotham integrates data for government operations, while Foundry serves as a central data operating system for commercial and increasingly government customers. Apollo enables continuous software deployment across environments. AIP is extending Gotham and Foundry with generative AI and large language models, embedding AI into operational decisions with security controls and human oversight.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:57:56.265+00:00",
+      "seconds": 9.361
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1321655-06",
+    "answer": "Palantir’s four core platforms are Gotham, Foundry, Apollo and AIP. Gotham integrates data for government operations, while Foundry serves as a central data operating system for commercial and increasingly government customers. Apollo enables continuous software deployment across environments. AIP is extending Gotham and Foundry with generative AI and large language models, embedding AI into operational decisions with security controls and human oversight."
+  }
+}

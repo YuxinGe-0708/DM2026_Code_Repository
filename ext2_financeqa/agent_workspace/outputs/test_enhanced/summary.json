@@ -1,0 +1,25 @@
+{
+  "started": "2026-12-23T10:57:37.677+00:00",
+  "finished": "2026-12-23T10:58:23.263+00:00",
+  "questions": 19,
+  "attempts": 19,
+  "wall_seconds": 45.586,
+  "question_seconds": 201.923,
+  "usage": {
+    "totalTokens": 150277,
+    "inputTokens": 146534,
+    "cachedInputTokens": 92361,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 3743,
+    "reasoningOutputTokens": 182
+  },
+  "model_requests": 61,
+  "tool_counts": {
+    "annual": 3,
+    "search": 24,
+    "calculate": 7,
+    "read": 8
+  },
+  "tool_errors": 0,
+  "predictions_sha256": "0211a3a775442dbefc388de4ca3ab1fd81975e7c6d9b9a8f26a7d6919f95a14c"
+}

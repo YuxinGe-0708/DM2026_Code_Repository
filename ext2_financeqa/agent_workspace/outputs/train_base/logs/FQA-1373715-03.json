@@ -1,0 +1,190 @@
+{
+  "task": {
+    "question_id": "FQA-1373715-03",
+    "company_cik": "1373715",
+    "question": "How is the company positioned with respect to AI (Now Assist) and what is the recent trend?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:53:06.104+00:00",
+      "input": {
+        "company": "ServiceNow, Inc.",
+        "cik": "1373715",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20241231"
+        ],
+        "question": "How is the company positioned with respect to AI (Now Assist) and what is the recent trend?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "Now Assist"
+          },
+          "call_id": "call_e1a42a6f23654d599b170e58d355bee9",
+          "result": [
+            {
+              "ref": "2024:70",
+              "file": "1373715/now-20241231.htm",
+              "page": 10,
+              "section": "Item 1",
+              "text": "App Engine can also be used in conjunction with Now Assist for Creator, our AI solution, to quickly create and scale apps on the Now Platform. Trained on code from ServiceNow engineering, results generated with Now Assist for Creator are generally higher quality and more scalable and secure than other code generation technology. This solution includes text-to-code, which converts natural language text into high-quality code suggestions, and in some cases into complete code, enabling faster development and increased productivity."
+            },
+            {
+              "ref": "2024:55",
+              "file": "1373715/now-20241231.htm",
+              "page": 8,
+              "section": "Item 1",
+              "text": "Manufacturing | Manufacturing Commercial Operations uses Now Assist and automated workflows to streamline sales, support and service processes, accelerate order fulfillment, optimize customer experiences and drive revenue growth for manufacturers.\nPublic Sector | Public Sector Digital Services uses Now Assist to empower governments of all sizes to build seamless experiences at scale. Agencies can share a single instance to facilitate complete collaboration, thereby increasing the speed of service delivery and adding transparency."
+            },
+            {
+              "ref": "2024:46",
+              "file": "1373715/now-20241231.htm",
+              "page": 6,
+              "section": "Item 1",
+              "text": "Now Assist for SPM, our AI solution, helps ensure that business demands, related task documentations and feedback, are communicated clearly, efficiently and effectively.\nCustomer and Industry Workflows"
+            },
+            {
+              "ref": "2024:63",
+              "file": "1373715/now-20241231.htm",
+              "page": 9,
+              "section": "Item 1",
+              "text": "Now Assist for LSD, our AI solution, provides practitioners with auto-generated summaries of their legal requests and matters, thereby allowing them to more easily track and manage these workstreams."
+            },
+            {
+              "ref": "2024:54",
+              "file": "1373715/now-20241231.htm",
+              "page": 8,
+              "section": "Item 1",
+              "text": "Financial Services | Financial Services Operations allows banking and insurance institutions to reduce contact center volumes with Now Assist. It provides frictionless service experiences that use AI across teams and systems and ensures compliance with embedded controls.\nHealthcare and Life Sciences | Healthcare and Life Sciences Service Management uses Now Assist to allow organizations to enhance patient care, unlock productivity and streamline operations. Clinical Device Management provides a single dashboard from which healthcare providers may efficiently manage and service clinical devices, while also improving their ability to meet compliance requirements."
+            }
+          ],
+          "ok": true,
+          "ms": 4.909
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "Now Assist adoption revenue growth generative AI"
+          },
+          "call_id": "call_25f1806315344a0fac917a00ab8dce99",
+          "result": [
+            {
+              "ref": "2024:24",
+              "file": "1373715/now-20241231.htm",
+              "page": 3,
+              "section": "Item 1",
+              "text": "Artificial Intelligence (“AI”), particularly Generative AI (“GenAI”) and agentic AI, is driving a new wave of technology transformation. We are an early leader in applying AI to enterprise workflows and are working to remain at the forefront of AI as we continue to execute our product roadmap. As an AI platform for business transformation, the Now Platform has embedded Now Assist, our AI solution available for certain products at an additional cost, to help enhance user productivity and efficiency, thereby accelerating our customers’ return on investment in the Now Platform."
+            },
+            {
+              "ref": "2024:55",
+              "file": "1373715/now-20241231.htm",
+              "page": 8,
+              "section": "Item 1",
+              "text": "Manufacturing | Manufacturing Commercial Operations uses Now Assist and automated workflows to streamline sales, support and service processes, accelerate order fulfillment, optimize customer experiences and drive revenue growth for manufacturers.\nPublic Sector | Public Sector Digital Services uses Now Assist to empower governments of all sizes to build seamless experiences at scale. Agencies can share a single instance to facilitate complete collaboration, thereby increasing the speed of service delivery and adding transparency."
+            },
+            {
+              "ref": "2024:46",
+              "file": "1373715/now-20241231.htm",
+              "page": 6,
+              "section": "Item 1",
+              "text": "Now Assist for SPM, our AI solution, helps ensure that business demands, related task documentations and feedback, are communicated clearly, efficiently and effectively.\nCustomer and Industry Workflows"
+            },
+            {
+              "ref": "2024:63",
+              "file": "1373715/now-20241231.htm",
+              "page": 9,
+              "section": "Item 1",
+              "text": "Now Assist for LSD, our AI solution, provides practitioners with auto-generated summaries of their legal requests and matters, thereby allowing them to more easily track and manage these workstreams."
+            },
+            {
+              "ref": "2024:70",
+              "file": "1373715/now-20241231.htm",
+              "page": 10,
+              "section": "Item 1",
+              "text": "App Engine can also be used in conjunction with Now Assist for Creator, our AI solution, to quickly create and scale apps on the Now Platform. Trained on code from ServiceNow engineering, results generated with Now Assist for Creator are generally higher quality and more scalable and secure than other code generation technology. This solution includes text-to-code, which converts natural language text into high-quality code suggestions, and in some cases into complete code, enabling faster development and increased productivity."
+            }
+          ],
+          "ok": true,
+          "ms": 12.688
+        },
+        {
+          "number": 3,
+          "tool": "search",
+          "args": {
+            "query": "generative AI demand 2024 growth"
+          },
+          "call_id": "call_ae92a79844b34089a89a9e9dbe05f5dc",
+          "result": [
+            {
+              "ref": "2024:24",
+              "file": "1373715/now-20241231.htm",
+              "page": 3,
+              "section": "Item 1",
+              "text": "Artificial Intelligence (“AI”), particularly Generative AI (“GenAI”) and agentic AI, is driving a new wave of technology transformation. We are an early leader in applying AI to enterprise workflows and are working to remain at the forefront of AI as we continue to execute our product roadmap. As an AI platform for business transformation, the Now Platform has embedded Now Assist, our AI solution available for certain products at an additional cost, to help enhance user productivity and efficiency, thereby accelerating our customers’ return on investment in the Now Platform."
+            },
+            {
+              "ref": "2024:161",
+              "file": "1373715/now-20241231.htm",
+              "page": 19,
+              "section": "Item 1A",
+              "text": "Incorporating AI technology into our offerings may result in operational, legal, regulatory, ethical and other challenges.\nWe are increasingly innovating and expanding offerings on our platform by integrating AI technology. We expect AI to be an increasingly important driver of future growth, although, like many innovations, it presents risks and uncertainties that may impact our ability to realize its desired or anticipated benefits for our business."
+            },
+            {
+              "ref": "2024:103",
+              "file": "1373715/now-20241231.htm",
+              "page": 13,
+              "section": "Item 1",
+              "text": "People Led | Data Driven | AI Powered\nDeliver on the People Pact through a product mindset that puts the user at the center of all program, process, and service delivery design | Recruit and retain an inclusive and agile workforce through data use that accelerates growth and mitigates bias | Make it easy to create and use AI to maximize talent impact and value"
+            },
+            {
+              "ref": "2024:108",
+              "file": "1373715/now-20241231.htm",
+              "page": 14,
+              "section": "Item 1",
+              "text": "Learning and Development\nOur global learning and development programs, under the ServiceNow University (“SNU”) umbrella, deliver skilling tools and processes, and technical AI, industry, professional and leadership programs. SNU empowers employees, customers, partners and future talent with advanced skills. SNU combines education and experience, leveraging the Now Platform to fuel continuous growth in talent."
+            },
+            {
+              "ref": "2024:79",
+              "file": "1373715/now-20241231.htm",
+              "page": 11,
+              "section": "Item 1",
+              "text": "ServiceNow Impact\nServiceNow Impact helps our customers accelerate the value they realize with our products and solutions. Through our subscription-based model, we offer our customers software tools and AI-driven recommendations that help increase adoption of ServiceNow solutions within their organizations, as well as with their customers. It also proactively monitors platform health, and tracks and reports on key platform metrics. In addition, ServiceNow Impact customers have access to designated experts, on-demand training, technical support and other services."
+            }
+          ],
+          "ok": true,
+          "ms": 13.2
+        }
+      ],
+      "usage": {
+        "totalTokens": 6552,
+        "inputTokens": 6372,
+        "cachedInputTokens": 3132,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 180,
+        "reasoningOutputTokens": 8
+      },
+      "model_requests": 4,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a288-8862-79b3-9707-24127aeb454c",
+      "isolated": true,
+      "turn_ms": 10319,
+      "response": {
+        "answer": "ServiceNow positions itself as an early leader in enterprise workflow AI. In 2024, Now Assist was embedded in the Now Platform and available for certain products at an additional cost, targeting productivity through capabilities such as code generation and automated summaries. ServiceNow is increasingly expanding AI integration and expects AI to become a more important growth driver, although the filing does not quantify Now Assist revenue or adoption trends.",
+        "evidence": [
+          1,
+          2,
+          3
+        ]
+      },
+      "finished": "2026-12-23T10:53:17.032+00:00",
+      "seconds": 10.928
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1373715-03",
+    "answer": "ServiceNow positions itself as an early leader in enterprise workflow AI. In 2024, Now Assist was embedded in the Now Platform and available for certain products at an additional cost, targeting productivity through capabilities such as code generation and automated summaries. ServiceNow is increasingly expanding AI integration and expects AI to become a more important growth driver, although the filing does not quantify Now Assist revenue or adoption trends."
+  }
+}

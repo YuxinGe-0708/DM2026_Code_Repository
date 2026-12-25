@@ -1,0 +1,159 @@
+{
+  "task": {
+    "question_id": "FQA-1640147-07",
+    "company_cik": "1640147",
+    "question": "What are the primary types of market risk the company is exposed to?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:52:38.146+00:00",
+      "input": {
+        "company": "Snowflake Inc.",
+        "cik": "1640147",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20240131",
+          "20250131"
+        ],
+        "question": "What are the primary types of market risk the company is exposed to?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "market risk exposure interest foreign currency",
+            "year": 2025
+          },
+          "call_id": "call_0fe742c74c6b4006a2b1387dcd0fb5d5",
+          "result": [
+            {
+              "ref": "2025:339",
+              "file": "1640147/snow-20250131.htm",
+              "page": 37,
+              "section": "Item 1A",
+              "text": "We are exposed to fluctuations in currency exchange rates, which could negatively affect our results of operations and our ability to invest and hold our cash.\nOur sales are currently denominated in U.S. dollars, Euros, British pounds, Australian dollars, Canadian dollars, and Brazilian reals, and will likely be denominated in other currencies in the future. Because we report our results of operations and revenue in U.S. dollars, we currently face exposure to foreign currency translation risk and may in the future face other foreign currency risks. If we are not able to successfully hedge against the risks associated with currency fluctuations, our results of operations could be adversely affected. For example, a strengthening of the U.S. dollar could increase the real cost of our platform to international customers, which could adversely affect our results of operations."
+            },
+            {
+              "ref": "2025:779",
+              "file": "1640147/snow-20250131.htm",
+              "page": 96,
+              "section": "Item 8",
+              "text": "Non-Designated Hedges—The Company utilizes foreign currency forward contracts to manage its exposure to certain foreign currency exchange risks primarily associated with (i) a portion of its net outstanding monetary assets and liabilities positions and (ii) certain intercompany balances denominated in currencies other than the U.S. dollar. These foreign currency forward contracts have maturities of twelve months or less and are not designated as hedging instruments (Non-Designated Hedges). As such, all changes in the fair value of these derivative instruments are recorded in other income (expense), net on the consolidated statements of operations, and are intended to offset the foreign currency transaction gains or losses associated with the underlying balances being hedged. Cash flows at settlement of such foreign currency forward contracts are classified as operating activities in the consolidated statement of cash flows."
+            },
+            {
+              "ref": "2025:51",
+              "file": "1640147/snow-20250131.htm",
+              "page": 5,
+              "section": "",
+              "text": "•General market conditions, volatility, or disruptions, including higher inflation, higher interest rates, bank failures, and fluctuations or volatility in capital markets or foreign currency exchange rates, could have an adverse impact on our or our customers’ or partners’ businesses, which could negatively impact our financial condition or results of operations."
+            },
+            {
+              "ref": "2025:664",
+              "file": "1640147/snow-20250131.htm",
+              "page": 77,
+              "section": "Item 7A",
+              "text": "In order to manage our exposure to certain foreign currency exchange risks, we utilize foreign currency forward contracts to hedge primarily a portion of our net outstanding monetary assets and liabilities positions and certain intercompany balances denominated in currencies other than the U.S. dollar. From time to time, we may also enter into foreign currency forward contracts, which we designate as cash flow hedges, to manage the volatility in cash flows associated with certain forecasted capital expenditures and a portion of our forecasted operating expenses denominated in certain currencies other than the U.S. dollar. All of our foreign currency forward contracts mature within twelve months. These forward contracts reduced, but did not entirely eliminate, the impact of adverse currency exchange rate movements. We did not enter into these forward contracts for trading or speculative purposes."
+            },
+            {
+              "ref": "2025:340",
+              "file": "1640147/snow-20250131.htm",
+              "page": 37,
+              "section": "Item 1A",
+              "text": "In addition, as our international operations expand, an increasing portion of our operating expenses is incurred outside the United States. These operating expenses are denominated in foreign currencies and are subject to fluctuations due to changes in foreign currency exchange rates. Exposure to these risks and fluctuations could adversely affect our financial position, results of operations, and cash flows."
+            }
+          ],
+          "ok": true,
+          "ms": 13.466
+        },
+        {
+          "number": 2,
+          "tool": "read",
+          "args": {
+            "ref": "2025:664",
+            "radius": 3
+          },
+          "call_id": "call_fa40f0ef27c74a2e807b0243afe9a896",
+          "result": [
+            {
+              "ref": "2025:661",
+              "file": "1640147/snow-20250131.htm",
+              "page": 77,
+              "section": "Item 7A",
+              "text": "The Capped Calls are generally expected to reduce the potential dilution to our common stock upon any conversion of the relevant series of the Notes and/or offset any cash payments we are required to make in excess of the principal amount of converted Notes of such series, with such reduction and/or offset subject to a cap. See Note 10, “Convertible Senior Notes,” to our consolidated financial statements included elsewhere in this Annual Report on Form 10-K for further details."
+            },
+            {
+              "ref": "2025:662",
+              "file": "1640147/snow-20250131.htm",
+              "page": 77,
+              "section": "Item 7A",
+              "text": "Foreign Currency Exchange Risk\nOur reporting currency is the U.S. dollar, and the functional currency of our foreign subsidiaries is primarily the U.S. dollar. The majority of our sales are currently denominated in U.S. dollars, although we also have sales in Euros and, to a lesser extent, in British pounds, Australian dollars, Canadian dollars, and Brazilian reals. Therefore our revenue is not currently subject to significant foreign currency risk, but that will likely change in the future as we increase sales in these international currencies and enable sales in additional currencies. Our operating expenses are denominated in the currencies of the countries in which our operations are located, which is primarily in the United States, and to a lesser extent, in Europe, the Asia-Pacific region, and Canada."
+            },
+            {
+              "ref": "2025:663",
+              "file": "1640147/snow-20250131.htm",
+              "page": 77,
+              "section": "Item 7A",
+              "text": "Monetary assets and liabilities denominated in currencies other than the functional currency are remeasured to the functional currency at period-end exchange rates. Our consolidated results of operations and cash flows are, therefore, subject to fluctuations due to changes in foreign currency exchange rates and may be adversely affected in the future due to changes in foreign exchange rates."
+            },
+            {
+              "ref": "2025:664",
+              "file": "1640147/snow-20250131.htm",
+              "page": 77,
+              "section": "Item 7A",
+              "text": "In order to manage our exposure to certain foreign currency exchange risks, we utilize foreign currency forward contracts to hedge primarily a portion of our net outstanding monetary assets and liabilities positions and certain intercompany balances denominated in currencies other than the U.S. dollar. From time to time, we may also enter into foreign currency forward contracts, which we designate as cash flow hedges, to manage the volatility in cash flows associated with certain forecasted capital expenditures and a portion of our forecasted operating expenses denominated in certain currencies other than the U.S. dollar. All of our foreign currency forward contracts mature within twelve months. These forward contracts reduced, but did not entirely eliminate, the impact of adverse currency exchange rate movements. We did not enter into these forward contracts for trading or speculative purposes."
+            },
+            {
+              "ref": "2025:665",
+              "file": "1640147/snow-20250131.htm",
+              "page": 77,
+              "section": "Item 7A",
+              "text": "A hypothetical 10% increase or decrease in foreign currency exchange rates would have resulted in a theoretical increase or decrease in operating loss of approximately $39 million, $25 million, and $32 million for the fiscal years ended January 31, 2025, 2024, and 2023, respectively. This sensitivity analysis assumes that all foreign currencies move in the same direction at the same time in the absence of hedging activities. In addition, a strengthening of the U.S. dollar makes our platform more expensive for international customers, which may slow down consumption."
+            },
+            {
+              "ref": "2025:666",
+              "file": "1640147/snow-20250131.htm",
+              "page": 78,
+              "section": "Item 7A",
+              "text": "Other Market Risk\nOur strategic investments consist primarily of (i) non-marketable equity securities recorded at cost minus impairment, if any, and adjusted for observable transactions for the same or similar investments of the same issuer (referred to as the Measurement Alternative), and (ii) marketable equity securities. These strategic investments are subject to a wide variety of market-related risks, including volatility in the public and private markets, that could substantially reduce or increase the carrying value of our investments, causing our financial results to fluctuate. Strategic investments are subject to periodic impairment analyses, which involves an assessment of both qualitative and quantitative factors, including the investee’s financial metrics, market acceptance of the investee’s product or technology, and the rate at which the investee is using its cash."
+            },
+            {
+              "ref": "2025:667",
+              "file": "1640147/snow-20250131.htm",
+              "page": 78,
+              "section": "Item 7A",
+              "text": "The following table presents our strategic investments by type (in thousands):\nJanuary 31, 2025 | January 31, 2024\nEquity securities:\nNon-marketable equity securities under Measurement Alternative | $281,158 | $190,238\nNon-marketable equity securities under equity method | 5,491 | 5,307\nMarketable equity securities | 13,833 | 37,320\nDebt securities:\nNon-marketable debt securities | 750 | 1,500\nTotal strategic investments—included in other assets | $301,232 | $234,365"
+            }
+          ],
+          "ok": true,
+          "ms": 1.955
+        }
+      ],
+      "usage": {
+        "totalTokens": 5150,
+        "inputTokens": 4999,
+        "cachedInputTokens": 1555,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 151,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a288-1b79-77e1-93aa-b71bb5840487",
+      "isolated": true,
+      "turn_ms": 10409,
+      "response": {
+        "answer": "Snowflake’s primary market risks are foreign currency fluctuations and changes in the value of strategic investments. A hypothetical 10% currency exchange-rate movement would have changed fiscal 2025 operating loss by approximately $39 million. Currency forwards partially mitigate this exposure. Strategic investments totaling $301.2 million at January 31, 2025, are also subject to public and private market volatility.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:52:49.238+00:00",
+      "seconds": 11.092
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1640147-07",
+    "answer": "Snowflake’s primary market risks are foreign currency fluctuations and changes in the value of strategic investments. A hypothetical 10% currency exchange-rate movement would have changed fiscal 2025 operating loss by approximately $39 million. Currency forwards partially mitigate this exposure. Strategic investments totaling $301.2 million at January 31, 2025, are also subject to public and private market volatility."
+  }
+}

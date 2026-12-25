@@ -1,0 +1,192 @@
+{
+  "task": {
+    "question_id": "FQA-1640147-01",
+    "company_cik": "1640147",
+    "question": "What major strategic initiative did the company undertake to drive future growth?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:52:27.145+00:00",
+      "input": {
+        "company": "Snowflake Inc.",
+        "cik": "1640147",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20240131",
+          "20250131"
+        ],
+        "question": "What major strategic initiative did the company undertake to drive future growth?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "strategic initiative future growth",
+            "limit": 5
+          },
+          "call_id": "call_4c1ebb248a634e4f9da3b7f914b482e7",
+          "result": [
+            {
+              "ref": "2025:49",
+              "file": "1640147/snow-20250131.htm",
+              "page": 5,
+              "section": "",
+              "text": "•If we lose key members of our management team or are unable to attract and retain the executives and employees we need to support our operations and growth, our business and future growth prospects may be harmed."
+            },
+            {
+              "ref": "2025:263",
+              "file": "1640147/snow-20250131.htm",
+              "page": 29,
+              "section": "Item 1A",
+              "text": "If we lose key members of our management team or are unable to attract and retain the executives and employees we need to support our operations and growth, our business and future growth prospects may be harmed."
+            },
+            {
+              "ref": "2025:169",
+              "file": "1640147/snow-20250131.htm",
+              "page": 18,
+              "section": "Item 1A",
+              "text": "Our revenue was $3.6 billion, $2.8 billion, and $2.1 billion for the fiscal years ended January 31, 2025, 2024, and 2023, respectively. As a result of our historical rapid growth, limited operating history, large number of new product features, including those incorporating artificial intelligence and machine learning technology (AI Technology), and unstable macroeconomic conditions, our ability to accurately forecast our future results of operations, including revenue, gross margin, remaining performance obligations (RPO), and the percentage of RPO we expect to recognize as revenue in future periods, is limited and subject to a number of uncertainties, including our ability to plan for and model future growth and platform consumption. Our historical revenue growth should not be considered indicative of our future performance."
+            },
+            {
+              "ref": "2025:30",
+              "file": "1640147/snow-20250131.htm",
+              "page": 3,
+              "section": "",
+              "text": "•the growth rates of the markets in which we compete;\n•our expectations regarding our strategic investments, including the impact of changes in market conditions;\n•our expectations regarding our convertible senior notes, including the expected use of proceeds we received and our ability to meet the requirements of the notes;"
+            },
+            {
+              "ref": "2025:39",
+              "file": "1640147/snow-20250131.htm",
+              "page": 5,
+              "section": "",
+              "text": "•We have experienced rapid revenue growth and have a limited operating history, both of which make it difficult to forecast our future results of operations.\n•We may not have visibility into our future financial position and results of operations."
+            }
+          ],
+          "ok": true,
+          "ms": 10.992
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "growth strategy expand platform",
+            "limit": 6
+          },
+          "call_id": "call_82e9598c73334a3bbcb1f335342234f0",
+          "result": [
+            {
+              "ref": "2025:277",
+              "file": "1640147/snow-20250131.htm",
+              "page": 30,
+              "section": "Item 1A",
+              "text": "If we fail to effectively manage and grow our network of these partners, or properly monitor the quality and efficacy of their interactions with our customers, our ability to attract and retain new customers and expand customer consumption of our platform may be impacted, and our operating results and growth rate may be harmed."
+            },
+            {
+              "ref": "2025:303",
+              "file": "1640147/snow-20250131.htm",
+              "page": 34,
+              "section": "Item 1A",
+              "text": "Our current operations are international in scope, and we plan further geographic expansion, creating a variety of operational challenges.\nA component of our growth strategy involves the further expansion of our operations and customer base internationally. Customer accounts outside the United States generated 24% of our revenue for the fiscal year ended January 31, 2025. We are continuing to adapt to and develop strategies to address international markets, but there is no guarantee that such efforts will have the desired effect. For example, we anticipate that we will need to establish relationships with new partners in order to expand or continue our expansion into certain countries, including China, and if we fail to identify, establish, and maintain such relationships, we may be unable to execute on our expansion plans."
+            },
+            {
+              "ref": "2025:291",
+              "file": "1640147/snow-20250131.htm",
+              "page": 32,
+              "section": "Item 1A",
+              "text": "We have in the past and may in the future seek to acquire or invest in businesses, joint ventures, and platform technologies that we believe could complement or expand our platform, enhance our technology, or otherwise offer growth opportunities. For example, since the beginning of fiscal 2024, we have acquired several companies, including Samooha, Inc., a privately-held company which developed data clean room technology; Neeva Inc. (Neeva), a privately-held internet search company which leveraged generative AI Technology; Mountain US Corporation (f/k/a Mobilize.net Corporation), a privately-held company which provided a suite of tools for efficiently migrating databases to the AI Data Cloud; LeapYear Technologies, Inc., a privately-held company which provided a differential privacy platform; Night Shift Development, Inc., a privately-held data analytics firm focused on the U.S."
+            },
+            {
+              "ref": "2025:46",
+              "file": "1640147/snow-20250131.htm",
+              "page": 5,
+              "section": "",
+              "text": "•Failure to effectively develop and expand our sales and marketing capabilities could harm our ability to increase our customer base and achieve broader market acceptance of our products and platform."
+            },
+            {
+              "ref": "2025:243",
+              "file": "1640147/snow-20250131.htm",
+              "page": 26,
+              "section": "Item 1A",
+              "text": "Failure to effectively develop and expand our sales and marketing capabilities could harm our ability to increase our customer base and achieve broader market acceptance of our products and platform."
+            },
+            {
+              "ref": "2025:84",
+              "file": "1640147/snow-20250131.htm",
+              "page": 9,
+              "section": "Item 1",
+              "text": "•Expand our global footprint. As organizations around the world increase their public cloud adoption, we believe there is a significant opportunity to expand the use of our platform outside of North America. We continue to make investments in sales and marketing, research and development, customer support, and public cloud deployments across the EMEA, Asia-Pacific and Japan (APJ), and Latin America regions."
+            }
+          ],
+          "ok": true,
+          "ms": 8.798
+        },
+        {
+          "number": 3,
+          "tool": "search",
+          "args": {
+            "query": "Our Growth Strategies",
+            "limit": 4
+          },
+          "call_id": "call_9fdbd01479bd4971a59945cca757354e",
+          "result": [
+            {
+              "ref": "2025:25",
+              "file": "1640147/snow-20250131.htm",
+              "page": 3,
+              "section": "",
+              "text": "•the costs and success of our sales and marketing efforts, and our ability to promote our brand;\n•our growth strategies for, and market acceptance of, our platform and the AI Data Cloud, including the Snowflake Marketplace and Snowpark, as well as our ability to execute such strategies;"
+            },
+            {
+              "ref": "2025:80",
+              "file": "1640147/snow-20250131.htm",
+              "page": 9,
+              "section": "Item 1",
+              "text": "Our Growth Strategies\nWe intend to invest in our business to advance the AI Data Cloud through the adoption of our platform. Our growth strategies include:\n•Innovate and advance our platform. We have a history of technological innovation, releasing new features on a regular basis and making frequent updates to our platform. We intend to continue making significant investments in research and development and hiring top technical talent to enable new use cases, strengthen our technical lead in our platform’s architecture, and increase our differentiation through enhanced collaboration capabilities."
+            },
+            {
+              "ref": "2025:230",
+              "file": "1640147/snow-20250131.htm",
+              "page": 25,
+              "section": "Item 1A",
+              "text": "•our ability to execute on our business strategy, including our strategies related to the AI Data Cloud, such as Snowpark, the Snowflake Marketplace, and Snowflake Cortex AI;"
+            },
+            {
+              "ref": "2025:232",
+              "file": "1640147/snow-20250131.htm",
+              "page": 25,
+              "section": "Item 1A",
+              "text": "•changes in customers’ budgets and cash flow management strategies and in the timing of their budget cycles and purchasing decisions;\n•our ability to control costs, including our operating expenses;"
+            }
+          ],
+          "ok": true,
+          "ms": 5.795
+        }
+      ],
+      "usage": {
+        "totalTokens": 6670,
+        "inputTokens": 6519,
+        "cachedInputTokens": 3315,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 151,
+        "reasoningOutputTokens": 14
+      },
+      "model_requests": 4,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a287-f11d-79b1-96b3-6d17385c4243",
+      "isolated": true,
+      "turn_ms": 10010,
+      "response": {
+        "answer": "Snowflake is investing in advancing its AI Data Cloud to drive future growth. It plans significant R&D investment and hiring top technical talent to enable new use cases, strengthen its platform architecture, and enhance collaboration capabilities.",
+        "evidence": [
+          3
+        ]
+      },
+      "finished": "2026-12-23T10:52:38.042+00:00",
+      "seconds": 10.896
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1640147-01",
+    "answer": "Snowflake is investing in advancing its AI Data Cloud to drive future growth. It plans significant R&D investment and hiring top technical talent to enable new use cases, strengthen its platform architecture, and enhance collaboration capabilities."
+  }
+}

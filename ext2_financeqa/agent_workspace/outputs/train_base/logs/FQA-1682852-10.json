@@ -1,0 +1,262 @@
+{
+  "task": {
+    "question_id": "FQA-1682852-10",
+    "company_cik": "1682852",
+    "question": "How did profitability change in the most recent years?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:52:59.376+00:00",
+      "input": {
+        "company": "Moderna, Inc.",
+        "cik": "1682852",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20231231",
+          "20241231"
+        ],
+        "question": "How did profitability change in the most recent years?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "annual",
+          "args": {
+            "names": [
+              "revenue",
+              "gross_profit",
+              "operating_income",
+              "net_income",
+              "eps"
+            ],
+            "years": 3
+          },
+          "call_id": "call_756c86b400714d47b8c32a18ffdbace4",
+          "result": {
+            "cik": "1682852",
+            "company": "Moderna, Inc.",
+            "ends": [
+              "2022-12-31",
+              "2023-12-31",
+              "2024-12-31"
+            ],
+            "point_columns": [
+              "end",
+              "value",
+              "fact_id",
+              "frame",
+              "filing_index_0_based"
+            ],
+            "series": [
+              {
+                "tag": "EarningsPerShareDiluted",
+                "namespace": "us-gaap",
+                "unit": "USD/shares",
+                "period": "annual",
+                "points": [
+                  [
+                    "2022-12-31",
+                    20.12,
+                    2601651,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2023-12-31",
+                    -12.33,
+                    2601663,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    -9.28,
+                    2601672,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "NetIncomeLoss",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2022-12-31",
+                    8362000000,
+                    2604108,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2023-12-31",
+                    -4714000000,
+                    2604120,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    -3561000000,
+                    2604129,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "OperatingIncomeLoss",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2022-12-31",
+                    9420000000,
+                    2604279,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2023-12-31",
+                    -4239000000,
+                    2604291,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    -3945000000,
+                    2604300,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2022-12-31",
+                    19263000000,
+                    2606780,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2023-12-31",
+                    6848000000,
+                    2606789,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    3236000000,
+                    2606798,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              }
+            ],
+            "filings_10K": [
+              [
+                "0001682852-25-000022",
+                "2025-02-21"
+              ]
+            ],
+            "warnings": [
+              "No verified rows for ['gross_profit']. Missing is not zero. Try metrics or 10-K.",
+              "Contract revenue may exclude other sources. Check total revenue in 10-K."
+            ],
+            "sql": [
+              "SELECT c.name, c.fiscal_year_end, MAX(f.report_date) FROM companies c JOIN filings f ON c.cik=f.cik WHERE c.cik='1682852' AND f.form='10-K' GROUP BY c.cik",
+              "SELECT id, fact_category, fact_name, unit, fact_value, end_date, frame, filed_date, accession_number FROM financial_facts WHERE cik='1682852' AND form_type='10-K' AND fiscal_period='FY' AND fact_value IS NOT NULL AND COALESCE(dimension_segment,'')='' AND COALESCE(dimension_geography,'')='' AND fact_name COLLATE NOCASE IN ('EarningsPerShareDiluted','GrossProfit','NetIncomeLoss','OperatingIncomeLoss','RevenueFromContractWithCustomerExcludingAssessedTax') ORDER BY fact_category, fact_name, unit, end_date, filed_date DESC"
+            ]
+          },
+          "ok": true,
+          "ms": 14.65
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "total revenue net loss 2024 2023 results of operations",
+            "year": 2024
+          },
+          "call_id": "call_7434008bd36e4e7ea017265da70ba00e",
+          "result": [
+            {
+              "ref": "2024:905",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 90,
+              "section": "Item 7",
+              "text": "The following table summarizes our consolidated statements of operations for the periods presented (in millions):\nYears Ended December 31, | Change 2024 vs. 2023\n2024 | 2023 | Change%\nRevenue:\nNet product sales | $3,109 | $6,671 | $(3,562) | (53)%\nOther revenue | 127 | 177 | (50) | (28)%\nTotal revenue | 3,236 | 6,848 | (3,612) | (53)%\nOperating expenses:\nCost of sales | 1,464 | 4,693 | (3,229) | (69)%\nResearch and development | 4,543 | 4,845 | (302) | (6)%\nSelling, general and administrative | 1,174 | 1,549 | (375) | (24)%\nTotal operating expenses | 7,181 | 11,087 | (3,906) | (35)%\nLoss from operations | (3,945) | (4,239) | 294 | (7)%\nInterest income | 425 | 421 | 4 | 1%\nOther expense, net | (87) | (124) | 37 | (30)%\nLoss before income taxes | (3,607) | (3,942) | 335 | (8)%\n(Benefit from) provision for income taxes | (46) | 772 | (818) | (106)%\nNet loss | $(3,561) | $(4,714) | $1,153 | (24)%"
+            },
+            {
+              "ref": "2024:973",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 101,
+              "section": "Item 8",
+              "text": "MODERNA, INC.\nCONSOLIDATED STATEMENTS OF OPERATIONS\n(In millions, except per share data)\nYears Ended December 31,\n2024 | 2023 | 2022\nRevenue:\nNet product sales | $3,109 | $6,671 | $18,435\nOther revenue | 127 | 177 | 828\nTotal revenue | 3,236 | 6,848 | 19,263\nOperating expenses:\nCost of sales | 1,464 | 4,693 | 5,416\nResearch and development | 4,543 | 4,845 | 3,295\nSelling, general and administrative | 1,174 | 1,549 | 1,132\nTotal operating expenses | 7,181 | 11,087 | 9,843\n(Loss) income from operations | (3,945) | (4,239) | 9,420\nInterest income | 425 | 421 | 200\nOther expense, net | (87) | (124) | (45)\n(Loss) income before income taxes | (3,607) | (3,942) | 9,575\n(Benefit from) provision for income taxes | (46) | 772 | 1,213\nNet (loss) income | $(3,561) | $(4,714) | $8,362\n(Loss) earnings per share:\nBasic | $(9.28) | $(12.33) | $21.26\nDiluted | $(9.28) | $(12.33) | $20.12"
+            },
+            {
+              "ref": "2024:920",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 92,
+              "section": "Item 7",
+              "text": "Other expense, net\nThe following table summarizes other expense, net for the periods presented (in millions):\nYears Ended December 31, | Change 2024 vs. 2023\n2024 | 2023 | Change%\nLoss on investments | $(56) | $(72) | $16 | (22)%\nInterest expense | (24) | (38) | 14 | (37)%\nOther expense, net | (7) | (14) | 7 | (50)%\nTotal other expense, net | $(87) | $(124) | $37 | (30)%"
+            },
+            {
+              "ref": "2024:864",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 86,
+              "section": "Item 7",
+              "text": "Financial Operations Overview\nRevenue\nNet product sales\nNet product sales by customer geographic location were as follows for the periods presented (in millions):\nYears Ended December 31,\n2024 | 2023 | 2022\nUnited States | $1,726 | $1,720 | $4,405\nEurope | 573 | 1,353 | 6,732\nRest of world | 810 | 3,598 | 7,298\nTotal | $3,109 | $6,671 | $18,435"
+            },
+            {
+              "ref": "2024:1080",
+              "file": "1682852/mrna-20241231.htm",
+              "page": 117,
+              "section": "Item 8",
+              "text": "The following table summarizes our total consolidated net revenue from our strategic collaborators for the periods presented (in millions):\nYears Ended December 31,\nCollaboration Revenue by Strategic Collaborator: | 2024 | 2023 | 2022\nVertex | $23 | $82 | $48\nMerck | — | — | 309\nAstraZeneca | — | — | 80\nOther | 25 | 1 | 3\nTotal collaboration revenue | $48 | $83 | $440"
+            }
+          ],
+          "ok": true,
+          "ms": 18.369
+        }
+      ],
+      "usage": {
+        "totalTokens": 4783,
+        "inputTokens": 4595,
+        "cachedInputTokens": 1289,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 188,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a288-6e0e-7fd2-a756-080ddc5cf52c",
+      "isolated": true,
+      "turn_ms": 10373,
+      "response": {
+        "answer": "Moderna’s profitability deteriorated sharply from 2022, but losses narrowed in 2024. Net income of $8.36 billion in 2022 turned into a $4.71 billion loss in 2023, followed by a $3.56 billion loss in 2024 (down 24%). Despite a 53% revenue decline in 2024, operating losses narrowed from $4.24 billion to $3.95 billion as expenses fell.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:53:10.314+00:00",
+      "seconds": 10.938
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1682852-10",
+    "answer": "Moderna’s profitability deteriorated sharply from 2022, but losses narrowed in 2024. Net income of $8.36 billion in 2022 turned into a $4.71 billion loss in 2023, followed by a $3.56 billion loss in 2024 (down 24%). Despite a 53% revenue decline in 2024, operating losses narrowed from $4.24 billion to $3.95 billion as expenses fell."
+  }
+}

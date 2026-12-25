@@ -1,0 +1,94 @@
+{
+  "task": {
+    "question_id": "FQA-1321655-10",
+    "company_cik": "1321655",
+    "question": "How is the company scaling within accounts and what trend is visible in customer relationships?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:57:50.365+00:00",
+      "input": {
+        "company": "Palantir Technologies Inc.",
+        "cik": "1321655",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20241231"
+        ],
+        "question": "How is the company scaling within accounts and what trend is visible in customer relationships?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "customers revenue per customer average existing customers expansion"
+          },
+          "call_id": "call_88c2ef47e5dd4290ae631e45f864df8a",
+          "result": [
+            {
+              "ref": "2024:719",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 67,
+              "section": "Item 7",
+              "text": "contract options will be exercised. We calculate this duration on a dollar-weighted basis to adjust for smaller deals. The timing of our customer billings and receipt of payments varies from contract to contract. Our average revenue for the top twenty customers during the trailing twelve months ended December 31, 2024 was $64.6 million, which grew 18% from an average of $54.6 million in revenue from the top twenty customers during the trailing twelve months ended December 31, 2023, demonstrating our expanding relationships with existing customers."
+            },
+            {
+              "ref": "2024:63",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 6,
+              "section": "Item 1",
+              "text": "The average revenue for our top twenty customers during the trailing twelve months ended December 31, 2024 was $64.6 million, and is up from 2023, when the average revenue from our top twenty customers during the trailing twelve months ended December 31, 2023 was $54.6 million, demonstrating our expanding relationships with existing customers."
+            },
+            {
+              "ref": "2024:485",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 45,
+              "section": "Item 1A",
+              "text": "should the conflict further escalate. Any new export restrictions, new legislation, changes in economic sanctions, or shifting approaches in the enforcement or scope of existing regulations, or in the countries, persons, or technologies targeted by such regulations, could result in decreased use of our platforms by existing customers with non-U.S. operations, declining adoption of our platforms by new customers with non-U.S. operations, limitation of our expansion into new markets, and decreased revenue."
+            },
+            {
+              "ref": "2024:24",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 3,
+              "section": "",
+              "text": "•our ability to increase our number of customers and revenue generated from customers;\n•our expectations regarding the future contribution margin of our existing and future customers;"
+            },
+            {
+              "ref": "2024:780",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 74,
+              "section": "Item 7",
+              "text": "Revenue increased by $640.5 million, or 29%, for the year ended December 31, 2024 compared to 2023. Revenue from government customers increased by $347.4 million, or 28%, for the year ended December 31, 2024 compared to 2023. Of the increase, $280.7 million was from government customers existing as of December 31, 2023. Revenue from U.S. government customers was $1.2 billion for the year ended December 31, 2024 compared to $921.2 million for the same period in 2023. Revenue from commercial customers increased by $293.1 million, or 29%, for the year ended December 31, 2024 compared to 2023. Of the increase, $190.7 million was from commercial customers existing as of December 31, 2023, including a decrease of $35.0 million of revenue from Strategic Commercial Contracts. Revenue from U.S. commercial customers was $702.3 million for the year ended December 31, 2024 compared to $457.1 million for the same period in 2023, a 54% increase."
+            }
+          ],
+          "ok": true,
+          "ms": 43.439
+        }
+      ],
+      "usage": {
+        "totalTokens": 3237,
+        "inputTokens": 3115,
+        "cachedInputTokens": 2199,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 122,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 2,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28c-dec7-7c20-bd24-46b3334b200a",
+      "isolated": true,
+      "turn_ms": 6157,
+      "response": {
+        "answer": "Palantir is scaling within existing accounts, with average revenue from its top 20 customers rising 18% to $64.6 million in 2024 from $54.6 million in 2023. Customer relationships are deepening: existing customers accounted for $280.7 million of government revenue growth and $190.7 million of commercial revenue growth in 2024.",
+        "evidence": [
+          1
+        ]
+      },
+      "finished": "2026-12-23T10:57:57.119+00:00",
+      "seconds": 6.754
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1321655-10",
+    "answer": "Palantir is scaling within existing accounts, with average revenue from its top 20 customers rising 18% to $64.6 million in 2024 from $54.6 million in 2023. Customer relationships are deepening: existing customers accounted for $280.7 million of government revenue growth and $190.7 million of commercial revenue growth in 2024."
+  }
+}

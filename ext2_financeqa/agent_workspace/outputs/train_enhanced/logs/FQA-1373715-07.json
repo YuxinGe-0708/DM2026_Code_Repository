@@ -1,0 +1,284 @@
+{
+  "task": {
+    "question_id": "FQA-1373715-07",
+    "company_cik": "1373715",
+    "question": "Overall, did the company's liquidity and asset base strengthen or weaken in the most recent period?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:56:20.391+00:00",
+      "input": {
+        "company": "ServiceNow, Inc.",
+        "cik": "1373715",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20241231"
+        ],
+        "question": "Overall, did the company's liquidity and asset base strengthen or weaken in the most recent period?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "annual",
+          "args": {
+            "names": [
+              "assets",
+              "cash",
+              "current_assets",
+              "current_liabilities",
+              "cfo",
+              "liabilities",
+              "equity"
+            ],
+            "years": 2
+          },
+          "call_id": "call_66d2142d24d34ca1a35a688bf172655a",
+          "result": {
+            "cik": "1373715",
+            "company": "ServiceNow, Inc.",
+            "ends": [
+              "2023-12-31",
+              "2024-12-31"
+            ],
+            "point_columns": [
+              "end",
+              "value",
+              "fact_id",
+              "frame",
+              "filing_index_0_based"
+            ],
+            "series": [
+              {
+                "tag": "Assets",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "instant",
+                "points": [
+                  [
+                    "2023-12-31",
+                    17387000000,
+                    1335156,
+                    "CY2023Q4I",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    20383000000,
+                    1335160,
+                    null,
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "AssetsCurrent",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "instant",
+                "points": [
+                  [
+                    "2023-12-31",
+                    7777000000,
+                    1335262,
+                    "CY2023Q4I",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    9187000000,
+                    1335266,
+                    null,
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "CashAndCashEquivalentsAtCarryingValue",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "instant",
+                "points": [
+                  [
+                    "2023-12-31",
+                    1897000000,
+                    1336640,
+                    "CY2023Q4I",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    2304000000,
+                    1336646,
+                    null,
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "Liabilities",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "instant",
+                "points": [
+                  [
+                    "2023-12-31",
+                    9759000000,
+                    1344071,
+                    "CY2023Q4I",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    10774000000,
+                    1344075,
+                    null,
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "LiabilitiesCurrent",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "instant",
+                "points": [
+                  [
+                    "2023-12-31",
+                    7365000000,
+                    1344283,
+                    "CY2023Q4I",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    8358000000,
+                    1344287,
+                    null,
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2023-12-31",
+                    3398000000,
+                    1344734,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    4267000000,
+                    1344740,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "StockholdersEquity",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "instant",
+                "points": [
+                  [
+                    "2023-12-31",
+                    7628000000,
+                    1351540,
+                    null,
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    9609000000,
+                    1351551,
+                    null,
+                    0
+                  ]
+                ]
+              }
+            ],
+            "filings_10K": [
+              [
+                "0001373715-25-000010",
+                "2025-01-30"
+              ]
+            ],
+            "warnings": [],
+            "sql": [
+              "SELECT c.name, c.fiscal_year_end, MAX(f.report_date) FROM companies c JOIN filings f ON c.cik=f.cik WHERE c.cik='1373715' AND f.form='10-K' GROUP BY c.cik",
+              "SELECT id, fact_category, fact_name, unit, fact_value, end_date, frame, filed_date, accession_number FROM financial_facts WHERE cik='1373715' AND form_type='10-K' AND fiscal_period='FY' AND fact_value IS NOT NULL AND COALESCE(dimension_segment,'')='' AND COALESCE(dimension_geography,'')='' AND fact_name COLLATE NOCASE IN ('Assets','AssetsCurrent','CashAndCashEquivalentsAtCarryingValue','Liabilities','LiabilitiesCurrent','NetCashProvidedByUsedInOperatingActivities','StockholdersEquity') ORDER BY fact_category, fact_name, unit, end_date, filed_date DESC"
+            ]
+          },
+          "ok": true,
+          "ms": 22.592
+        },
+        {
+          "number": 2,
+          "tool": "calculate",
+          "args": {
+            "expressions": [
+              "9187/8358",
+              "7777/7365",
+              "(20383/17387-1)*100",
+              "(4267/3398-1)*100"
+            ]
+          },
+          "call_id": "call_dec277ed018a4dcda0f231f66421f887",
+          "result": {
+            "results": [
+              {
+                "expression": "9187/8358",
+                "value": 1.0991864082316343
+              },
+              {
+                "expression": "7777/7365",
+                "value": 1.055940257976918
+              },
+              {
+                "expression": "(20383/17387-1)*100",
+                "value": 17.23126473802266
+              },
+              {
+                "expression": "(4267/3398-1)*100",
+                "value": 25.57386698057681
+              }
+            ]
+          },
+          "ok": true,
+          "ms": 0.551
+        }
+      ],
+      "usage": {
+        "totalTokens": 5187,
+        "inputTokens": 4978,
+        "cachedInputTokens": 2984,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 209,
+        "reasoningOutputTokens": 16
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28b-7f98-73b0-82f4-fe1b47755890",
+      "isolated": true,
+      "turn_ms": 11267,
+      "response": {
+        "answer": "ServiceNow’s liquidity and asset base strengthened in 2024. Total assets rose 17.2% to $20.38 billion, while cash increased from $1.90 billion to $2.30 billion. The current ratio improved from 1.06 to 1.10, and operating cash flow rose 25.6% to $4.27 billion.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:56:32.345+00:00",
+      "seconds": 11.954
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1373715-07",
+    "answer": "ServiceNow’s liquidity and asset base strengthened in 2024. Total assets rose 17.2% to $20.38 billion, while cash increased from $1.90 billion to $2.30 billion. The current ratio improved from 1.06 to 1.10, and operating cash flow rose 25.6% to $4.27 billion."
+  }
+}

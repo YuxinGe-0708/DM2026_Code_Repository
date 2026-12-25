@@ -1,0 +1,143 @@
+{
+  "task": {
+    "question_id": "FQA-1800-03",
+    "company_cik": "1800",
+    "question": "How does Abbott manage its foreign currency exposure and did that exposure change recently?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:57:57.122+00:00",
+      "input": {
+        "company": "ABBOTT LABORATORIES",
+        "cik": "1800",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20241231"
+        ],
+        "question": "How does Abbott manage its foreign currency exposure and did that exposure change recently?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "foreign currency risk management sensitivity hedging"
+          },
+          "call_id": "call_c72c3a54c69a437e9c58bec3ef810f4b",
+          "result": [
+            {
+              "ref": "2024:133",
+              "file": "1800/abt-20241231.htm",
+              "page": 15,
+              "section": "Item 1A",
+              "text": "Although Abbott’s financial statements are denominated in U.S. dollars, a significant portion of Abbott’s revenues and costs are realized in other currencies. Sales outside of the U.S. in 2024 made up approximately 61 percent of Abbott’s net sales. Abbott’s profitability is affected by movement of the U.S. dollar against other currencies. Fluctuations in exchange rates between the U.S. dollar and other currencies may also affect the reported value of Abbott’s assets and liabilities, as well as its cash flows. Some foreign currencies are subject to government exchange controls. While Abbott enters into hedging arrangements to mitigate some of its foreign currency exposure, Abbott cannot predict with any certainty changes in foreign currency exchange rates or its ability to mitigate these risks."
+            },
+            {
+              "ref": "2024:351",
+              "file": "1800/abt-20241231.htm",
+              "page": 40,
+              "section": "Item 7A",
+              "text": "Foreign Currency Sensitive Financial Instruments\nCertain Abbott foreign subsidiaries enter into foreign currency forward exchange contracts to manage exposures to changes in foreign exchange rates for anticipated intercompany purchases by those subsidiaries whose functional currencies are not the U.S. dollar. These contracts are designated as cash flow hedges of the variability of the cash flows due to changes in foreign currency exchange rates and are marked-to-market with the resulting gains or losses reflected in Accumulated other comprehensive income (loss). Gains or losses will be included in Cost of products sold at the time the products are sold, generally within the next twelve to eighteen months. At December 31, 2024 and 2023, Abbott held $7.0 billion and $7.3 billion of notional values, respectively, of such contracts. Contracts held at December 31, 2024 will mature in 2025 or 2026 depending on the contract."
+            },
+            {
+              "ref": "2024:134",
+              "file": "1800/abt-20241231.htm",
+              "page": 15,
+              "section": "Item 1A",
+              "text": "Information on the impact of foreign exchange rates on Abbott’s financial results is contained in the “Financial Review — Results of Operations” section in Item 7, Management’s Discussion and Analysis of Financial Condition and Results of Operations, of this report. A discussion of the steps taken to mitigate the impact of foreign exchange is contained in Item 7A, Quantitative and Qualitative Disclosures about Market Risk, of this report. Information on Abbott’s hedging arrangements is contained in Note 12 to the consolidated financial statements in this report."
+            },
+            {
+              "ref": "2024:484",
+              "file": "1800/abt-20241231.htm",
+              "page": 64,
+              "section": "Item 8",
+              "text": "The following table summarizes the amounts and location of certain derivative financial instruments as of December 31:\nFair Value — Assets | Fair Value — Liabilities\n(in millions) | 2024 | 2023 | Balance Sheet Caption | 2024 | 2023 | Balance Sheet Caption\nInterest rate swaps designated as fair value hedges:\nNon-current | $— | $— | Deferred income taxes and other assets | $51 | $95 | Post-employment obligations and other long-term liabilities\nCurrent | 1 | — | Prepaid expenses and other receivables | — | — | Other accrued liabilities\nForeign currency forward exchange contracts:\nHedging instruments | 243 | 88 | Prepaid expenses and other receivables | 19 | 134 | Other accrued liabilities\nOthers not designated as hedges | 147 | 81 | Prepaid expenses and other receivables | 112 | 97 | Other accrued liabilities"
+            },
+            {
+              "ref": "2024:487",
+              "file": "1800/abt-20241231.htm",
+              "page": 64,
+              "section": "Item 8",
+              "text": "Gain (loss) Recognized in Other Comprehensive Income (loss) | Income (expense) and Gain (loss) Reclassified into Income\n(in millions) | 2024 | 2023 | 2022 | 2024 | 2023 | 2022 | Income Statement Caption\nForeign currency forward exchange contracts designated as cash flow hedges | $347 | $(22) | $281 | $103 | $187 | $234 | Cost of products sold\nDebt designated as a hedge of net investment in a foreign subsidiary | 37 | 27 | 75 | n/a | n/a | n/a | n/a\nInterest rate swaps designated as fair value hedges | n/a | n/a | n/a | 44 | 61 | (243) | Interest expense"
+            }
+          ],
+          "ok": true,
+          "ms": 31.076
+        },
+        {
+          "number": 2,
+          "tool": "read",
+          "args": {
+            "ref": "2024:351",
+            "radius": 2
+          },
+          "call_id": "call_8c97e3023a554e59a2e05eb445cfc3d5",
+          "result": [
+            {
+              "ref": "2024:349",
+              "file": "1800/abt-20241231.htm",
+              "page": 40,
+              "section": "Item 7A",
+              "text": "Interest Rate Sensitive Financial Instruments\nAt December 31, 2024 and 2023, Abbott had interest rate hedge contracts with notional values totaling $2.2 billion to manage its exposure to changes in the fair value of debt. The effect of these hedges is to change the fixed interest rate to a variable rate for the portion of the debt that is hedged. Abbott does not use derivative financial instruments, such as interest rate swaps, to manage its exposure to changes in interest rates for its investment securities. The fair value of long-term debt at December 31, 2024 and 2023 amounted to $13.7 billion and $14.8 billion, respectively (average interest rates of 3.8% and 3.6% as of December 31, 2024 and 2023, respectively) with maturities through 2046. At December 31, 2024 and 2023, the fair value of current and long-term investment securities amounted to approximately $1.2 billion."
+            },
+            {
+              "ref": "2024:350",
+              "file": "1800/abt-20241231.htm",
+              "page": 40,
+              "section": "Item 7A",
+              "text": "A hypothetical 100-basis point change in the interest rates would not have a material effect on cash flows, income or fair values."
+            },
+            {
+              "ref": "2024:351",
+              "file": "1800/abt-20241231.htm",
+              "page": 40,
+              "section": "Item 7A",
+              "text": "Foreign Currency Sensitive Financial Instruments\nCertain Abbott foreign subsidiaries enter into foreign currency forward exchange contracts to manage exposures to changes in foreign exchange rates for anticipated intercompany purchases by those subsidiaries whose functional currencies are not the U.S. dollar. These contracts are designated as cash flow hedges of the variability of the cash flows due to changes in foreign currency exchange rates and are marked-to-market with the resulting gains or losses reflected in Accumulated other comprehensive income (loss). Gains or losses will be included in Cost of products sold at the time the products are sold, generally within the next twelve to eighteen months. At December 31, 2024 and 2023, Abbott held $7.0 billion and $7.3 billion of notional values, respectively, of such contracts. Contracts held at December 31, 2024 will mature in 2025 or 2026 depending on the contract."
+            },
+            {
+              "ref": "2024:352",
+              "file": "1800/abt-20241231.htm",
+              "page": 40,
+              "section": "Item 7A",
+              "text": "Contracts held at December 31, 2023 matured in 2024 or will mature in 2025 depending upon the contract."
+            },
+            {
+              "ref": "2024:353",
+              "file": "1800/abt-20241231.htm",
+              "page": 40,
+              "section": "Item 7A",
+              "text": "Abbott enters into foreign currency forward exchange contracts to manage its exposure to foreign currency denominated intercompany loans and trade payables and third-party trade payables and receivables. The contracts are marked-to-market, and resulting gains or losses are reflected in income and are generally offset by losses or gains on the foreign currency exposure being managed. At December 31, 2024 and 2023, Abbott held $16.2 billion and $13.8 billion of notional values, respectively, of such contracts, which mature within 13 months."
+            }
+          ],
+          "ok": true,
+          "ms": 2.087
+        }
+      ],
+      "usage": {
+        "totalTokens": 6529,
+        "inputTokens": 6314,
+        "cachedInputTokens": 3350,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 215,
+        "reasoningOutputTokens": 19
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28c-f92a-7a52-a33e-bb405a307574",
+      "isolated": true,
+      "turn_ms": 9524,
+      "response": {
+        "answer": "Abbott manages foreign currency exposure primarily through forward exchange contracts covering anticipated intercompany purchases, foreign-currency loans, payables and receivables. At December 31, 2024, cash-flow hedge notionals declined to $7.0 billion from $7.3 billion in 2023, while other currency forwards increased to $16.2 billion from $13.8 billion. Thus, hedging activity increased overall, although these notionals do not establish that net currency exposure increased. Foreign sales represented approximately 61% of 2024 net sales, leaving substantial exposure to exchange-rate movements.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:58:07.231+00:00",
+      "seconds": 10.109
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1800-03",
+    "answer": "Abbott manages foreign currency exposure primarily through forward exchange contracts covering anticipated intercompany purchases, foreign-currency loans, payables and receivables. At December 31, 2024, cash-flow hedge notionals declined to $7.0 billion from $7.3 billion in 2023, while other currency forwards increased to $16.2 billion from $13.8 billion. Thus, hedging activity increased overall, although these notionals do not establish that net currency exposure increased. Foreign sales represented approximately 61% of 2024 net sales, leaving substantial exposure to exchange-rate movements."
+  }
+}

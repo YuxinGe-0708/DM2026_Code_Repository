@@ -1,0 +1,143 @@
+{
+  "task": {
+    "question_id": "FQA-1640147-03",
+    "company_cik": "1640147",
+    "question": "What market-price risks arise from the company’s equity-based compensation and public listing?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:55:35.173+00:00",
+      "input": {
+        "company": "Snowflake Inc.",
+        "cik": "1640147",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20240131",
+          "20250131"
+        ],
+        "question": "What market-price risks arise from the company’s equity-based compensation and public listing?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "stock price volatility equity based compensation public trading risk"
+          },
+          "call_id": "call_e4fb9111b770409f8733d502d375afd4",
+          "result": [
+            {
+              "ref": "2025:758",
+              "file": "1640147/snow-20250131.htm",
+              "page": 93,
+              "section": "Item 8",
+              "text": "Stock-based compensation related to equity-classified awards is measured based on the estimated fair value of the awards on the date of grant and generally recognized on a straight-line basis over the requisite service period. The fair value of each stock option granted and ESPP Rights is estimated using the Black-Scholes option-pricing model. The determination of the grant-date fair value using an option-pricing model is affected by the estimated fair value of the Company’s common stock as well as assumptions regarding a number of other complex and subjective variables. These variables include expected stock price volatility over an expected term, actual and projected employee stock option exercise behaviors, the risk-free interest rate for an expected term, and expected dividends. The fair value of each RSU is based on the fair value of the Company’s common stock on the date of grant."
+            },
+            {
+              "ref": "2025:760",
+              "file": "1640147/snow-20250131.htm",
+              "page": 94,
+              "section": "Item 8",
+              "text": "Certain RSUs with both service-based and performance-based vesting conditions are liability-classified, as the monetary value of the obligation under each potential outcome of the performance condition is predominantly based on a fixed monetary amount known at inception and will be settled in a variable number of the Company’s common stock. The fair value of these awards is estimated using the Monte Carlo simulation model, which requires the use of various assumptions, including the expected stock price volatility and risk-free interest rate. These awards are subsequently remeasured to the fair value at each reporting date until the number of these awards eligible to vest is fixed, at which time these awards will be reclassified to equity."
+            },
+            {
+              "ref": "2025:269",
+              "file": "1640147/snow-20250131.htm",
+              "page": 29,
+              "section": "Item 1A",
+              "text": "If the actual or perceived value of our equity awards declines or undergoes significant volatility, or if our existing employees receive significant proceeds from liquidating their previously vested equity awards, it may adversely affect our ability to recruit and retain key employees. Furthermore, current and prospective employees may believe that their equity award offers have limited upside, and our competitors may be able to offer more appealing compensation packages. In order to retain our existing employees and manage potential attrition, including as a result of any stock price decreases and market volatility that impact the actual or perceived value of our equity awards, we may issue additional equity awards or provide our employees with increased cash compensation, which could negatively impact our results of operations and be dilutive to stockholders."
+            },
+            {
+              "ref": "2025:31",
+              "file": "1640147/snow-20250131.htm",
+              "page": 3,
+              "section": "",
+              "text": "•our expectations regarding our stock repurchase program;\n•our expectations regarding stock-based compensation; and\n•the impacts of volatility and uncertainty in the global economy on our business and the businesses of our customers and partners."
+            },
+            {
+              "ref": "2025:597",
+              "file": "1640147/snow-20250131.htm",
+              "page": 67,
+              "section": "Item 7",
+              "text": "Stock-based compensation is impacted by our future hiring and retention needs, which are difficult to predict and subject to constant change. We expect that our stock-based compensation will increase in absolute dollars as we continue to issue equity awards to our new and existing employees, but will decrease as a percentage of our revenue in fiscal 2026 and continue to decrease over time as we grow."
+            }
+          ],
+          "ok": true,
+          "ms": 148.683
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "market price of our Class A common stock has been and may continue to be volatile"
+          },
+          "call_id": "call_c5205f99e8b44d3ebbcddb6faed4d87d",
+          "result": [
+            {
+              "ref": "2025:420",
+              "file": "1640147/snow-20250131.htm",
+              "page": 46,
+              "section": "Item 1A",
+              "text": "Risks Related to the Ownership of Our Common Stock\nOur stock price may be volatile, and the value of our common stock may decline.\nThe market price of our common stock has been and may continue to be highly volatile and may fluctuate or decline substantially as a result of a variety of factors, some of which are beyond our control, including:"
+            },
+            {
+              "ref": "2025:428",
+              "file": "1640147/snow-20250131.htm",
+              "page": 46,
+              "section": "Item 1A",
+              "text": "•general political, social, economic, and market conditions.\nBroad market and industry fluctuations, as well as general economic, political, regulatory, and market conditions, such as recessions, inflation, interest rate changes, tariffs and trade wars, or international currency fluctuations, may also negatively impact the market price of our common stock. In addition, technology stocks have historically experienced high levels of volatility. In the past, companies that have experienced volatility in the market price of their securities have been subject to securities class action litigation. We have been, and may be in the future, the target of this type of litigation, which could result in substantial expenses and divert our management’s attention. We are currently subject to a securities class action lawsuit in federal court. See the section titled “Legal Proceedings” for more information."
+            },
+            {
+              "ref": "2025:434",
+              "file": "1640147/snow-20250131.htm",
+              "page": 47,
+              "section": "Item 1A",
+              "text": "Our exposure will depend on many factors but, generally, an increase in our exposure will be correlated to an increase in the market price and in the volatility of our common stock. In addition, upon a default by an option counterparty, we may suffer more dilution, the effect of which would not be compensated for, than we currently anticipate with respect to our common stock. We can provide no assurance as to the financial stability or viability of the option counterparties."
+            },
+            {
+              "ref": "2025:440",
+              "file": "1640147/snow-20250131.htm",
+              "page": 48,
+              "section": "Item 1A",
+              "text": "The existence of our stock repurchase program could cause our stock price to be higher than it otherwise would be and could potentially reduce the market liquidity for our stock. Although our stock repurchase program is intended to enhance long-term stockholder value, there is no assurance that it will do so because the market price of our common stock may decline below the levels at which we repurchase shares, and short-term stock price fluctuations could reduce the effectiveness of the program. Repurchasing our common stock reduces the amount of cash we have available to fund working capital, capital expenditures, strategic acquisitions or investments, other business opportunities, and other general corporate projects, and we may fail to realize the anticipated long-term stockholder value of any stock repurchase program. In addition, the Inflation Act imposes an excise tax of 1% on certain corporate stock repurchases."
+            },
+            {
+              "ref": "2025:429",
+              "file": "1640147/snow-20250131.htm",
+              "page": 46,
+              "section": "Item 1A",
+              "text": "Conversion of the Notes may dilute the ownership interest of our stockholders or may otherwise depress the price of our common stock.\nThe conversion of the Notes may dilute the ownership interests of our stockholders. Upon conversion of the Notes, we have the option to settle the obligation in cash, shares of our common stock, or a combination of both. If we elect to settle our conversion obligation in shares of our common stock or a combination of cash and shares of our common stock, any sales in the public market of our common stock issuable upon such conversion could adversely affect prevailing market price of our common stock. In addition, the existence of the Notes may encourage short selling by market participants because the conversion of the Notes could be used to satisfy short positions, or anticipated conversion of the Notes into shares of our common stock could depress the price of our common stock."
+            }
+          ],
+          "ok": true,
+          "ms": 41.498
+        }
+      ],
+      "usage": {
+        "totalTokens": 6153,
+        "inputTokens": 5983,
+        "cachedInputTokens": 3124,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 170,
+        "reasoningOutputTokens": 10
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28a-cf61-7fe3-9dcd-dc33b7953150",
+      "isolated": true,
+      "turn_ms": 8223,
+      "response": {
+        "answer": "Snowflake’s stock-price volatility can erode the perceived value of equity awards, making recruitment and retention harder. Additional grants could dilute shareholders, while higher cash compensation could hurt operating results. Its publicly traded shares may also decline substantially due to market or company-specific factors, exposing investors to losses and Snowflake to securities litigation costs; its FY2025 filing reported an ongoing federal securities class action.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:55:44.227+00:00",
+      "seconds": 9.054
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1640147-03",
+    "answer": "Snowflake’s stock-price volatility can erode the perceived value of equity awards, making recruitment and retention harder. Additional grants could dilute shareholders, while higher cash compensation could hurt operating results. Its publicly traded shares may also decline substantially due to market or company-specific factors, exposing investors to losses and Snowflake to securities litigation costs; its FY2025 filing reported an ongoing federal securities class action."
+  }
+}

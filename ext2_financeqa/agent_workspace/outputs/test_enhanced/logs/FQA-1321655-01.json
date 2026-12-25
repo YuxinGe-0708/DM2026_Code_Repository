@@ -1,0 +1,408 @@
+{
+  "task": {
+    "question_id": "FQA-1321655-01",
+    "company_cik": "1321655",
+    "question": "What is the recent trend in the company’s profitability and operating expenses?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:57:37.695+00:00",
+      "input": {
+        "company": "Palantir Technologies Inc.",
+        "cik": "1321655",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20241231"
+        ],
+        "question": "What is the recent trend in the company’s profitability and operating expenses?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "annual",
+          "args": {
+            "names": [
+              "revenue",
+              "operating_income",
+              "net_income",
+              "opex",
+              "rd",
+              "sales_marketing",
+              "ga",
+              "sbc"
+            ],
+            "years": 3
+          },
+          "call_id": "call_97701ae6f4b0413dac9db600406d58b7",
+          "result": {
+            "cik": "1321655",
+            "company": "Palantir Technologies Inc.",
+            "ends": [
+              "2022-12-31",
+              "2023-12-31",
+              "2024-12-31"
+            ],
+            "point_columns": [
+              "end",
+              "value",
+              "fact_id",
+              "frame",
+              "filing_index_0_based"
+            ],
+            "series": [
+              {
+                "tag": "AllocatedShareBasedCompensationExpense",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2022-12-31",
+                    564798000,
+                    1582845,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2023-12-31",
+                    475903000,
+                    1582857,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    691638000,
+                    1582866,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "GeneralAndAdministrativeExpense",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2022-12-31",
+                    596333000,
+                    1584371,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2023-12-31",
+                    524325000,
+                    1584383,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    593481000,
+                    1584392,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "NetIncomeLoss",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2022-12-31",
+                    -373705000,
+                    1585656,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2023-12-31",
+                    209825000,
+                    1585668,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    462190000,
+                    1585677,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "OperatingExpenses",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2022-12-31",
+                    1658523000,
+                    1585809,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2023-12-31",
+                    1673941000,
+                    1585821,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    1989114000,
+                    1585830,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "OperatingIncomeLoss",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2022-12-31",
+                    -161201000,
+                    1585874,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2023-12-31",
+                    119966000,
+                    1585886,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    310403000,
+                    1585895,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "ResearchAndDevelopmentExpense",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2022-12-31",
+                    359679000,
+                    1586929,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2023-12-31",
+                    404624000,
+                    1586941,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    507878000,
+                    1586950,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2022-12-31",
+                    1905871000,
+                    1587096,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2023-12-31",
+                    2225012000,
+                    1587108,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    2865507000,
+                    1587117,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              },
+              {
+                "tag": "SellingAndMarketingExpense",
+                "namespace": "us-gaap",
+                "unit": "USD",
+                "period": "annual",
+                "points": [
+                  [
+                    "2022-12-31",
+                    702511000,
+                    1587200,
+                    "CY2022",
+                    0
+                  ],
+                  [
+                    "2023-12-31",
+                    744992000,
+                    1587212,
+                    "CY2023",
+                    0
+                  ],
+                  [
+                    "2024-12-31",
+                    887755000,
+                    1587221,
+                    "CY2024",
+                    0
+                  ]
+                ]
+              }
+            ],
+            "filings_10K": [
+              [
+                "0001321655-25-000022",
+                "2025-02-18"
+              ]
+            ],
+            "warnings": [
+              "Contract revenue may exclude other sources. Check total revenue in 10-K."
+            ],
+            "sql": [
+              "SELECT c.name, c.fiscal_year_end, MAX(f.report_date) FROM companies c JOIN filings f ON c.cik=f.cik WHERE c.cik='1321655' AND f.form='10-K' GROUP BY c.cik",
+              "SELECT id, fact_category, fact_name, unit, fact_value, end_date, frame, filed_date, accession_number FROM financial_facts WHERE cik='1321655' AND form_type='10-K' AND fiscal_period='FY' AND fact_value IS NOT NULL AND COALESCE(dimension_segment,'')='' AND COALESCE(dimension_geography,'')='' AND fact_name COLLATE NOCASE IN ('AllocatedShareBasedCompensationExpense','GeneralAndAdministrativeExpense','NetIncomeLoss','OperatingExpenses','OperatingIncomeLoss','ResearchAndDevelopmentExpense','RevenueFromContractWithCustomerExcludingAssessedTax','SellingAndMarketingExpense') ORDER BY fact_category, fact_name, unit, end_date, filed_date DESC"
+            ]
+          },
+          "ok": true,
+          "ms": 11.452
+        },
+        {
+          "number": 2,
+          "tool": "search",
+          "args": {
+            "query": "Results of Operations revenue operating expenses income from operations",
+            "limit": 4
+          },
+          "call_id": "call_18c5739c4a884179be186d8f09a9105c",
+          "result": [
+            {
+              "ref": "2024:776",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 73,
+              "section": "Item 7",
+              "text": "Results of Operations\nThe following table summarizes our consolidated statements of operations data (in thousands):\nYears Ended December 31,\n2024 | 2023 | 2022\nRevenue | $2,865,507 | $2,225,012 | $1,905,871\nCost of revenue | 565,990 | 431,105 | 408,549\nGross profit | 2,299,517 | 1,793,907 | 1,497,322\nOperating expenses:\nSales and marketing | 887,755 | 744,992 | 702,511\nResearch and development | 507,878 | 404,624 | 359,679\nGeneral and administrative | 593,481 | 524,325 | 596,333\nTotal operating expenses | 1,989,114 | 1,673,941 | 1,658,523\nIncome (loss) from operations | 310,403 | 119,966 | (161,201)\nInterest income | 196,792 | 132,572 | 20,309\nOther income (expense), net | (18,022) | (15,447) | (220,135)\nIncome (loss) before provision for income taxes | 489,173 | 237,091 | (361,027)\nProvision for income taxes | 21,255 | 19,716 | 10,067\nNet income (loss) | 467,918 | 217,375 | (371,094)"
+            },
+            {
+              "ref": "2024:778",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 73,
+              "section": "Item 7",
+              "text": "The following table sets forth the components of our consolidated statements of operations data as a percentage of revenue:\nYears Ended December 31,\n2024 | 2023 | 2022\nRevenue | 100% | 100% | 100%\nCost of revenue | 20 | 19 | 21\nGross margin | 80 | 81 | 79\nOperating expenses:\nSales and marketing | 31 | 34 | 37\nResearch and development | 18 | 18 | 19\nGeneral and administrative | 20 | 24 | 31\nTotal operating expenses | 69 | 76 | 87\nIncome (loss) from operations | 11 | 5 | (8)\nInterest income | 7 | 6 | 1\nOther income (expense), net | (1) | — | (12)\nIncome (loss) before provision for income taxes | 17 | 11 | (19)\nProvision for income taxes | 1 | 1 | 1\nNet income (loss) | 16 | 10 | (20)\nLess: Net income attributable to noncontrolling interests | — | 1 | —\nNet income (loss) attributable to common stockholders | 16% | 9% | (20)%"
+            },
+            {
+              "ref": "2024:145",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 13,
+              "section": "Item 1A",
+              "text": "We may also encounter unforeseen or unpredictable factors, including adverse macroeconomic conditions, unforeseen operating expenses, or other complications or delays, which may result in increased costs, or cause us to generate less revenue from our customers than we anticipated. We may not be able to continue to increase our revenue at a rate sufficient to offset increases in our costs of revenue and operating expenses in the near term or at all, which would prevent us from maintaining profitability in the future. Any failure by us to maintain or increase profitability in the future or achieve our profitability targets could adversely affect our business, financial condition, and results of operations."
+            },
+            {
+              "ref": "2024:861",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 85,
+              "section": "Item 8",
+              "text": "Palantir Technologies Inc.\nConsolidated Statements of Operations\n(in thousands, except per share amounts)\nYears Ended December 31,\n2024 | 2023 | 2022\nRevenue | $2,865,507 | $2,225,012 | $1,905,871\nCost of revenue | 565,990 | 431,105 | 408,549\nGross profit | 2,299,517 | 1,793,907 | 1,497,322\nOperating expenses:\nSales and marketing | 887,755 | 744,992 | 702,511\nResearch and development | 507,878 | 404,624 | 359,679\nGeneral and administrative | 593,481 | 524,325 | 596,333\nTotal operating expenses | 1,989,114 | 1,673,941 | 1,658,523\nIncome (loss) from operations | 310,403 | 119,966 | (161,201)\nInterest income | 196,792 | 132,572 | 20,309\nOther income (expense), net | (18,022) | (15,447) | (220,135)\nIncome (loss) before provision for income taxes | 489,173 | 237,091 | (361,027)\nProvision for income taxes | 21,255 | 19,716 | 10,067\nNet income (loss) | 467,918 | 217,375 | (371,094)"
+            }
+          ],
+          "ok": true,
+          "ms": 48.226
+        },
+        {
+          "number": 3,
+          "tool": "calculate",
+          "args": {
+            "expressions": [
+              "(310403/119966-1)*100",
+              "(1989114/1673941-1)*100",
+              "(2865507/2225012-1)*100",
+              "(467918/217375-1)*100"
+            ]
+          },
+          "call_id": "call_f179684f23674effa216e2d1c46e0020",
+          "result": {
+            "results": [
+              {
+                "expression": "(310403/119966-1)*100",
+                "value": 158.74247703515996
+              },
+              {
+                "expression": "(1989114/1673941-1)*100",
+                "value": 18.82820242768413
+              },
+              {
+                "expression": "(2865507/2225012-1)*100",
+                "value": 28.786136883756132
+              },
+              {
+                "expression": "(467918/217375-1)*100",
+                "value": 115.25842438182863
+              }
+            ]
+          },
+          "ok": true,
+          "ms": 0.832
+        }
+      ],
+      "usage": {
+        "totalTokens": 10325,
+        "inputTokens": 10064,
+        "cachedInputTokens": 6558,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 261,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 4,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28c-adc6-7c73-bc55-aeb5b9a49ca0",
+      "isolated": true,
+      "turn_ms": 11886,
+      "response": {
+        "answer": "Palantir’s profitability improved substantially in 2024. Operating income rose 159% to $310.4 million from $120.0 million in 2023, while operating margin increased from 5% to 11%. Net income rose 115% to $467.9 million. Operating expenses increased 19% to $1.99 billion, driven by higher spending across sales, R&D and administration, but grew slower than revenue (29%), improving operating leverage.",
+        "evidence": [
+          1,
+          2,
+          3
+        ]
+      },
+      "finished": "2026-12-23T10:57:50.362+00:00",
+      "seconds": 12.667
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1321655-01",
+    "answer": "Palantir’s profitability improved substantially in 2024. Operating income rose 159% to $310.4 million from $120.0 million in 2023, while operating margin increased from 5% to 11%. Net income rose 115% to $467.9 million. Operating expenses increased 19% to $1.99 billion, driven by higher spending across sales, R&D and administration, but grew slower than revenue (29%), improving operating leverage."
+  }
+}

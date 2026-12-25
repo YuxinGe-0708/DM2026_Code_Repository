@@ -1,0 +1,120 @@
+{
+  "task": {
+    "question_id": "FQA-1321655-04",
+    "company_cik": "1321655",
+    "question": "What was the overall trend in the company's revenue during the period?"
+  },
+  "attempts": [
+    {
+      "started": "2026-12-23T10:57:37.697+00:00",
+      "input": {
+        "company": "Palantir Technologies Inc.",
+        "cik": "1321655",
+        "available_10K_period_ends_YYYYMMDD": [
+          "20241231"
+        ],
+        "question": "What was the overall trend in the company's revenue during the period?"
+      },
+      "calls": [
+        {
+          "number": 1,
+          "tool": "search",
+          "args": {
+            "query": "total revenue 2024 2023 2022 consolidated statements operations"
+          },
+          "call_id": "call_09821b58e3774b9ea7eaffa22545b9d8",
+          "result": [
+            {
+              "ref": "2024:778",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 73,
+              "section": "Item 7",
+              "text": "The following table sets forth the components of our consolidated statements of operations data as a percentage of revenue:\nYears Ended December 31,\n2024 | 2023 | 2022\nRevenue | 100% | 100% | 100%\nCost of revenue | 20 | 19 | 21\nGross margin | 80 | 81 | 79\nOperating expenses:\nSales and marketing | 31 | 34 | 37\nResearch and development | 18 | 18 | 19\nGeneral and administrative | 20 | 24 | 31\nTotal operating expenses | 69 | 76 | 87\nIncome (loss) from operations | 11 | 5 | (8)\nInterest income | 7 | 6 | 1\nOther income (expense), net | (1) | — | (12)\nIncome (loss) before provision for income taxes | 17 | 11 | (19)\nProvision for income taxes | 1 | 1 | 1\nNet income (loss) | 16 | 10 | (20)\nLess: Net income attributable to noncontrolling interests | — | 1 | —\nNet income (loss) attributable to common stockholders | 16% | 9% | (20)%"
+            },
+            {
+              "ref": "2024:776",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 73,
+              "section": "Item 7",
+              "text": "Results of Operations\nThe following table summarizes our consolidated statements of operations data (in thousands):\nYears Ended December 31,\n2024 | 2023 | 2022\nRevenue | $2,865,507 | $2,225,012 | $1,905,871\nCost of revenue | 565,990 | 431,105 | 408,549\nGross profit | 2,299,517 | 1,793,907 | 1,497,322\nOperating expenses:\nSales and marketing | 887,755 | 744,992 | 702,511\nResearch and development | 507,878 | 404,624 | 359,679\nGeneral and administrative | 593,481 | 524,325 | 596,333\nTotal operating expenses | 1,989,114 | 1,673,941 | 1,658,523\nIncome (loss) from operations | 310,403 | 119,966 | (161,201)\nInterest income | 196,792 | 132,572 | 20,309\nOther income (expense), net | (18,022) | (15,447) | (220,135)\nIncome (loss) before provision for income taxes | 489,173 | 237,091 | (361,027)\nProvision for income taxes | 21,255 | 19,716 | 10,067\nNet income (loss) | 467,918 | 217,375 | (371,094)"
+            },
+            {
+              "ref": "2024:861",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 85,
+              "section": "Item 8",
+              "text": "Palantir Technologies Inc.\nConsolidated Statements of Operations\n(in thousands, except per share amounts)\nYears Ended December 31,\n2024 | 2023 | 2022\nRevenue | $2,865,507 | $2,225,012 | $1,905,871\nCost of revenue | 565,990 | 431,105 | 408,549\nGross profit | 2,299,517 | 1,793,907 | 1,497,322\nOperating expenses:\nSales and marketing | 887,755 | 744,992 | 702,511\nResearch and development | 507,878 | 404,624 | 359,679\nGeneral and administrative | 593,481 | 524,325 | 596,333\nTotal operating expenses | 1,989,114 | 1,673,941 | 1,658,523\nIncome (loss) from operations | 310,403 | 119,966 | (161,201)\nInterest income | 196,792 | 132,572 | 20,309\nOther income (expense), net | (18,022) | (15,447) | (220,135)\nIncome (loss) before provision for income taxes | 489,173 | 237,091 | (361,027)\nProvision for income taxes | 21,255 | 19,716 | 10,067\nNet income (loss) | 467,918 | 217,375 | (371,094)"
+            },
+            {
+              "ref": "2024:1066",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 112,
+              "section": "Item 8",
+              "text": "Palantir Technologies Inc.\nNotes to Consolidated Financial Statements (continued)\nFinancial information for each reportable segment was as follows (in thousands):\nYears Ended December 31,\n2024 | 2023 | 2022\nAmount% | Amount% | Amount%\nContribution:\nGovernment revenue | $1,569,605 | $1,222,215 | $1,071,776\nExpenses attributable to government segment | (621,165) | (497,245) | (451,099)\nGovernment contribution | 948,440 | 60% | 724,970 | 59% | 620,677 | 58%\nCommercial revenue | 1,295,902 | 1,002,797 | 834,095\nExpenses attributable to commercial segment | (524,394) | (482,212) | (419,599)\nCommercial contribution | 771,508 | 60% | 520,585 | 52% | 414,496 | 50%\nTotal contribution | $1,719,948 | 60% | $1,245,555 | 56% | $1,035,173 | 54%"
+            },
+            {
+              "ref": "2024:1016",
+              "file": "1321655/pltr-20241231.htm",
+              "page": 105,
+              "section": "Item 8",
+              "text": "Palantir Technologies Inc.\nNotes to Consolidated Financial Statements (continued)\nThere were no options granted during the years ended December 31, 2024, 2023, and 2022. The total grant-date fair value of options that vested during the years ended December 31, 2024, 2023, and 2022 was $107.7 million, $131.0 million, and $170.8 million, respectively. The weighted-average grant-date fair value of SARs granted during the year ended December 31, 2024 was $4.08 per share. The total grant-date fair value of SARs that vested during the year ended December 31, 2024 was $138.8 million. No SARs were vested in the years ended December 31, 2023 or 2022."
+            }
+          ],
+          "ok": true,
+          "ms": 41.332
+        },
+        {
+          "number": 2,
+          "tool": "calculate",
+          "args": {
+            "expressions": [
+              "(2865507/2225012-1)*100",
+              "(2225012/1905871-1)*100"
+            ]
+          },
+          "call_id": "call_aaded343c4f243cd85908582cddaa458",
+          "result": {
+            "results": [
+              {
+                "expression": "(2865507/2225012-1)*100",
+                "value": 28.786136883756132
+              },
+              {
+                "expression": "(2225012/1905871-1)*100",
+                "value": 16.745152216493143
+              }
+            ]
+          },
+          "ok": true,
+          "ms": 0.874
+        }
+      ],
+      "usage": {
+        "totalTokens": 6948,
+        "inputTokens": 6787,
+        "cachedInputTokens": 3916,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 161,
+        "reasoningOutputTokens": 0
+      },
+      "model_requests": 3,
+      "model": "gpt-6-luna",
+      "thread_id": "01a2a28c-ae1c-7e30-b8d5-6c268dd5ea10",
+      "isolated": true,
+      "turn_ms": 8340,
+      "response": {
+        "answer": "Palantir’s revenue rose steadily and accelerated, from $1.91 billion in 2022 to $2.23 billion in 2023 and $2.87 billion in 2024. Annual growth increased from 16.7% in 2023 to 28.8% in 2024.",
+        "evidence": [
+          1,
+          2
+        ]
+      },
+      "finished": "2026-12-23T10:57:46.900+00:00",
+      "seconds": 9.202
+    }
+  ],
+  "prediction": {
+    "question_id": "FQA-1321655-04",
+    "answer": "Palantir’s revenue rose steadily and accelerated, from $1.91 billion in 2022 to $2.23 billion in 2023 and $2.87 billion in 2024. Annual growth increased from 16.7% in 2023 to 28.8% in 2024."
+  }
+}
